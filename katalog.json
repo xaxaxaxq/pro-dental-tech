@@ -40,843 +40,1263 @@
  "items": [
   {
    "key": "50349e34",
-   "name": "Megafill MH",
    "cat": 0,
-   "photo": true
+   "photo": true,
+   "uz": "Megafill MH",
+   "ru": "Megafill MH",
+   "uz_info": "Megadenta (Germaniya) mikrogibrid kompozit plomba materiali. Yorug'lik bilan qotadi, old va chaynov tishlarini tiklash uchun.",
+   "ru_info": "Микрогибридный композитный пломбировочный материал Megadenta (Германия). Светового отверждения, для реставрации передних и жевательных зубов."
   },
   {
    "key": "b3190df4",
-   "name": "Artecain Huons",
    "cat": 1,
-   "photo": true
+   "photo": true,
+   "uz": "Artecain Huons",
+   "ru": "Artecain Huons",
+   "uz_info": "Huons (Koreya) artikain asosidagi mahalliy og'riqsizlantirish vositasi, karpulada.",
+   "ru_info": "Местный анестетик на основе артикаина Huons (Корея), в карпулах."
   },
   {
    "key": "f98d5e42",
-   "name": "XsFill nabor",
    "cat": 0,
-   "photo": true
+   "photo": true,
+   "uz": "XsFill nabor",
+   "ru": "XsFill набор",
+   "uz_info": "XsFill — kompozit plomba materiallari to'plami (nabor).",
+   "ru_info": "XsFill — набор композитных пломбировочных материалов."
   },
   {
    "key": "8f305f64",
-   "name": "Ruby nano",
    "cat": 0,
-   "photo": true
+   "photo": true,
+   "uz": "Ruby nano",
+   "ru": "Ruby nano",
+   "uz_info": "Ruby nano — nano-kompozit plomba materiali.",
+   "ru_info": "Ruby nano — нанокомпозитный пломбировочный материал."
   },
   {
    "key": "8fa78edf",
-   "name": "Elevator nabori (10 ta)",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "Elevator nabori (10 ta)",
+   "ru": "Набор элеваторов (10 шт.)",
+   "uz_info": "VDS-ESS elevatorlar to'plami, 10 dona, zanglamaydigan po'lat.",
+   "ru_info": "Набор элеваторов VDS-ESS, 10 штук, нержавеющая сталь."
   },
   {
    "key": "132d55b5",
-   "name": "Belodez 3%",
    "cat": 3,
-   "photo": true
+   "photo": true,
+   "uz": "Belodez 3%",
+   "ru": "Белодез 3%",
+   "uz_info": "VladMiVa (Rossiya). 3% natriy gipoxlorit eritmasi — ildiz kanallarini yuvish va dezinfeksiya qilish uchun.",
+   "ru_info": "ВладМиВа (Россия). 3% раствор гипохлорита натрия — для промывания и дезинфекции корневых каналов."
   },
   {
    "key": "593dcffe",
-   "name": "Blossom Dental Dam (kofferdam plastinalari)",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Blossom Dental Dam (kofferdam plastinalari)",
+   "ru": "Blossom Dental Dam (пластины для коффердама)",
+   "uz_info": "Kofferdam uchun rezina plastinalar (Blossom). Ishlov berilayotgan tishni so'lak va namlikdan ajratadi. Medium, 36 dona.",
+   "ru_info": "Резиновые пластины для коффердама (Blossom). Изолируют обрабатываемый зуб от слюны и влаги. Medium, 36 шт."
   },
   {
    "key": "db3e80e0",
-   "name": "Endofill",
    "cat": 3,
-   "photo": true
+   "photo": true,
+   "uz": "Endofill",
+   "ru": "Endofill",
+   "uz_info": "Endofill — ildiz kanallarini plombalash uchun material.",
+   "ru_info": "Endofill — материал для пломбирования корневых каналов."
   },
   {
    "key": "1a8399b8",
-   "name": "Pistolet nasadka",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Pistolet nasadka",
+   "ru": "Насадки для пистолета",
+   "uz_info": "nasadka",
+   "ru_info": "Насадки."
   },
   {
    "key": "3a44f1d0",
-   "name": "Xarizma 4 tali",
    "cat": 0,
-   "photo": true
+   "photo": true,
+   "uz": "Xarizma 4 tali",
+   "ru": "Харизма, 4 шприца",
+   "uz_info": "Fotopolimer plomba materiali, 4 ta shprits.",
+   "ru_info": "Фотополимерный пломбировочный материал, 4 шприца."
   },
   {
    "key": "591dfee9",
-   "name": "Denfil",
    "cat": 0,
-   "photo": true
+   "photo": true,
+   "uz": "Denfil",
+   "ru": "Denfil",
+   "uz_info": "Kimyoviy plomba materiali. Donali va nabor holida.",
+   "ru_info": "Химический пломбировочный материал. Поштучно и в наборе."
   },
   {
    "key": "286c0c86",
-   "name": "B&E Flow A2 oquvchan kompozit (2×1,2 ml)",
    "cat": 0,
-   "photo": true
+   "photo": true,
+   "uz": "B&E Flow A2 oquvchan kompozit (2×1,2 ml)",
+   "ru": "B&E Flow A2, текучий композит (2×1,2 мл)",
+   "uz_info": "B&E Korea (Koreya) B&E Flow — yorug'likda qotadigan oquvchan (flowable) kompozit, A2 rang. Yuqori oquvchanlik, tabiiy estetik ko'rinish, oson qo'llanadi, ishonchli mustahkamlik. Qadoqda 2 ta shprits × 1,2 ml (2,0 g).",
+   "ru_info": "B&E Korea (Корея) B&E Flow — текучий (flowable) композит светового отверждения, оттенок A2. Высокая текучесть, естественная эстетика, удобство нанесения, надёжная прочность. В упаковке 2 шприца × 1,2 мл (2,0 г)."
   },
   {
    "key": "f9a4ec4f",
-   "name": "Pulpodent",
    "cat": 3,
-   "photo": true
+   "photo": true,
+   "uz": "Pulpodent",
+   "ru": "Пульподент",
+   "uz_info": "Kanal plombalash materiali (VladMiVa).",
+   "ru_info": "Материал для пломбирования каналов (ВладМиВа)."
   },
   {
    "key": "c894cb5a",
-   "name": "Tiedent",
    "cat": 3,
-   "photo": true
+   "photo": true,
+   "uz": "Tiedent",
+   "ru": "Тиэдент",
+   "uz_info": "Kanal plombalash materiali.",
+   "ru_info": "Материал для пломбирования каналов."
   },
   {
    "key": "c6cc9b7d",
-   "name": "Yodoform",
    "cat": 3,
-   "photo": true
+   "photo": true,
+   "uz": "Yodoform",
+   "ru": "Йодоформ",
+   "uz_info": "Kanal uchun antiseptik pasta.",
+   "ru_info": "Антисептическая паста для каналов."
   },
   {
    "key": "7e8ea5d8",
-   "name": "Rezodent",
    "cat": 3,
-   "photo": true
+   "photo": true,
+   "uz": "Rezodent",
+   "ru": "Резодент",
+   "uz_info": "Kanal plombalash materiali.",
+   "ru_info": "Материал для пломбирования каналов."
   },
   {
    "key": "7842ed5c",
-   "name": "Devit C",
    "cat": 3,
-   "photo": true
+   "photo": true,
+   "uz": "Devit C",
+   "ru": "Девит C",
+   "uz_info": "Devitalizatsiya pastasi.",
+   "ru_info": "Девитализирующая паста."
   },
   {
    "key": "f6e58578",
-   "name": "Gutta cutter",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "Gutta cutter",
+   "ru": "Gutta cutter",
+   "uz_info": "Gutta-perchani kesuvchi simsiz asbob (issiq uchli).",
+   "ru_info": "Беспроводной прибор для обрезки гуттаперчи (с горячим наконечником)."
   },
   {
    "key": "6a672018",
-   "name": "Belacin",
    "cat": 5,
-   "photo": true
+   "photo": true,
+   "uz": "Belacin",
+   "ru": "Белацин",
+   "uz_info": "Silikat plomba sementi, ikki komponentli (VladMiVa).",
+   "ru_info": "Силикатный пломбировочный цемент, двухкомпонентный (ВладМиВа)."
   },
   {
    "key": "005a3fdd",
-   "name": "Dual core",
    "cat": 5,
-   "photo": true
+   "photo": true,
+   "uz": "Dual core",
+   "ru": "Dual core",
+   "uz_info": "Ikki xil qotadigan kompozit sement.",
+   "ru_info": "Композитный цемент двойного отверждения."
   },
   {
    "key": "6af162c1",
-   "name": "XtraLute",
    "cat": 5,
-   "photo": true
+   "photo": true,
+   "uz": "XtraLute",
+   "ru": "XtraLute",
+   "uz_info": "Angliya sementi: koronka va mostlarni fiksatsiya qilish uchun. 35 g kukun + 20 ml suyuqlik.",
+   "ru_info": "Английский цемент для фиксации коронок и мостов. 35 г порошка + 20 мл жидкости."
   },
   {
    "key": "8f005cb0",
-   "name": "Belak-F",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Belak-F",
+   "ru": "Белак-F",
+   "uz_info": "Ftorli profilaktik lak (VladMiVa).",
+   "ru_info": "Фторсодержащий профилактический лак (ВладМиВа)."
   },
   {
    "key": "4665d928",
-   "name": "Argenat 2 komponentli",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Argenat 2 komponentli",
+   "ru": "Аргенат двухкомпонентный",
+   "uz_info": "Kumushli preparat, ikki komponentli.",
+   "ru_info": "Препарат серебра, двухкомпонентный."
   },
   {
    "key": "b9c1a5a3",
-   "name": "Sure cord nitka",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Sure cord nitka",
+   "ru": "Нить Sure-Cord",
+   "uz_info": "Retraksion ip.",
+   "ru_info": "Ретракционная нить."
   },
   {
    "key": "ceedd6e1",
-   "name": "Kapramin",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Kapramin",
+   "ru": "Капрамин",
+   "uz_info": "Gemostatik suyuqlik.",
+   "ru_info": "Гемостатическая жидкость."
   },
   {
    "key": "3a8e5b34",
-   "name": "Etch-37 protravka",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Etch-37 protravka",
+   "ru": "Протравка Etch-37",
+   "uz_info": "37% fosfor kislotali gel (B&E).",
+   "ru_info": "Гель с 37% фосфорной кислотой (B&E)."
   },
   {
    "key": "d4d99b73",
-   "name": "Tish sug'urish shiptslari nabori",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "Tish sug'urish shiptslari nabori",
+   "ru": "Набор щипцов для удаления зубов",
+   "uz_info": "Shiptslar to'plami, sumkada.",
+   "ru_info": "Набор щипцов в сумке."
   },
   {
    "key": "7eb81013",
-   "name": "Kofferdam nabori",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "Kofferdam nabori",
+   "ru": "Набор для коффердама",
+   "uz_info": "Kofferdam to'plami: kamar, qisqich, ramka, Blossom platok.",
+   "ru_info": "Набор для коффердама: дуга, зажим, рамка, платок Blossom."
   },
   {
    "key": "f295e45e",
-   "name": "Monoblok 24\"",
    "cat": 6,
-   "photo": true
+   "photo": true,
+   "uz": "Monoblok 24\"",
+   "ru": "Моноблок 24\"",
+   "uz_info": "24 dyumli sensorli ekran, Full HD, Windows 10, oral kamera komplektda, viziograf ulanadi, Wi-Fi.",
+   "ru_info": "Сенсорный экран 24 дюйма, Full HD, Windows 10, интраоральная камера в комплекте, подключение визиографа, Wi-Fi."
   },
   {
    "key": "1f956823",
-   "name": "Avtoklav B klass 23 L",
    "cat": 6,
-   "photo": true
+   "photo": true,
+   "uz": "Avtoklav B klass 23 L",
+   "ru": "Автоклав класса B, 23 л",
+   "uz_info": "Distillyator bilan. Kafolat 2 yil.",
+   "ru_info": "С дистиллятором. Гарантия 2 года."
   },
   {
    "key": "967e04b4",
-   "name": "Xs-FiL kompozit 4 g",
    "cat": 0,
-   "photo": true
+   "photo": true,
+   "uz": "Xs-FiL kompozit 4 g",
+   "ru": "Композит Xs-FiL, 4 г",
+   "uz_info": "Nano-gibrid fotopolimer kompozit (B&E, Koreya). Ranglari: A1, A2, A3, A02.",
+   "ru_info": "Наногибридный фотополимерный композит (B&E, Корея). Оттенки: A1, A2, A3, A02."
   },
   {
    "key": "2b6e80be",
-   "name": "RubyFlow",
    "cat": 0,
-   "photo": true
+   "photo": true,
+   "uz": "RubyFlow",
+   "ru": "RubyFlow",
+   "uz_info": "Suyuq (oquvchan) fotopolimer kompozit (Rubydent, Turkiya). 2 g × 4 shprits: A1, A2, A3.\nMavjud ranglar: A1, A2, A3",
+   "ru_info": "Жидкотекучий фотополимерный композит (Rubydent, Турция). 2 г × 4 шприца: A1, A2, A3.\nДоступные оттенки: A1, A2, A3"
   },
   {
    "key": "6c2b9672",
-   "name": "i-FIX",
    "cat": 5,
-   "photo": true
+   "photo": true,
+   "uz": "i-FIX",
+   "ru": "i-FIX",
+   "uz_info": "Shisha-ionomer fiksatsiya sementi (i-dental). Koronka va mostlarni mahkamlash uchun.",
+   "ru_info": "Стеклоиономерный фиксирующий цемент (i-dental). Для фиксации коронок и мостов."
   },
   {
    "key": "eeb31b3a",
-   "name": "ChemiCore A3",
    "cat": 5,
-   "photo": true
+   "photo": true,
+   "uz": "ChemiCore A3",
+   "ru": "ChemiCore A3",
+   "uz_info": "Ikki xil qotadigan oquvchan kompozit, kult (core) tiklash uchun (B&E). Automix, 5 ml × 2.",
+   "ru_info": "Текучий композит двойного отверждения для восстановления культи (core), B&E. Automix, 5 мл × 2."
   },
   {
    "key": "3f442aed",
-   "name": "Gutta-percha shtiftlar .04",
    "cat": 3,
-   "photo": true
+   "photo": true,
+   "uz": "Gutta-percha shtiftlar .04",
+   "ru": "Гуттаперчевые штифты .04",
+   "uz_info": "Meta Biomed (Koreya), 60 dona, .04 konuslik. O'lchamlari: 20, 25, 30, 35.",
+   "ru_info": "Meta Biomed (Корея), 60 шт., конусность .04. Размеры: 20, 25, 30, 35."
   },
   {
    "key": "d00789eb",
-   "name": "Cresodent pasta",
    "cat": 3,
-   "photo": true
+   "photo": true,
+   "uz": "Cresodent pasta",
+   "ru": "Крезодент паста",
+   "uz_info": "Kanal plombalash uchun rentgenkontrast pasta (VladMiVa), 25 g.",
+   "ru_info": "Рентгеноконтрастная паста для пломбирования каналов (ВладМиВа), 25 г."
   },
   {
    "key": "81088792",
-   "name": "B&E Prep EDTA",
    "cat": 3,
-   "photo": true
+   "photo": true,
+   "uz": "B&E Prep EDTA",
+   "ru": "B&E Prep EDTA",
+   "uz_info": "Kanalga ishlov berish uchun EDTA krem (B&E), 6 g × 2.",
+   "ru_info": "Крем ЭДТА для обработки каналов (B&E), 6 г × 2."
   },
   {
    "key": "dc238851",
-   "name": "EndoArt mashina fayllari",
    "cat": 3,
-   "photo": true
+   "photo": true,
+   "uz": "EndoArt mashina fayllari",
+   "ru": "Машинные файлы EndoArt",
+   "uz_info": "Incidental EndoArt Smart Blue (Turkiya) — CM texnologiyali NiTi mashina (rotatsion) fayllari, kanalni ishlash uchun. Yuqori moslashuvchanlik, xavfsiz va ishonchli ishlaydi, endodontik davolashni tezlashtiradi. Uzunligi 25 mm, qutida 6 dona. Mavjud o'lchamlar: 15/04, 20/04, 25/04.",
+   "ru_info": "Incidental EndoArt Smart Blue (Турция) — машинные (ротационные) NiTi-файлы по технологии CM для обработки каналов. Высокая гибкость, безопасная и надёжная работа, ускоряют эндодонтическое лечение. Длина 25 мм, в упаковке 6 шт. Доступные размеры: 15/04, 20/04, 25/04."
   },
   {
    "key": "4fe7a139",
-   "name": "Metall bankacha 10 sm",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Metall bankacha 10 sm",
+   "ru": "Металлическая банка 10 см",
+   "uz_info": "Zanglamaydigan po'latdan qopqoqli idish, diametri 10 sm.",
+   "ru_info": "Ёмкость из нержавеющей стали с крышкой, диаметр 10 см."
   },
   {
    "key": "3469177e",
-   "name": "Paxta valiklar RubyPlaton №2",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Paxta valiklar RubyPlaton №2",
+   "ru": "Ватные валики RubyPlaton №2",
+   "uz_info": "Stomatologik paxta valiklar, 500 dona (Rubydent).",
+   "ru_info": "Стоматологические ватные валики, 500 шт. (Rubydent)."
   },
   {
    "key": "5b823699",
-   "name": "Artikulyatsion qog'oz RubyMark",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Artikulyatsion qog'oz RubyMark",
+   "ru": "Артикуляционная бумага RubyMark",
+   "uz_info": "144 varaq, 80 mkm, ko'k/qizil, to'g'ri (Rubydent).",
+   "ru_info": "144 листа, 80 мкм, синяя/красная, прямая (Rubydent)."
   },
   {
    "key": "56af8502",
-   "name": "Artikulyatsion qog'oz Yamina",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Artikulyatsion qog'oz Yamina",
+   "ru": "Артикуляционная бумага Yamina",
+   "uz_info": "300 varaq, 55×18 mm, ko'k va qizil qutida.",
+   "ru_info": "300 листов, 55×18 мм, в синей и красной упаковке."
   },
   {
    "key": "e55d8eed",
-   "name": "Belowax bazis mumi",
    "cat": 7,
-   "photo": true
+   "photo": true,
+   "uz": "Belowax bazis mumi",
+   "ru": "Воск базисный Беловакс",
+   "uz_info": "Qattiq bazis zubtexnik mumi (VladMiVa), plastinalar, 500 g.",
+   "ru_info": "Твёрдый базисный зуботехнический воск (ВладМиВа), пластины, 500 г."
   },
   {
    "key": "ac3655a6",
-   "name": "Izalgin",
    "cat": 7,
-   "photo": true
+   "photo": true,
+   "uz": "Izalgin",
+   "ru": "Изальгин",
+   "uz_info": "Zubtexnik ajratuvchi lak (VladMiVa), 500 ml.",
+   "ru_info": "Разделительный зуботехнический лак (ВладМиВа), 500 мл."
   },
   {
    "key": "1289ed18",
-   "name": "Breketlar MIM Monoblock Mini",
    "cat": 8,
-   "photo": true
+   "photo": true,
+   "uz": "Breketlar MIM Monoblock Mini",
+   "ru": "Брекеты MIM Monoblock Mini",
+   "uz_info": "Metall breketlar, ilgakli (345 hooks), 10 to'plam. MBT va Roth, 0.018 / 0.022.",
+   "ru_info": "Металлические брекеты с крючками (345 hooks), 10 наборов. MBT и Roth, 0.018 / 0.022."
   },
   {
    "key": "364f302e",
-   "name": "Blossom nitril perchatka (qora)",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Blossom nitril perchatka (qora)",
+   "ru": "Нитриловые перчатки Blossom (чёрные)",
+   "uz_info": "Nitril tekshiruv qo'lqoplari, kukunsiz, teksturali, nosteril (Malayziya). 100 dona / 50 juft. O'lchamlari: S, M, L.\nMavjud o'lchamlar: S, L, XL",
+   "ru_info": "Нитриловые смотровые перчатки, неопудренные, текстурированные, нестерильные (Малайзия). 100 шт. / 50 пар. Размеры: S, M, L.\nДоступные размеры: S, L, XL"
   },
   {
    "key": "45db6b57",
-   "name": "Blossom nitril perchatka (ko'k)",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Blossom nitril perchatka (ko'k)",
+   "ru": "Нитриловые перчатки Blossom (синие)",
+   "uz_info": "Nitril tekshiruv qo'lqoplari, kukunsiz, teksturali, nosteril (Malayziya). 100 dona / 50 juft. O'lchamlari: XS, S, M, L, XL.\nMavjud o'lchamlar: S, L, XL",
+   "ru_info": "Нитриловые смотровые перчатки, неопудренные, текстурированные, нестерильные (Малайзия). 100 шт. / 50 пар. Размеры: XS, S, M, L, XL.\nДоступные размеры: S, L, XL"
   },
   {
    "key": "dd336661",
-   "name": "Blossom nitril perchatka (pushti)",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Blossom nitril perchatka (pushti)",
+   "ru": "Нитриловые перчатки Blossom (розовые)",
+   "uz_info": "Nitril tekshiruv qo'lqoplari, kukunsiz, teksturali, nosteril (Malayziya). 100 dona / 50 juft. O'lchamlari: XS, S, M.\nMavjud o'lchamlar: XS",
+   "ru_info": "Нитриловые смотровые перчатки, неопудренные, текстурированные, нестерильные (Малайзия). 100 шт. / 50 пар. Размеры: XS, S, M.\nДоступные размеры: XS"
   },
   {
    "key": "e19a2dab",
-   "name": "Cresodent suyuqligi",
    "cat": 3,
-   "photo": true
+   "photo": true,
+   "uz": "Cresodent suyuqligi",
+   "ru": "Крезодент жидкость",
+   "uz_info": "Kanalga antiseptik ishlov berish uchun suyuqlik (VladMiVa).",
+   "ru_info": "Жидкость для антисептической обработки каналов (ВладМиВа)."
   },
   {
    "key": "079e1143",
-   "name": "Dentin pasta",
    "cat": 0,
-   "photo": true
+   "photo": true,
+   "uz": "Dentin pasta",
+   "ru": "Дентин-паста",
+   "uz_info": "Vaqtinchalik plomba materiali.",
+   "ru_info": "Временный пломбировочный материал."
   },
   {
    "key": "98041004",
-   "name": "Megafill Ceram",
    "cat": 0,
-   "photo": true
+   "photo": true,
+   "uz": "Megafill Ceram",
+   "ru": "Megafill Ceram",
+   "uz_info": "Megafill Ceram kompozit plomba materiali.",
+   "ru_info": "Композитный пломбировочный материал Megafill Ceram."
   },
   {
    "key": "e5b314f5",
-   "name": "Elevator (donali)",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "Elevator (donali)",
+   "ru": "Элеватор (поштучно)",
+   "uz_info": "Tish sug'urish elevatori, donali.",
+   "ru_info": "Элеватор для удаления зубов, поштучно."
   },
   {
    "key": "42b7a1f2",
-   "name": "Luksator nabori (8 ta)",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "Luksator nabori (8 ta)",
+   "ru": "Набор люксаторов (8 шт.)",
+   "uz_info": "8 ta luksatordan iborat to'plam (VDS-ESS), rangli ergonomik silikon tutqichli. Zanglamaydigan po'lat. Tish sug'urishni oson va xavfsiz qilish uchun. Avtoklavda sterilizatsiya qilinadi. Qutida.",
+   "ru_info": "Набор из 8 люксаторов (VDS-ESS) с цветными эргономичными силиконовыми ручками. Нержавеющая сталь. Для лёгкого и безопасного удаления зубов. Стерилизуются в автоклаве. В коробке."
   },
   {
    "key": "d288a968",
-   "name": "Luksator nabori (7 ta)",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "Luksator nabori (7 ta)",
+   "ru": "Набор люксаторов (7 шт.)",
+   "uz_info": "Luksatorlar to'plami, 7 dona.",
+   "ru_info": "Набор люксаторов, 7 штук."
   },
   {
    "key": "a153d126",
-   "name": "Baxilla",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Baxilla",
+   "ru": "Бахилы",
+   "uz_info": "Bir martalik baxillalar (oyoq kiyim g'iloflari).",
+   "ru_info": "Одноразовые бахилы (чехлы для обуви)."
   },
   {
    "key": "e7f8b34b",
-   "name": "Sterilizatsiya tovoqi VDS-ESS",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "Sterilizatsiya tovoqi VDS-ESS",
+   "ru": "Лоток для стерилизации VDS-ESS",
+   "uz_info": "Instrumentlar uchun zanglamaydigan po'latdan (Stainless Steel) tovoq. Asboblarni qulay joylashtirish uchun ariqchalari bor. Avtoklavda sterilizatsiya qilinadi. Mustahkam, uzoq xizmat qiladi.",
+   "ru_info": "Лоток для инструментов из нержавеющей стали (Stainless Steel). С канавками для удобного размещения инструментов. Стерилизуется в автоклаве. Прочный, долговечный."
   },
   {
    "key": "d2129545",
-   "name": "TW-1L skeller nasadka klyuchi",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "TW-1L skeller nasadka klyuchi",
+   "ru": "Ключ для насадок скалера TW-1L",
+   "uz_info": "Ultratovushli skeller nasadkasini (uchini) oson va xavfsiz yechish hamda taqish uchun klyuch. 134°C gacha avtoklavlanadi.",
+   "ru_info": "Ключ для лёгкого и безопасного снятия и установки насадок ультразвукового скалера. Автоклавируется до 134°C."
   },
   {
    "key": "cc16f847",
-   "name": "Tibbiy maska Qualident",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Tibbiy maska Qualident",
+   "ru": "Медицинская маска Qualident",
+   "uz_info": "Qualident GO COLORS bir martalik tibbiy maska, 4 qatlamli, quloq ilmoqli. 21 xil rangda. Qutida 50 dona.",
+   "ru_info": "Одноразовая медицинская маска Qualident GO COLORS, 4-слойная, на ушных петлях. 21 цвет. В упаковке 50 шт."
   },
   {
    "key": "2731b4b3",
-   "name": "Alpha-Pro polirovka pastasi",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Alpha-Pro polirovka pastasi",
+   "ru": "Полировочная паста Alpha-Pro",
+   "uz_info": "Tishlarni polirovka qilish uchun ftorli pasta, yalpiz (mint) ta'mli. Hajmi 100 g. Ishlab chiqaruvchi: Dental Technologies (AQSh).",
+   "ru_info": "Фторсодержащая паста для полировки зубов с мятным вкусом. Объём 100 г. Производитель: Dental Technologies (США)."
   },
   {
    "key": "349b4abc",
-   "name": "MANI DIA-BURS TR-14",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS TR-14",
+   "ru": "MANI DIA-BURS TR-14",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 198/022. Konussimon, yumaloq uchli; ko'k halqa — o'rta donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 198/022. Конусный, с закруглённым кончиком; синее кольцо — средняя зернистость."
   },
   {
    "key": "902dffe8",
-   "name": "MANI DIA-BURS TC-21F",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS TC-21F",
+   "ru": "MANI DIA-BURS TC-21F",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 160/014. Konussimon, o'tkir uchli; qizil halqa — nozik (fine) donadorlik, pardozlash uchun.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 160/014. Конусный, с острым кончиком; красное кольцо — мелкая (fine) зернистость, для финишной обработки."
   },
   {
    "key": "21ce8d73",
-   "name": "MANI DIA-BURS TF-S22",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS TF-S22",
+   "ru": "MANI DIA-BURS TF-S22",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 170/021. Konussimon, yumaloq uchli; ko'k halqa — o'rta donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 170/021. Конусный, с закруглённым кончиком; синее кольцо — средняя зернистость."
   },
   {
    "key": "db5e06fc",
-   "name": "MANI DIA-BURS EX-41",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS EX-41",
+   "ru": "MANI DIA-BURS EX-41",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 237/010. Konussimon; ko'k halqa — o'rta donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 237/010. Конусный; синее кольцо — средняя зернистость."
   },
   {
    "key": "ebf6ae66",
-   "name": "MANI DIA-BURS TF-42",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS TF-42",
+   "ru": "MANI DIA-BURS TF-42",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 170/012. Konussimon; ko'k halqa — o'rta donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 170/012. Конусный; синее кольцо — средняя зернистость."
   },
   {
    "key": "09b5a10e",
-   "name": "MANI DIA-BURS TF-11",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS TF-11",
+   "ru": "MANI DIA-BURS TF-11",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 173/014. Konussimon, o'tkir uchli; ko'k halqa — o'rta donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 173/014. Конусный, с острым кончиком; синее кольцо — средняя зернистость."
   },
   {
    "key": "28125b58",
-   "name": "MANI DIA-BURS FO-21",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS FO-21",
+   "ru": "MANI DIA-BURS FO-21",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 298/014. Olivasimon; ko'k halqa — o'rta donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 298/014. Оливовидный; синее кольцо — средняя зернистость."
   },
   {
    "key": "d82dd227",
-   "name": "MANI DIA-BURS FO-25",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS FO-25",
+   "ru": "MANI DIA-BURS FO-25",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 257/028. Olivasimon (tuxumsimon); ko'k halqa — o'rta donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 257/028. Оливовидный (яйцевидный); синее кольцо — средняя зернистость."
   },
   {
    "key": "372e676c",
-   "name": "MANI DIA-BURS FO-32",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS FO-32",
+   "ru": "MANI DIA-BURS FO-32",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 257/018. Alangasimon; ko'k halqa — o'rta donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 257/018. Пламевидный; синее кольцо — средняя зернистость."
   },
   {
    "key": "59028fbe",
-   "name": "MANI DIA-BURS TR-13",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS TR-13",
+   "ru": "MANI DIA-BURS TR-13",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 198/018. Konussimon, yumaloq uchli; ko'k halqa — o'rta donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 198/018. Конусный, с закруглённым кончиком; синее кольцо — средняя зернистость."
   },
   {
    "key": "1d1edea3",
-   "name": "MANI DIA-BURS SI-48",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS SI-48",
+   "ru": "MANI DIA-BURS SI-48",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 010/016. Konussimon, o'tkir uchli; ko'k halqa — o'rta donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 010/016. Конусный, с острым кончиком; синее кольцо — средняя зернистость."
   },
   {
    "key": "209ee9b9",
-   "name": "MANI DIA-BURS EX-31",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS EX-31",
+   "ru": "MANI DIA-BURS EX-31",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 234/014. Silindrsimon, yumaloq uchli; ko'k halqa — o'rta donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 234/014. Цилиндрический, с закруглённым кончиком; синее кольцо — средняя зернистость."
   },
   {
    "key": "b47acc6a",
-   "name": "MANI DIA-BURS WR-13",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS WR-13",
+   "ru": "MANI DIA-BURS WR-13",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 4 dona. ISO 068/042. Sharsimon (shar); ko'k halqa — o'rta donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 4 шт. ISO 068/042. Шаровидный (шар); синее кольцо — средняя зернистость."
   },
   {
    "key": "a3498746",
-   "name": "MANI DIA-BURS SR-13",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS SR-13",
+   "ru": "MANI DIA-BURS SR-13",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 141/018. Silindrsimon, yumaloq uchli; ko'k halqa — o'rta donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 141/018. Цилиндрический, с закруглённым кончиком; синее кольцо — средняя зернистость."
   },
   {
    "key": "c71ed71f",
-   "name": "MANI DIA-BURS RS-21",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS RS-21",
+   "ru": "MANI DIA-BURS RS-21",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 545/018. Konussimon, yumaloq uchli; ko'k halqa — o'rta donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 545/018. Конусный, с закруглённым кончиком; синее кольцо — средняя зернистость."
   },
   {
    "key": "4b7c28af",
-   "name": "MANI DIA-BURS SF-12",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS SF-12",
+   "ru": "MANI DIA-BURS SF-12",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 111/014. Konussimon, yassi uchli; ko'k halqa — o'rta donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 111/014. Конусный, с плоским кончиком; синее кольцо — средняя зернистость."
   },
   {
    "key": "e078dd1f",
-   "name": "MANI DIA-BURS FO-11",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS FO-11",
+   "ru": "MANI DIA-BURS FO-11",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 299/012. Olivasimon; ko'k halqa — o'rta donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 299/012. Оливовидный; синее кольцо — средняя зернистость."
   },
   {
    "key": "68d5fb35",
-   "name": "MANI DIA-BURS BC-43",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS BC-43",
+   "ru": "MANI DIA-BURS BC-43",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 002/012. Sharsimon (kichik shar); ko'k halqa — o'rta donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 002/012. Шаровидный (малый шар); синее кольцо — средняя зернистость."
   },
   {
    "key": "efeb84d9",
-   "name": "Garin Dental H-file #20 25 mm",
    "cat": 3,
-   "photo": true
+   "photo": true,
+   "uz": "Garin Dental H-file #20 25 mm",
+   "ru": "Garin Dental H-file #20, 25 мм",
+   "uz_info": "Qo'lda ishlatiladigan H-fayl (Hedström), zanglamaydigan po'lat. Uzunligi 25 mm, o'lchami #20. Qutida 6 dona. Kanalni kengaytirish va shakllantirish uchun.",
+   "ru_info": "Ручной H-файл (Хедстрема), нержавеющая сталь. Длина 25 мм, размер #20. В упаковке 6 шт. Для расширения и формирования канала."
   },
   {
    "key": "8e9ad159",
-   "name": "Garin Dental H-file #15 25 mm",
    "cat": 3,
-   "photo": true
+   "photo": true,
+   "uz": "Garin Dental H-file #15 25 mm",
+   "ru": "Garin Dental H-file #15, 25 мм",
+   "uz_info": "Qo'lda ishlatiladigan H-fayl (Hedström), zanglamaydigan po'lat. Uzunligi 25 mm, o'lchami #15. Qutida 6 dona.",
+   "ru_info": "Ручной H-файл (Хедстрема), нержавеющая сталь. Длина 25 мм, размер #15. В упаковке 6 шт."
   },
   {
    "key": "3779ba41",
-   "name": "Garin Dental H-file #25 25 mm",
    "cat": 3,
-   "photo": true
+   "photo": true,
+   "uz": "Garin Dental H-file #25 25 mm",
+   "ru": "Garin Dental H-file #25, 25 мм",
+   "uz_info": "Qo'lda ishlatiladigan H-fayl (Hedström), zanglamaydigan po'lat. Uzunligi 25 mm, o'lchami #25. Qutida 6 dona.",
+   "ru_info": "Ручной H-файл (Хедстрема), нержавеющая сталь. Длина 25 мм, размер #25. В упаковке 6 шт."
   },
   {
    "key": "ea965732",
-   "name": "Garin Dental K-file #20 25 mm",
    "cat": 3,
-   "photo": true
+   "photo": true,
+   "uz": "Garin Dental K-file #20 25 mm",
+   "ru": "Garin Dental K-file #20, 25 мм",
+   "uz_info": "Qo'lda ishlatiladigan K-fayl, zanglamaydigan po'lat. Uzunligi 25 mm, o'lchami #20. Qutida 6 dona. Kanalni o'tish va kengaytirish uchun.",
+   "ru_info": "Ручной K-файл, нержавеющая сталь. Длина 25 мм, размер #20. В упаковке 6 шт. Для прохождения и расширения канала."
   },
   {
    "key": "dd04487a",
-   "name": "MANI K-Files #15 25 mm",
    "cat": 3,
-   "photo": true
+   "photo": true,
+   "uz": "MANI K-Files #15 25 mm",
+   "ru": "MANI K-Files #15, 25 мм",
+   "uz_info": "MANI (Yaponiya) K-fayllari, zanglamaydigan po'lat (SUS). Uzunligi 25 mm, o'lchami #15. Qutida 6 dona.",
+   "ru_info": "K-файлы MANI (Япония), нержавеющая сталь (SUS). Длина 25 мм, размер #15. В упаковке 6 шт."
   },
   {
    "key": "930601d4",
-   "name": "MANI H-Files #15 25 mm",
    "cat": 3,
-   "photo": true
+   "photo": true,
+   "uz": "MANI H-Files #15 25 mm",
+   "ru": "MANI H-Files #15, 25 мм",
+   "uz_info": "MANI (Yaponiya) H-fayllari. Uzunligi 25 mm, o'lchami #15. Qutida 6 dona.",
+   "ru_info": "H-файлы MANI (Япония). Длина 25 мм, размер #15. В упаковке 6 шт."
   },
   {
    "key": "2e692174",
-   "name": "Tish sug'urish shiptslari (donali)",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "Tish sug'urish shiptslari (donali)",
+   "ru": "Щипцы для удаления зубов (поштучно)",
+   "uz_info": "Tish sug'urish uchun kleshlar (VDS-ESS). Zanglamaydigan po'lat (AISI 304/316), ergonomik sirpanmaydigan tutqich. Turli tish guruhlari uchun modellar bor. Avtoklavda sterilizatsiya qilinadi.",
+   "ru_info": "Щипцы для удаления зубов (VDS-ESS). Нержавеющая сталь (AISI 304/316), эргономичная нескользящая ручка. Есть модели для разных групп зубов. Стерилизуются в автоклаве."
   },
   {
    "key": "deacbc8e",
-   "name": "Jarrohlik aspirator uchliklari 1/4 (25 dona)",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Jarrohlik aspirator uchliklari 1/4 (25 dona)",
+   "ru": "Хирургические аспирационные наконечники 1/4 (25 шт.)",
+   "uz_info": "Surgical Aspirator Tips — jarrohlik aspiratori uchun bir martalik plastik uchliklar. 1/4 dyuym, yashil, qulay egilish burchagi bilan. Samarali so'rish, xavfsiz va gigiyenik. Paketda 25 dona. CE.",
+   "ru_info": "Surgical Aspirator Tips — одноразовые пластиковые наконечники для хирургического аспиратора. 1/4 дюйма, зелёные, с удобным углом изгиба. Эффективная аспирация, безопасно и гигиенично. В пакете 25 шт. CE."
   },
   {
    "key": "edaed193",
-   "name": "Qualident qolip qoshiqlari IFB-000A (10 dona)",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Qualident qolip qoshiqlari IFB-000A (10 dona)",
+   "ru": "Слепочные ложки Qualident IFB-000A (10 шт.)",
+   "uz_info": "Qualident perforatsiyali qolip (ottisk) qoshiqlari, yashil. #1–#10 o'lchamlar aralash. Avtoklavda sterilizatsiya qilinadi (≤134°C), ko'p martalik. Yengil va qulay. Paketda 10 dona. CE.",
+   "ru_info": "Перфорированные слепочные (оттискные) ложки Qualident, зелёные. Размеры #1–#10 в ассортименте. Стерилизуются в автоклаве (≤134°C), многоразовые. Лёгкие и удобные. В пакете 10 шт. CE."
   },
   {
    "key": "4cef2a92",
-   "name": "Himoya ekrani Face Shield",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Himoya ekrani Face Shield",
+   "ru": "Защитный экран Face Shield",
+   "uz_info": "Face Shield — yuzni to'liq himoya qiluvchi shaffof ekran. Ikki tomonlama bug'lanishga qarshi (anti-fog), so'lak, suyuqlik sachrashi va changdan himoya. Yengil, elastik tasma va yumshoq gubka bilan.",
+   "ru_info": "Face Shield — прозрачный экран для полной защиты лица. Двустороннее покрытие против запотевания (anti-fog), защита от слюны, брызг и пыли. Лёгкий, с эластичной лентой и мягкой губкой."
   },
   {
    "key": "6de93e25",
-   "name": "Ultratovush skaler qo'l dastagi HD-1",
    "cat": 6,
-   "photo": true
+   "photo": true,
+   "uz": "Ultratovush skaler qo'l dastagi HD-1",
+   "ru": "Ручка ультразвукового скалера HD-1",
+   "uz_info": "Ultratovush skaler uchun qo'l dastagi (handpiece) HD-1, kabeli bilan. HW-1C / HW-3H va boshqa modellarga mos. Ishonchli va bardoshli dizayn, moslashuvchan mustahkam kabel.",
+   "ru_info": "Ручка (handpiece) HD-1 для ультразвукового скалера, с кабелем. Подходит для HW-1C / HW-3H и других моделей. Надёжная и прочная конструкция, гибкий крепкий кабель."
   },
   {
    "key": "fd4a9353",
-   "name": "MANI DIA-BURS TC-11EF",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS TC-11EF",
+   "ru": "MANI DIA-BURS TC-11EF",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 160/016. Konussimon, o'tkir uchli; sariq halqa — o'ta nozik (extra fine) donadorlik, pardozlash uchun.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 160/016. Конусный, с острым кончиком; жёлтое кольцо — сверхмелкая (extra fine) зернистость, для финишной обработки."
   },
   {
    "key": "6e9b7798",
-   "name": "MANI DIA-BURS CE-16EF",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS CE-16EF",
+   "ru": "MANI DIA-BURS CE-16EF",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 196/016. Konussimon; sariq halqa — o'ta nozik (extra fine) donadorlik, pardozlash uchun.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 196/016. Конусный; жёлтое кольцо — сверхмелкая (extra fine) зернистость, для финишной обработки."
   },
   {
    "key": "c149a8fa",
-   "name": "MANI DIA-BURS TR-13EF",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS TR-13EF",
+   "ru": "MANI DIA-BURS TR-13EF",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 198/018. Konussimon, yumaloq uchli; sariq halqa — o'ta nozik (extra fine) donadorlik, pardozlash uchun.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 198/018. Конусный, с закруглённым кончиком; жёлтое кольцо — сверхмелкая (extra fine) зернистость, для финишной обработки."
   },
   {
    "key": "608343b6",
-   "name": "MANI DIA-BURS BR-40EF",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS BR-40EF",
+   "ru": "MANI DIA-BURS BR-40EF",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 001/010. Sharsimon; sariq halqa — o'ta nozik (extra fine) donadorlik, pardozlash uchun.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 001/010. Шаровидный; жёлтое кольцо — сверхмелкая (extra fine) зернистость, для финишной обработки."
   },
   {
    "key": "da62a262",
-   "name": "MANI DIA-BURS FO-20EF",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS FO-20EF",
+   "ru": "MANI DIA-BURS FO-20EF",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 248/014. Nozik konussimon, o'tkir uchli; sariq halqa — o'ta nozik (extra fine) donadorlik, pardozlash uchun.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 248/014. Тонкий конусный, с острым кончиком; жёлтое кольцо — сверхмелкая (extra fine) зернистость, для финишной обработки."
   },
   {
    "key": "f91109f1",
-   "name": "MANI DIA-BURS TR-26EF",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS TR-26EF",
+   "ru": "MANI DIA-BURS TR-26EF",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 199/018. Konussimon, yumaloq uchli; sariq halqa — o'ta nozik (extra fine) donadorlik, pardozlash uchun.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 199/018. Конусный, с закруглённым кончиком; жёлтое кольцо — сверхмелкая (extra fine) зернистость, для финишной обработки."
   },
   {
    "key": "120cbab7",
-   "name": "MANI DIA-BURS EX-36EF",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS EX-36EF",
+   "ru": "MANI DIA-BURS EX-36EF",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 284/016. Konussimon, yumaloq uchli; sariq halqa — o'ta nozik (extra fine) donadorlik, pardozlash uchun.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 284/016. Конусный, с закруглённым кончиком; жёлтое кольцо — сверхмелкая (extra fine) зернистость, для финишной обработки."
   },
   {
    "key": "c338f119",
-   "name": "MANI DIA-BURS CR-11F",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS CR-11F",
+   "ru": "MANI DIA-BURS CR-11F",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 196/020. Konussimon, yumaloq uchli; qizil halqa — nozik (fine) donadorlik, pardozlash uchun.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 196/020. Конусный, с закруглённым кончиком; красное кольцо — мелкая (fine) зернистость, для финишной обработки."
   },
   {
    "key": "2cf8e82f",
-   "name": "MANI DIA-BURS EX-21F",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS EX-21F",
+   "ru": "MANI DIA-BURS EX-21F",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 237/021. Silindrsimon, yumaloq uchli; qizil halqa — nozik (fine) donadorlik, pardozlash uchun.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 237/021. Цилиндрический, с закруглённым кончиком; красное кольцо — мелкая (fine) зернистость, для финишной обработки."
   },
   {
    "key": "d0ce1ac7",
-   "name": "MANI DIA-BURS Pro-3F",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS Pro-3F",
+   "ru": "MANI DIA-BURS Pro-3F",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 277/025. Tuxumsimon (olivasimon); qizil halqa — nozik (fine) donadorlik, pardozlash uchun.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 277/025. Яйцевидный (оливовидный); красное кольцо — мелкая (fine) зернистость, для финишной обработки."
   },
   {
    "key": "2a4f2bc1",
-   "name": "MANI DIA-BURS CE-13F",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS CE-13F",
+   "ru": "MANI DIA-BURS CE-13F",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 544/020. Konussimon, sharsimon uchli; qizil halqa — nozik (fine) donadorlik, pardozlash uchun.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 544/020. Конусный, с шаровидным кончиком; красное кольцо — мелкая (fine) зернистость, для финишной обработки."
   },
   {
    "key": "dc3f3d7e",
-   "name": "MANI DIA-BURS TR-26F",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS TR-26F",
+   "ru": "MANI DIA-BURS TR-26F",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. Konussimon, yumaloq uchli; qizil halqa — nozik (fine) donadorlik, pardozlash uchun.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. Конусный, с закруглённым кончиком; красное кольцо — мелкая (fine) зернистость, для финишной обработки."
   },
   {
    "key": "1a88ba74",
-   "name": "MANI DIA-BURS CE-16F",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS CE-16F",
+   "ru": "MANI DIA-BURS CE-16F",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 198/017. Konussimon, o'tkir uchli; qizil halqa — nozik (fine) donadorlik, pardozlash uchun.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 198/017. Конусный, с острым кончиком; красное кольцо — мелкая (fine) зернистость, для финишной обработки."
   },
   {
    "key": "74d8b761",
-   "name": "MANI DIA-BURS CR-22F",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS CR-22F",
+   "ru": "MANI DIA-BURS CR-22F",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 288/013. Nozik konussimon, o'tkir uchli; qizil halqa — nozik (fine) donadorlik, pardozlash uchun.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 288/013. Тонкий конусный, с острым кончиком; красное кольцо — мелкая (fine) зернистость, для финишной обработки."
   },
   {
    "key": "65e0d57e",
-   "name": "MANI DIA-BURS BR-40",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS BR-40",
+   "ru": "MANI DIA-BURS BR-40",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 001/018. Sharsimon; ko'k halqa — o'rta (standart) donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 001/018. Шаровидный; синее кольцо — средняя (стандартная) зернистость."
   },
   {
    "key": "ee2a32de",
-   "name": "MANI DIA-BURS TC-21",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS TC-21",
+   "ru": "MANI DIA-BURS TC-21",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 160/014. Konussimon, o'tkir uchli; ko'k halqa — o'rta (standart) donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 160/014. Конусный, с острым кончиком; синее кольцо — средняя (стандартная) зернистость."
   },
   {
    "key": "2593015d",
-   "name": "MANI DIA-BURS BR-41",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS BR-41",
+   "ru": "MANI DIA-BURS BR-41",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 001/014. Sharsimon; ko'k halqa — o'rta (standart) donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 001/014. Шаровидный; синее кольцо — средняя (стандартная) зернистость."
   },
   {
    "key": "d3523511",
-   "name": "MANI DIA-BURS BC-42",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS BC-42",
+   "ru": "MANI DIA-BURS BC-42",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 002/014. Sharsimon, bo'yinli; ko'k halqa — o'rta (standart) donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 002/014. Шаровидный, с шейкой; синее кольцо — средняя (стандартная) зернистость."
   },
   {
    "key": "45b23c67",
-   "name": "MANI DIA-BURS TR-25",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "MANI DIA-BURS TR-25",
+   "ru": "MANI DIA-BURS TR-25",
+   "uz_info": "MANI (Yaponiya) DIA-BURS almaz bor, turbina uchun (Friction Grip, FG). Qutida 3 dona. ISO 199/016. Konussimon, yumaloq uchli; ko'k halqa — o'rta (standart) donadorlik.",
+   "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 199/016. Конусный, с закруглённым кончиком; синее кольцо — средняя (стандартная) зернистость."
   },
   {
    "key": "bb4c5861",
-   "name": "Charisma Smart + GLUMA 2 Bond to'plami (8×4 g)",
    "cat": 0,
-   "photo": true
+   "photo": true,
+   "uz": "Charisma Smart + GLUMA 2 Bond to'plami (8×4 g)",
+   "ru": "Набор Charisma Smart + GLUMA 2 Bond (8×4 г)",
+   "uz_info": "Kulzer (Germaniya) Charisma Smart — yorug'likda qotadigan, rentgenkontrast submikron-gibrid kompozit. To'plamda 8 ta shprits × 4 g turli rangda va GLUMA 2 Bond adgezivi (4 ml). Tabiiy estetika, yuqori mustahkamlik.",
+   "ru_info": "Kulzer (Германия) Charisma Smart — рентгеноконтрастный субмикронный гибридный композит светового отверждения. В наборе 8 шприцев × 4 г разных оттенков и адгезив GLUMA 2 Bond (4 мл). Естественная эстетика, высокая прочность."
   },
   {
    "key": "253244e2",
-   "name": "Mikroapplikatorlar VDS (400 dona) + Ergo dastak",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Mikroapplikatorlar VDS (400 dona) + Ergo dastak",
+   "ru": "Микроаппликаторы VDS (400 шт.) + ручка Ergo",
+   "uz_info": "Bir martalik mikroapplikatorlar, egiluvchan uchli. 400 dona, ergonomik Ergo dastak bilan. O'lchamlar: Cylinder Ø1,2 mm, Ultrafine Ø1,5 mm, Fine Ø2,0 mm, Regular Ø2,5 mm. Adgeziv, lak va boshqa materiallarni aniq surtish uchun.",
+   "ru_info": "Одноразовые микроаппликаторы с гибким кончиком. 400 шт., с эргономичной ручкой Ergo. Размеры: Cylinder Ø1,2 мм, Ultrafine Ø1,5 мм, Fine Ø2,0 мм, Regular Ø2,5 мм. Для точного нанесения адгезива, лака и других материалов."
   },
   {
    "key": "515f912b",
-   "name": "Air Prophy Unit (pesokstruy uchligi)",
    "cat": 6,
-   "photo": true
+   "photo": true,
+   "uz": "Air Prophy Unit (pesokstruy uchligi)",
+   "ru": "Air Prophy Unit (пескоструйный наконечник)",
+   "uz_info": "Air Prophy Unit — tish karashi va pigmentatsiyani tozalash uchun havo-kukunli uchlik (pesokstruy). Turbina shlangiga ulanadi, zanglamaydigan metall korpus. Samarali va bemorga qulay tozalash.",
+   "ru_info": "Air Prophy Unit — воздушно-порошковый (пескоструйный) наконечник для удаления зубного налёта и пигментации. Подключается к турбинному шлангу, корпус из нержавеющего металла. Эффективная и комфортная для пациента чистка."
   },
   {
    "key": "9a0d7ff4",
-   "name": "Artikain adrenalin bilan forte (Binergiya)",
    "cat": 1,
-   "photo": true
+   "photo": true,
+   "uz": "Artikain adrenalin bilan forte (Binergiya)",
+   "ru": "Артикаин с адреналином форте (Бинергия)",
+   "uz_info": "Binergiya (Rossiya) Artikain + epinefrin (40 mg + 0,01 mg)/ml, 1:100 000. Stomatologiyada infiltratsion va o'tkazuvchi anesteziya uchun. Qutida 50 karpula × 1,7 ml. Steril.",
+   "ru_info": "Бинергия (Россия). Артикаин + эпинефрин (40 мг + 0,01 мг)/мл, 1:100 000. Для инфильтрационной и проводниковой анестезии в стоматологии. В упаковке 50 карпул × 1,7 мл. Стерильно."
   },
   {
    "key": "ab3cf70e",
-   "name": "Amazing White Premium oqartirish tizimi",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Amazing White Premium oqartirish tizimi",
+   "ru": "Система отбеливания Amazing White Premium",
+   "uz_info": "Amazing White Professional Premium — klinikada tishlarni professional oqartirish tizimi. To'plamda oqartiruvchi gel shpritslari, Liquid Dam (milk himoyasi) va applikatorlar bor. Yuqori samara, uzoq muddatli natija.",
+   "ru_info": "Amazing White Professional Premium — система профессионального отбеливания зубов в клинике. В наборе шприцы с отбеливающим гелем, Liquid Dam (защита дёсен) и аппликаторы. Высокая эффективность, долговременный результат."
   },
   {
    "key": "cb3ae1ce",
-   "name": "OptiBond Solo Plus adgeziv (Kerr), 5 ml",
    "cat": 0,
-   "photo": true
+   "photo": true,
+   "uz": "OptiBond Solo Plus adgeziv (Kerr), 5 ml",
+   "ru": "Адгезив OptiBond Solo Plus (Kerr), 5 мл",
+   "uz_info": "Kerr OptiBond Solo Plus — universal bir komponentli adgeziv (bond). Mustahkam yopishish, tez va qulay ishlatiladi. Flakonda 5 ml.",
+   "ru_info": "Kerr OptiBond Solo Plus — универсальный однокомпонентный адгезив (бонд). Прочное сцепление, быстрое и удобное применение. Флакон 5 мл."
   },
   {
    "key": "c9c2cdff",
-   "name": "Stimul-OSS stomatologik gubka (Ø11 mm)",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Stimul-OSS stomatologik gubka (Ø11 mm)",
+   "ru": "Стоматологическая губка Стимул-Осс (Ø11 мм)",
+   "uz_info": "Xlorgeksidinli, gidroksiapatit va kollagen asosidagi stomatologik gubka. Tish sug'urilgandan keyin lunkaga qo'yiladi: antiseptik ta'sir, suyak to'qimasi regeneratsiyasi, qon to'xtatish, yallig'lanish profilaktikasi. Ø11 mm, 1 dona.",
+   "ru_info": "Стоматологическая губка с хлоргексидином на основе гидроксиапатита и коллагена. Помещается в лунку после удаления зуба: антисептическое действие, регенерация костной ткани, остановка кровотечения, профилактика воспаления. Ø11 мм, 1 шт."
   },
   {
    "key": "07a57ff7",
-   "name": "DiSiLan mahalliy anesteziya pastasi",
    "cat": 1,
-   "photo": true
+   "photo": true,
+   "uz": "DiSiLan mahalliy anesteziya pastasi",
+   "ru": "Паста для местной анестезии ДиСиЛан",
+   "uz_info": "DiSiLan — applikatsion (yuza) anesteziya uchun pasta, lidokain asosida. Tez ta'sir qiladi, bemorga qulay. Turli mevali ta'mlar: qora smorodina, apelsin, qulupnay, olcha, mango, klyukva.",
+   "ru_info": "ДиСиЛан — паста для аппликационной (поверхностной) анестезии на основе лидокаина. Быстрое действие, комфорт для пациента. Фруктовые вкусы: чёрная смородина, апельсин, клубника, вишня, манго, клюква."
   },
   {
    "key": "08acc861",
-   "name": "Palfique Estelite Paste kompozit (Tokuyama), 3,8 g",
    "cat": 0,
-   "photo": true
+   "photo": true,
+   "uz": "Palfique Estelite Paste kompozit (Tokuyama), 3,8 g",
+   "ru": "Композит Palfique Estelite Paste (Tokuyama), 3,8 г",
+   "uz_info": "Tokuyama Dental (Yaponiya) Palfique Estelite Paste — estetik restavratsiyalar uchun kompozit. A'lo estetika, yuqori mustahkamlik, uzoq xizmat. Shprits 3,8 g.",
+   "ru_info": "Tokuyama Dental (Япония) Palfique Estelite Paste — композит для эстетических реставраций. Отличная эстетика, высокая прочность, долгий срок службы. Шприц 3,8 г."
   },
   {
    "key": "be406b7f",
-   "name": "Estelite Σ Quick kompozit (Tokuyama), 3,8 g",
    "cat": 0,
-   "photo": true
+   "photo": true,
+   "uz": "Estelite Σ Quick kompozit (Tokuyama), 3,8 g",
+   "ru": "Композит Estelite Σ Quick (Tokuyama), 3,8 г",
+   "uz_info": "Tokuyama Dental (Yaponiya) Estelite Sigma Quick — tez qotadigan (~10 soniya) estetik kompozit. A'lo polirovka, tabiiy ko'rinish, yuqori mustahkamlik, ishlash oson. Shprits 2 ml (3,8 g).",
+   "ru_info": "Tokuyama Dental (Япония) Estelite Sigma Quick — быстроотверждаемый (~10 секунд) эстетический композит. Отличная полировка, естественный вид, высокая прочность, лёгкость в работе. Шприц 2 мл (3,8 г)."
   },
   {
    "key": "4d58ed1d",
-   "name": "Stomatologik salfetkalar (nagrudnik)",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Stomatologik salfetkalar (nagrudnik)",
+   "ru": "Стоматологические салфетки (нагрудники)",
+   "uz_info": "Bir martalik stomatologik salfetkalar (nagrudnik) — bemorni himoya qilish uchun. Yaxshi shimadi, suv o'tkazmaydi, yumshoq. Ko'p rangda mavjud.",
+   "ru_info": "Одноразовые стоматологические салфетки (нагрудники) для защиты пациента. Хорошо впитывают, не пропускают воду, мягкие. Доступны в разных цветах."
   },
   {
    "key": "173879fb",
-   "name": "HUGE Perfit ottisk materiali (Putty + Light Body)",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "HUGE Perfit ottisk materiali (Putty + Light Body)",
+   "ru": "Оттискной материал HUGE Perfit (Putty + Light Body)",
+   "uz_info": "HUGE Perfit — elastomer (silikon) ottisk materiali: Putty (qo'lda qoriladigan, 2×800 g) + Light Body (korrigiruyushiy). Detallarni aniq takrorlaydi, elastik tiklanishi va o'lcham barqarorligi yuqori.",
+   "ru_info": "HUGE Perfit — эластомерный (силиконовый) оттискной материал: Putty (ручного замешивания, 2×800 г) + Light Body (корригирующий). Точно воспроизводит детали, высокая эластичность и стабильность размеров."
   },
   {
    "key": "a418f050",
-   "name": "Zhermack Zetaplus ottisk materiali (Intro Kit)",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Zhermack Zetaplus ottisk materiali (Intro Kit)",
+   "ru": "Оттискной материал Zhermack Zetaplus (Intro Kit)",
+   "uz_info": "Zhermack (Italiya) Zetaplus — C-silikon ottisk materiali. Intro kit: Zetaplus putty, Oranwash L (korrigiruyushiy) va Indurent gel katalizatori. Yuqori aniqlik, tez qotish, barcha klinik holatlar uchun.",
+   "ru_info": "Zhermack (Италия) Zetaplus — C-силиконовый оттискной материал. Intro kit: Zetaplus putty, Oranwash L (корригирующий) и гель-катализатор Indurent. Высокая точность, быстрое отверждение, для любых клинических случаев."
   },
   {
    "key": "ae8bc064",
-   "name": "Skeller uchun nasadkalar Refine (5 dona)",
    "cat": 2,
-   "photo": true
+   "photo": true,
+   "uz": "Skeller uchun nasadkalar Refine (5 dona)",
+   "ru": "Насадки для скалера Refine (5 шт.)",
+   "uz_info": "Ultratovush skeller uchun nasadkalar (uchliklar), Refine. Yuqori sifatli po'lat, aniq va samarali ishlaydi, uzoq xizmat qiladi. To'plamda 5 dona. CE 0123.",
+   "ru_info": "Насадки для ультразвукового скалера Refine. Высококачественная сталь, точная и эффективная работа, долгий срок службы. В наборе 5 шт. CE 0123."
   },
   {
    "key": "44bbad31",
-   "name": "Woodpecker UDS-J ultratovush skeller",
    "cat": 6,
-   "photo": true
+   "photo": true,
+   "uz": "Woodpecker UDS-J ultratovush skeller",
+   "ru": "Ультразвуковой скалер Woodpecker UDS-J",
+   "uz_info": "Woodpecker UDS-J — ultratovush skeller: tish toshi va karashni tez va samarali tozalash. Past shovqin va vibratsiya, quvvati sozlanadi (1–9). Klinikalar uchun ishonchli, uzoq xizmat qiladi.",
+   "ru_info": "Woodpecker UDS-J — ультразвуковой скалер: быстрое и эффективное удаление зубного камня и налёта. Низкий уровень шума и вибрации, регулируемая мощность (1–9). Надёжный и долговечный выбор для клиник."
   },
   {
    "key": "8933cf30",
-   "name": "EsFlow A2 oquvchan kompozit (Spident)",
    "cat": 0,
-   "photo": true
+   "photo": true,
+   "uz": "EsFlow A2 oquvchan kompozit (Spident)",
+   "ru": "EsFlow A2, текучий композит (Spident)",
+   "uz_info": "Spident (Koreya) EsFlow — yorug'likda qotadigan oquvchan (flow) kompozit, A2 rang. Devorlarga yaxshi moslashadi, chekka germetikligi yuqori, tabiiy estetik natija. Qadoqda 2 ta shprits × 2 g.",
+   "ru_info": "Spident (Корея) EsFlow — текучий (flow) композит светового отверждения, оттенок A2. Хорошая адаптация к стенкам, высокая краевая герметичность, естественный эстетический результат. В упаковке 2 шприца × 2 г."
   },
   {
    "key": "a1651758",
-   "name": "B&E Flow A1 oquvchan kompozit (2×1,2 ml)",
    "cat": 0,
-   "photo": true
+   "photo": true,
+   "uz": "B&E Flow A1 oquvchan kompozit (2×1,2 ml)",
+   "ru": "B&E Flow A1, текучий композит (2×1,2 мл)",
+   "uz_info": "B&E Korea (Koreya) B&E Flow — yorug'likda qotadigan oquvchan (flowable) kompozit, A1 rang. Yuqori oquvchanlik, tabiiy estetik ko'rinish, oson qo'llanadi, ishonchli mustahkamlik. Qadoqda 2 ta shprits × 1,2 ml (2,0 g).",
+   "ru_info": "B&E Korea (Корея) B&E Flow — текучий (flowable) композит светового отверждения, оттенок A1. Высокая текучесть, естественная эстетика, удобство нанесения, надёжная прочность. В упаковке 2 шприца × 1,2 мл (2,0 г)."
   },
   {
    "key": "2f175390",
-   "name": "B&E Flow A3 oquvchan kompozit (2×1,2 ml)",
    "cat": 0,
-   "photo": true
+   "photo": true,
+   "uz": "B&E Flow A3 oquvchan kompozit (2×1,2 ml)",
+   "ru": "B&E Flow A3, текучий композит (2×1,2 мл)",
+   "uz_info": "B&E Korea (Koreya) B&E Flow — yorug'likda qotadigan oquvchan (flowable) kompozit, A3 rang. Yuqori oquvchanlik, tabiiy estetik ko'rinish, oson qo'llanadi, ishonchli mustahkamlik. Qadoqda 2 ta shprits × 1,2 ml (2,0 g).",
+   "ru_info": "B&E Korea (Корея) B&E Flow — текучий (flowable) композит светового отверждения, оттенок A3. Высокая текучесть, естественная эстетика, удобство нанесения, надёжная прочность. В упаковке 2 шприца × 1,2 мл (2,0 г)."
   },
   {
    "key": "b7f29337",
-   "name": "B&E INO oquvchan kompozit — Base & Liner (2×1,2 ml)",
    "cat": 0,
-   "photo": true
+   "photo": true,
+   "uz": "B&E INO oquvchan kompozit — Base & Liner (2×1,2 ml)",
+   "ru": "B&E INO, текучий композит — Base & Liner (2×1,2 мл)",
+   "uz_info": "B&E Korea (Koreya) B&E INO — yorug'likda qotadigan oquvchan kompozit, bazaviy qatlam va liner (Base & Liner) uchun. Oqimchan konsistensiya, bo'shliqlarni ishonchli to'ldiradi, devorlarga mukammal moslashadi. Qadoqda 2 ta shprits × 1,2 ml.",
+   "ru_info": "B&E Korea (Корея) B&E INO — текучий композит светового отверждения для базового слоя и лайнера (Base & Liner). Текучая консистенция, надёжно заполняет пустоты, отлично адаптируется к стенкам. В упаковке 2 шприца × 1,2 мл."
   },
   {
    "key": "d5b601c7",
-   "name": "Blossom nitril perchatka (lila)",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Blossom nitril perchatka (lila)",
+   "ru": "Нитриловые перчатки Blossom (лиловые)",
+   "uz_info": "Blossom nitril tekshiruv perchatkalari, lila (binafsha) rang. Pudrasiz, teksturali (qo'ldan sirpanmaydi), ikki qo'lga mos, steril emas, bir martalik. Qutida 100 dona.\nMavjud o'lchamlar: XS",
+   "ru_info": "Нитриловые смотровые перчатки Blossom, лиловые (фиолетовые). Неопудренные, текстурированные (не скользят), на обе руки, нестерильные, одноразовые. В упаковке 100 шт.\nДоступные размеры: XS"
   },
   {
    "key": "2137dbc3",
-   "name": "Qualident sterilizatsiya rulon SR-001 — 50 mm × 200 m",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Qualident sterilizatsiya rulon SR-001 — 50 mm × 200 m",
+   "ru": "Рулон для стерилизации Qualident SR-001 — 50 мм × 200 м",
+   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 50 mm (2\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
+   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 50 мм (2\"), длина 200 м. С индикаторами стерилизации."
   },
   {
    "key": "d8b6cc17",
-   "name": "Qualident sterilizatsiya rulon SR-002 — 55 mm × 200 m",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Qualident sterilizatsiya rulon SR-002 — 55 mm × 200 m",
+   "ru": "Рулон для стерилизации Qualident SR-002 — 55 мм × 200 м",
+   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 55 mm (2,2\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
+   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 55 мм (2,2\"), длина 200 м. С индикаторами стерилизации."
   },
   {
    "key": "d895b045",
-   "name": "Qualident sterilizatsiya rulon SR-003 — 75 mm × 200 m",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Qualident sterilizatsiya rulon SR-003 — 75 mm × 200 m",
+   "ru": "Рулон для стерилизации Qualident SR-003 — 75 мм × 200 м",
+   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 75 mm (3\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
+   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 75 мм (3\"), длина 200 м. С индикаторами стерилизации."
   },
   {
    "key": "aef86ab3",
-   "name": "Qualident sterilizatsiya rulon SR-004 — 100 mm × 200 m",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Qualident sterilizatsiya rulon SR-004 — 100 mm × 200 m",
+   "ru": "Рулон для стерилизации Qualident SR-004 — 100 мм × 200 м",
+   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 100 mm (4\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
+   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 100 мм (4\"), длина 200 м. С индикаторами стерилизации."
   },
   {
    "key": "b89594ea",
-   "name": "Qualident sterilizatsiya rulon SR-005 — 125 mm × 200 m",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Qualident sterilizatsiya rulon SR-005 — 125 mm × 200 m",
+   "ru": "Рулон для стерилизации Qualident SR-005 — 125 мм × 200 м",
+   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 125 mm (5\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
+   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 125 мм (5\"), длина 200 м. С индикаторами стерилизации."
   },
   {
    "key": "d9da2595",
-   "name": "Qualident sterilizatsiya rulon SR-006 — 150 mm × 200 m",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Qualident sterilizatsiya rulon SR-006 — 150 mm × 200 m",
+   "ru": "Рулон для стерилизации Qualident SR-006 — 150 мм × 200 м",
+   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 150 mm (6\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
+   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 150 мм (6\"), длина 200 м. С индикаторами стерилизации."
   },
   {
    "key": "14f087ce",
-   "name": "Qualident sterilizatsiya rulon SR-007 — 200 mm × 200 m",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Qualident sterilizatsiya rulon SR-007 — 200 mm × 200 m",
+   "ru": "Рулон для стерилизации Qualident SR-007 — 200 мм × 200 м",
+   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 200 mm (8\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
+   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 200 мм (8\"), длина 200 м. С индикаторами стерилизации."
   },
   {
    "key": "bb9399d8",
-   "name": "Qualident sterilizatsiya rulon SR-008 — 250 mm × 200 m",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Qualident sterilizatsiya rulon SR-008 — 250 mm × 200 m",
+   "ru": "Рулон для стерилизации Qualident SR-008 — 250 мм × 200 м",
+   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 250 mm (10\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
+   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 250 мм (10\"), длина 200 м. С индикаторами стерилизации."
   },
   {
    "key": "8d3deb92",
-   "name": "Qualident sterilizatsiya rulon SR-009 — 300 mm × 200 m",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Qualident sterilizatsiya rulon SR-009 — 300 mm × 200 m",
+   "ru": "Рулон для стерилизации Qualident SR-009 — 300 мм × 200 м",
+   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 300 mm (12\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
+   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 300 мм (12\"), длина 200 м. С индикаторами стерилизации."
   },
   {
    "key": "aa5edc6c",
-   "name": "Qualident sterilizatsiya rulon SR-010 — 350 mm × 200 m",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Qualident sterilizatsiya rulon SR-010 — 350 mm × 200 m",
+   "ru": "Рулон для стерилизации Qualident SR-010 — 350 мм × 200 м",
+   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 350 mm (14\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
+   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 350 мм (14\"), длина 200 м. С индикаторами стерилизации."
   },
   {
    "key": "d9eac485",
-   "name": "Qualident sterilizatsiya rulon SR-011 — 400 mm × 200 m",
    "cat": 4,
-   "photo": true
+   "photo": true,
+   "uz": "Qualident sterilizatsiya rulon SR-011 — 400 mm × 200 m",
+   "ru": "Рулон для стерилизации Qualident SR-011 — 400 мм × 200 м",
+   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 400 mm (16\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
+   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 400 мм (16\"), длина 200 м. С индикаторами стерилизации."
   },
   {
    "key": "8ea91ecc",
-   "name": "Avtoklav B klass 23 L (sensorli ekran)",
    "cat": 6,
-   "photo": true
+   "photo": true,
+   "uz": "Avtoklav B klass 23 L (sensorli ekran)",
+   "ru": "Автоклав класса B, 23 л (сенсорный экран)",
+   "uz_info": "B klass avtoklav-sterilizator, kamera 23 L. Sensorli (touchscreen) boshqaruv ekrani, bir nechta dastur (121°C / 134°C), vakuumli quritish, xavfsizlik himoyasi. Stomatologik instrumentlarni to'liq sterilizatsiya qiladi.",
+   "ru_info": "Автоклав-стерилизатор класса B, камера 23 л. Сенсорный (touchscreen) экран управления, несколько программ (121°C / 134°C), вакуумная сушка, защита безопасности. Полная стерилизация стоматологических инструментов."
   },
   {
    "key": "e27eb8e0",
-   "name": "Kraft paketlar (250 dona)",
    "cat": 4,
-   "photo": false
+   "photo": false,
+   "uz": "Kraft paketlar (250 dona)",
+   "ru": "Крафт-пакеты (250 шт.)",
+   "uz_info": "Kraft paketlar, 250 dona.",
+   "ru_info": "Крафт-пакеты, 250 шт."
   }
  ]
 }
