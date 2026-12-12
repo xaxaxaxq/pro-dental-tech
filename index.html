@@ -1,18 +1,28 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="uz">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pro Dental Tech — HAGER stomatologik kreslolari Toshkentda</title>
 <meta name="description" content="HAGER H5, G3, G6, G1 va P3 stomatologik kreslolari to'liq komplekt bilan. 2 yil kafolat va bepul servis, butun O'zbekiston bo'ylab bepul yetkazish va o'rnatish. Toshkent, Yunusobod 17-kvartal.">
+<meta name="theme-color" content="#0b2a45">
 <link rel="canonical" href="https://prodentaltech.uz/">
 <link rel="icon" href="img/logo.jpg">
+<link rel="apple-touch-icon" href="img/logo.jpg">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="uz_UZ">
+<meta property="og:site_name" content="Pro Dental Tech">
 <meta property="og:title" content="Pro Dental Tech — HAGER stomatologik kreslolari">
 <meta property="og:description" content="To'liq komplekt, 2 yil kafolat, bepul yetkazish va o'rnatish. ☎️ +998 94 688 56 06">
-<meta property="og:image" content="https://prodentaltech.uz/img/logo.jpg">
+<meta property="og:image" content="https://prodentaltech.uz/img/og-banner.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:url" content="https://prodentaltech.uz/">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://prodentaltech.uz/img/og-banner.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -21,197 +31,577 @@
   "legalName": "PRO DENTAL TECH MChJ",
   "description": "HAGER stomatologik kreslolarining O'zbekistondagi rasmiy dileri va stomatologik materiallar do'koni",
   "geo": { "@type": "GeoCoordinates", "latitude": 41.369245, "longitude": 69.310083 },
-  "image": "https://prodentaltech.uz/img/logo.jpg",
+  "image": "https://prodentaltech.uz/img/og-banner.jpg",
+  "logo": "https://prodentaltech.uz/img/logo.jpg",
   "url": "https://prodentaltech.uz/",
   "telephone": ["+998946885606", "+998999935106"],
-  "address": { "@type": "PostalAddress", "streetAddress": "Yunusobod 17-kvartal (M Cosmetics yonida)", "addressLocality": "Toshkent", "addressCountry": "UZ" },
+  "priceRange": "$2400 – $2900",
+  "currenciesAccepted": "UZS, USD",
+  "address": { "@type": "PostalAddress", "streetAddress": "Yunusobod 17-kvartal («Здоровье Дети» klinikasi yonida)", "addressLocality": "Toshkent", "addressCountry": "UZ" },
   "openingHours": "Mo-Sa 09:00-18:00",
-  "sameAs": ["https://instagram.com/pro_dental_tech", "https://instagram.com/hager_uzbekistan", "https://t.me/pro_dental_shop", "https://www.youtube.com/@Hager_uzbekistan"]
+  "sameAs": ["https://instagram.com/pro_dental_tech_", "https://instagram.com/hager_uzbekistan", "https://t.me/pro_dental_shop", "https://www.youtube.com/@Hager_uzbekistan"],
+  "makesOffer": [
+    { "@type": "Offer", "price": "2400", "priceCurrency": "USD", "itemOffered": { "@type": "Product", "name": "HAGER H5 stomatologik kreslo", "brand": "HAGER", "image": "https://prodentaltech.uz/img/h5.jpg" } },
+    { "@type": "Offer", "price": "2700", "priceCurrency": "USD", "itemOffered": { "@type": "Product", "name": "HAGER G3 stomatologik kreslo", "brand": "HAGER", "image": "https://prodentaltech.uz/img/g3.jpg" } },
+    { "@type": "Offer", "price": "2700", "priceCurrency": "USD", "itemOffered": { "@type": "Product", "name": "HAGER G6 stomatologik kreslo", "brand": "HAGER", "image": "https://prodentaltech.uz/img/g6.jpg" } },
+    { "@type": "Offer", "price": "2900", "priceCurrency": "USD", "itemOffered": { "@type": "Product", "name": "HAGER G1 stomatologik kreslo", "brand": "HAGER", "image": "https://prodentaltech.uz/img/g1.jpg" } },
+    { "@type": "Offer", "price": "2900", "priceCurrency": "USD", "itemOffered": { "@type": "Product", "name": "HAGER P3 stomatologik kreslo", "brand": "HAGER", "image": "https://prodentaltech.uz/img/p3.jpg" } }
+  ]
 }
 </script>
 <style>
-  :root { --blue:#0a6ebd; --dark:#0b2a45; --light:#eef6fc; --text:#22313f; --tg:#229ed9; }
+  :root {
+    --navy:#0b2a45; --navy2:#0f3a5f; --blue:#0a6ebd; --sky:#e9f3fb; --sky2:#d7e9f7;
+    --text:#1f2d3a; --muted:#5b6b7a; --line:#e3ebf2; --tg:#229ed9; --accent:#f39c32; --ok:#1fae6b;
+    --r:18px; --shadow:0 10px 30px rgba(11,42,69,.08);
+  }
   * { box-sizing:border-box; margin:0; padding:0; }
-  body { font-family:system-ui, Segoe UI, Arial, sans-serif; color:var(--text); background:#fff; line-height:1.6; }
-  .wrap { max-width:1100px; margin:0 auto; padding:0 16px; }
-  header { position:sticky; top:0; background:#fff; box-shadow:0 2px 8px rgba(0,0,0,.06); z-index:10; }
-  header .wrap { display:flex; align-items:center; justify-content:space-between; height:70px; gap:12px; }
-  .logo { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--dark); font-weight:800; font-size:1.3rem; }
-  .logo img { width:52px; height:52px; border-radius:50%; }
-  .logo span b { color:var(--blue); }
-  nav { display:flex; align-items:center; }
-  nav a { margin-left:20px; color:var(--dark); text-decoration:none; font-weight:500; }
+  html { scroll-behavior:smooth; scroll-padding-top:80px; }
+  body { font-family:'Manrope', system-ui, 'Segoe UI', Arial, sans-serif; color:var(--text); background:#fff; line-height:1.6; -webkit-font-smoothing:antialiased; }
+  img { max-width:100%; display:block; }
+  a { color:inherit; }
+  .wrap { max-width:1160px; margin:0 auto; padding:0 20px; }
+  svg.i { width:24px; height:24px; flex:none; stroke:currentColor; fill:none; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+
+  /* Header */
+  header { position:sticky; top:0; z-index:50; background:rgba(255,255,255,.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:72px; gap:16px; }
+  .logo { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--navy); font-weight:800; font-size:1.25rem; letter-spacing:-.01em; }
+  .logo img { width:46px; height:46px; border-radius:50%; }
+  .logo b { color:var(--blue); }
+  nav { display:flex; align-items:center; gap:26px; }
+  nav a { color:var(--navy); text-decoration:none; font-weight:600; font-size:.95rem; }
   nav a:hover { color:var(--blue); }
-  .lang { margin-left:20px; border:2px solid var(--blue); background:#fff; color:var(--blue); font-weight:700; border-radius:20px; padding:4px 12px; cursor:pointer; font-size:.9rem; }
-  .hero { background:linear-gradient(135deg,var(--blue),var(--dark)); color:#fff; padding:70px 0; text-align:center; }
-  .hero > .wrap > img { width:150px; height:150px; border-radius:50%; margin-bottom:16px; }
-  .hero h1 { font-size:clamp(2rem,5vw,3rem); margin-bottom:12px; }
-  .hero p { font-size:1.15rem; opacity:.9; margin-bottom:28px; }
-  .btns { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
-  .btn { display:inline-block; background:#fff; color:var(--blue); padding:14px 26px; border-radius:30px; font-weight:700; text-decoration:none; }
-  .btn.tg { background:var(--tg); color:#fff; }
-  section { padding:70px 0; }
-  h2 { text-align:center; font-size:2rem; color:var(--dark); margin-bottom:40px; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:24px; }
-  .card { background:var(--light); border-radius:16px; overflow:hidden; }
-  .card img { width:100%; aspect-ratio:1; object-fit:cover; display:block; }
-  .card > div { padding:20px; }
-  .card h3 { color:var(--dark); margin-bottom:6px; }
-  .price { color:var(--blue); font-weight:800; font-size:1.3rem; margin-top:8px; }
-  .som { color:#5b6b7a; font-size:.95rem; }
-  .card .btn { margin-top:14px; font-size:.95rem; padding:10px 20px; }
-  .perks { max-width:800px; margin:40px auto 0; background:var(--light); border-radius:16px; padding:24px 28px; }
-  .perks li { margin:6px 0 6px 18px; }
-  .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px; }
-  .gallery figure { background:var(--light); border-radius:12px; overflow:hidden; }
-  .gallery img { width:100%; aspect-ratio:3/4; object-fit:cover; display:block; }
-  .gallery figcaption { padding:10px 12px; font-size:.95rem; font-weight:600; color:var(--dark); }
-  h3.sub { text-align:center; color:var(--dark); margin:40px 0 20px; font-size:1.4rem; }
-  .contact { background:var(--light); }
-  .contact .grid { text-align:center; }
-  a.cl { color:var(--blue); text-decoration:none; font-weight:700; font-size:1.1rem; display:block; }
-  .map { margin-top:30px; border-radius:16px; overflow:hidden; }
-  .map iframe { width:100%; height:380px; border:0; display:block; }
-  footer { background:var(--dark); color:#cfe3f5; text-align:center; padding:20px 0; }
-  @media (max-width:640px){ nav a { display:none; } .logo { font-size:1.1rem; } }
+  .head-call { display:flex; align-items:center; gap:8px; background:var(--navy); color:#fff !important; padding:9px 16px; border-radius:30px; font-size:.9rem !important; }
+  .head-call svg { width:18px; height:18px; }
+  .lang { border:2px solid var(--blue); background:#fff; color:var(--blue); font:inherit; font-weight:800; border-radius:20px; padding:3px 12px; cursor:pointer; font-size:.85rem; }
+
+  /* Buttons */
+  .btns { display:flex; gap:12px; flex-wrap:wrap; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:14px 24px; border-radius:40px; font-weight:700; text-decoration:none; border:0; cursor:pointer; transition:transform .15s, box-shadow .15s, background .15s; }
+  .btn:hover { transform:translateY(-2px); }
+  .btn svg { width:20px; height:20px; }
+  .btn-white { background:#fff; color:var(--navy); box-shadow:0 6px 20px rgba(0,0,0,.15); }
+  .btn-tg { background:var(--tg); color:#fff; box-shadow:0 6px 20px rgba(34,158,217,.35); }
+  .btn-tg:hover { background:#1b8cc2; }
+  .btn-ghost { background:transparent; color:#fff; border:2px solid rgba(255,255,255,.5); }
+
+  /* Hero */
+  .hero { position:relative; overflow:hidden; color:#fff; background:radial-gradient(1200px 600px at 85% 10%, #1a6fb5 0%, transparent 60%), linear-gradient(135deg, var(--navy) 0%, #0d3557 55%, #0a4a82 100%); }
+  .hero::after { content:""; position:absolute; inset:0; background-image:radial-gradient(rgba(255,255,255,.08) 1px, transparent 1px); background-size:22px 22px; pointer-events:none; mask-image:linear-gradient(to bottom, #000, transparent 85%); }
+  .hero .wrap { position:relative; z-index:1; display:grid; grid-template-columns:1.1fr .9fr; gap:48px; align-items:center; padding-top:64px; padding-bottom:72px; }
+  .badge { display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.2); padding:6px 14px; border-radius:30px; font-size:.85rem; font-weight:700; margin-bottom:20px; }
+  .badge i { width:8px; height:8px; border-radius:50%; background:#4ade80; box-shadow:0 0 0 4px rgba(74,222,128,.25); }
+  .hero h1 { font-size:clamp(2rem, 4.4vw, 3.3rem); line-height:1.12; letter-spacing:-.02em; font-weight:800; margin-bottom:18px; }
+  .hero h1 em { font-style:normal; color:#7cc4ff; }
+  .hero .lead { font-size:1.1rem; opacity:.88; margin-bottom:22px; max-width:540px; }
+  .from { display:flex; align-items:baseline; gap:10px; margin-bottom:26px; }
+  .from span { opacity:.75; }
+  .from b { font-size:2rem; font-weight:800; }
+  .chips { display:flex; flex-wrap:wrap; gap:10px 22px; margin-top:28px; font-size:.92rem; opacity:.92; }
+  .chips div { display:flex; align-items:center; gap:8px; }
+  .chips svg { width:20px; height:20px; color:#7cc4ff; }
+  .hero-media { position:relative; }
+  .hero-media .photo { border-radius:28px; overflow:hidden; box-shadow:0 30px 60px rgba(0,0,0,.35); border:6px solid rgba(255,255,255,.12); aspect-ratio:4/4.3; }
+  .hero-media .photo img { width:100%; height:100%; object-fit:cover; }
+  .float { position:absolute; background:#fff; color:var(--navy); border-radius:16px; padding:12px 16px; display:flex; align-items:center; gap:12px; box-shadow:0 14px 34px rgba(0,0,0,.22); font-size:.88rem; line-height:1.3; }
+  .float b { display:block; font-size:1rem; }
+  .float .ic { width:40px; height:40px; border-radius:12px; display:grid; place-items:center; background:var(--sky); color:var(--blue); }
+  .float.f1 { left:-28px; bottom:42px; }
+  .float.f2 { right:-18px; top:30px; }
+  .float.f2 .ic { background:#fff3e3; color:var(--accent); }
+
+  /* Stats */
+  .stats { margin-top:-36px; position:relative; z-index:2; }
+  .stats .box { background:#fff; border-radius:var(--r); box-shadow:var(--shadow); display:grid; grid-template-columns:repeat(4,1fr); border:1px solid var(--line); }
+  .stats .box > div { padding:22px 24px; border-left:1px solid var(--line); }
+  .stats .box > div:first-child { border-left:0; }
+  .stats b { display:block; font-size:1.6rem; color:var(--navy); font-weight:800; line-height:1.2; }
+  .stats span { color:var(--muted); font-size:.9rem; }
+
+  /* Sections */
+  section { padding:88px 0; }
+  .eyebrow { display:block; text-align:center; color:var(--blue); font-weight:800; font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; margin-bottom:10px; }
+  h2 { text-align:center; font-size:clamp(1.7rem, 3vw, 2.3rem); color:var(--navy); letter-spacing:-.02em; line-height:1.2; margin-bottom:14px; }
+  .sub { text-align:center; color:var(--muted); max-width:640px; margin:0 auto 46px; }
+
+  /* Product cards */
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(min(300px,100%),1fr)); gap:26px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:22px; overflow:hidden; display:flex; flex-direction:column; transition:transform .2s, box-shadow .2s; }
+  .card:hover { transform:translateY(-6px); box-shadow:0 22px 44px rgba(11,42,69,.13); }
+  .card .media { position:relative; background:var(--sky); aspect-ratio:1080/1182; overflow:hidden; }
+  .card .media img { width:100%; height:100%; object-fit:cover; transition:transform .5s; }
+  .card:hover .media img { transform:scale(1.04); }
+  .tag { position:absolute; top:14px; left:14px; background:var(--accent); color:#fff; font-size:.75rem; font-weight:800; padding:5px 12px; border-radius:20px; letter-spacing:.03em; }
+  .tag.dark { background:var(--navy); }
+  .card .body { padding:22px 22px 24px; display:flex; flex-direction:column; flex:1; }
+  .card h3 { color:var(--navy); font-size:1.3rem; font-weight:800; }
+  .card .desc { color:var(--muted); font-size:.95rem; margin:4px 0 14px; }
+  .feat { list-style:none; display:grid; gap:6px; margin-bottom:18px; font-size:.9rem; }
+  .feat li { display:flex; align-items:center; gap:8px; }
+  .feat svg { width:18px; height:18px; color:var(--ok); }
+  .colors { display:flex; align-items:center; gap:6px; font-size:.82rem; color:var(--muted); margin-bottom:16px; }
+  .colors i { width:16px; height:16px; border-radius:50%; border:2px solid #fff; box-shadow:0 0 0 1px var(--line); }
+  .card .foot { margin-top:auto; display:flex; align-items:flex-end; justify-content:space-between; gap:12px; padding-top:16px; border-top:1px dashed var(--line); }
+  .price { color:var(--navy); font-weight:800; font-size:1.6rem; line-height:1.1; }
+  .som { color:var(--muted); font-size:.82rem; }
+  .card .btn { padding:11px 18px; font-size:.9rem; }
+
+  /* Kit */
+  .kit { background:var(--sky); }
+  .kit-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+  .kit-item { background:#fff; border-radius:16px; padding:18px; display:flex; align-items:center; gap:14px; font-weight:600; color:var(--navy); font-size:.95rem; line-height:1.35; border:1px solid var(--line); }
+  .kit-item .ic { width:46px; height:46px; border-radius:14px; background:var(--sky); color:var(--blue); display:grid; place-items:center; flex:none; }
+  .kit-item small { display:block; color:var(--muted); font-weight:500; font-size:.8rem; }
+  .gift { margin-top:22px; background:linear-gradient(90deg, #fff6ea, #fff); border:1px solid #ffe1b8; border-radius:16px; padding:16px 20px; display:flex; align-items:center; gap:14px; font-weight:700; color:var(--navy); }
+  .gift .ic { color:var(--accent); }
+
+  /* Benefits */
+  .ben-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+  .ben { padding:28px; border-radius:20px; border:1px solid var(--line); background:#fff; }
+  .ben .ic { width:54px; height:54px; border-radius:16px; display:grid; place-items:center; background:linear-gradient(135deg, var(--blue), var(--navy)); color:#fff; margin-bottom:18px; }
+  .ben .ic svg { width:26px; height:26px; }
+  .ben h3 { color:var(--navy); font-size:1.12rem; margin-bottom:6px; }
+  .ben p { color:var(--muted); font-size:.95rem; }
+
+  /* Steps */
+  .steps-sec { background:var(--navy); color:#fff; position:relative; overflow:hidden; }
+  .steps-sec h2 { color:#fff; }
+  .steps-sec .sub { color:rgba(255,255,255,.7); }
+  .steps-sec .eyebrow { color:#7cc4ff; }
+  .steps { display:grid; grid-template-columns:repeat(4,1fr); gap:22px; counter-reset:s; }
+  .step { position:relative; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12); border-radius:20px; padding:26px 22px; }
+  .step::before { counter-increment:s; content:counter(s); width:42px; height:42px; border-radius:50%; background:var(--blue); display:grid; place-items:center; font-weight:800; margin-bottom:16px; }
+  .step h3 { font-size:1.05rem; margin-bottom:6px; }
+  .step p { color:rgba(255,255,255,.72); font-size:.92rem; }
+
+  /* Trade-in + materials */
+  .duo { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+  .promo { border-radius:24px; padding:36px; position:relative; overflow:hidden; }
+  .promo h3 { font-size:1.5rem; color:var(--navy); margin-bottom:10px; letter-spacing:-.01em; }
+  .promo p { color:var(--muted); margin-bottom:22px; }
+  .promo .big { position:absolute; right:-20px; bottom:-30px; width:180px; height:180px; opacity:.09; color:var(--navy); }
+  .promo .big svg { width:100%; height:100%; stroke-width:1.2; }
+  .promo.a { background:linear-gradient(135deg, #fff4e5, #ffe7c7); }
+  .promo.b { background:linear-gradient(135deg, #e6f4fc, #cfe8f8); }
+  .btn-navy { background:var(--navy); color:#fff; }
+
+  /* Contact */
+  .contact { background:var(--sky); }
+  .c-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+  .c-card { background:#fff; border-radius:18px; padding:24px; border:1px solid var(--line); }
+  .c-card .ic { width:44px; height:44px; border-radius:12px; background:var(--sky); color:var(--blue); display:grid; place-items:center; margin-bottom:14px; }
+  .c-card h3 { font-size:.85rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin-bottom:6px; }
+  .c-card a, .c-card .v { display:block; color:var(--navy); font-weight:700; text-decoration:none; line-height:1.5; }
+  .c-card a:hover { color:var(--blue); }
+  .c-card .note { color:var(--muted); font-size:.88rem; font-weight:500; }
+  .map { margin-top:24px; border-radius:22px; overflow:hidden; border:1px solid var(--line); box-shadow:var(--shadow); }
+  .map iframe { width:100%; height:400px; border:0; display:block; }
+
+  /* Footer */
+  footer { background:var(--navy); color:#b9d2e8; padding:46px 0 28px; font-size:.92rem; }
+  .f-top { display:flex; justify-content:space-between; gap:30px; flex-wrap:wrap; padding-bottom:26px; border-bottom:1px solid rgba(255,255,255,.1); }
+  footer .logo { color:#fff; }
+  footer .logo b { color:#7cc4ff; }
+  .f-links { display:flex; gap:22px; flex-wrap:wrap; align-items:center; }
+  .f-links a { text-decoration:none; color:#dbe9f6; font-weight:600; }
+  .f-links a:hover { color:#fff; }
+  .f-bot { padding-top:20px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; opacity:.85; }
+
+  /* Floating & mobile bar */
+  .fab { position:fixed; right:22px; bottom:22px; z-index:60; width:60px; height:60px; border-radius:50%; background:var(--tg); color:#fff; display:grid; place-items:center; box-shadow:0 10px 26px rgba(34,158,217,.45); animation:pulse 2.4s infinite; }
+  .fab svg { width:30px; height:30px; }
+  @keyframes pulse { 0%{box-shadow:0 0 0 0 rgba(34,158,217,.5)} 70%{box-shadow:0 0 0 16px rgba(34,158,217,0)} 100%{box-shadow:0 0 0 0 rgba(34,158,217,0)} }
+  .mbar { display:none; }
+
+  /* Reveal */
+  .rv { opacity:0; transform:translateY(22px); transition:opacity .6s ease, transform .6s ease; }
+  .rv.in { opacity:1; transform:none; }
+  @media (prefers-reduced-motion:reduce){ .rv{opacity:1;transform:none;transition:none} .fab{animation:none} html{scroll-behavior:auto} }
+
+  @media (max-width:980px){
+    .hero .wrap { grid-template-columns:1fr; gap:36px; padding-top:44px; }
+    .hero-media { max-width:460px; margin:0 auto; width:100%; }
+    .stats .box { grid-template-columns:repeat(2,1fr); }
+    .stats .box > div:nth-child(3) { border-left:0; }
+    .stats .box > div:nth-child(n+3) { border-top:1px solid var(--line); }
+    .ben-grid, .steps { grid-template-columns:repeat(2,1fr); }
+    .c-grid { grid-template-columns:repeat(2,1fr); }
+    .duo { grid-template-columns:1fr; }
+  }
+  @media (max-width:720px){
+    nav a:not(.head-call) { display:none; }
+    .head-call span { display:none; }
+    .head-call { padding:9px; }
+    section { padding:64px 0; }
+    .float.f1 { left:8px; bottom:16px; } .float.f2 { right:8px; top:14px; }
+    .ben-grid, .steps, .c-grid { grid-template-columns:1fr; }
+    .kit-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+    .kit-item { padding:14px; gap:10px; font-size:.88rem; }
+    .kit-item .ic { width:38px; height:38px; }
+    .stats b { font-size:1.3rem; }
+    .stats .box > div { padding:16px; }
+    .promo { padding:28px 24px; }
+    .fab { display:none; }
+    body { padding-bottom:70px; }
+    .mbar { display:grid; grid-template-columns:1fr 1fr; gap:10px; position:fixed; left:0; right:0; bottom:0; z-index:60; padding:10px 12px calc(10px + env(safe-area-inset-bottom)); background:rgba(255,255,255,.96); backdrop-filter:blur(8px); border-top:1px solid var(--line); }
+    .mbar .btn { padding:12px; font-size:.95rem; }
+    .mbar .call { background:var(--navy); color:#fff; }
+  }
+
+
+  /* Premium refinement: keeps the existing Pro Dental Tech visual identity */
+  :root { --navy:#09263f; --navy2:#103b60; --blue:#0878c9; --sky:#eef5fa; --text:#182b3b; --muted:#617283; --line:#e4ebf1; --r:20px; --shadow:0 14px 38px rgba(9,38,63,.09); }
+  body { letter-spacing:-.012em; }
+  header { background:rgba(255,255,255,.94); box-shadow:0 4px 22px rgba(9,38,63,.035); }
+  .logo img { box-shadow:0 3px 12px rgba(9,38,63,.12); }
+  nav a { transition:color .2s ease; }
+  .btn { box-shadow:0 8px 20px rgba(9,38,63,.10); transition:transform .22s ease, box-shadow .22s ease, background .22s ease; }
+  .btn:hover { transform:translateY(-3px); box-shadow:0 13px 28px rgba(9,38,63,.16); }
+  .hero { background:radial-gradient(ellipse at 82% 12%, rgba(45,145,214,.38), transparent 38%), linear-gradient(128deg,#071f35 0%,#0b3456 58%,#07518a 100%); }
+  .hero .wrap { padding-top:72px; padding-bottom:82px; }
+  .hero h1 { letter-spacing:-.045em; }
+  .hero .lead { line-height:1.75; }
+  .hero-media .photo { border-radius:30px; border:5px solid rgba(255,255,255,.18); box-shadow:0 34px 80px rgba(0,0,0,.32); }
+  .stats .box { box-shadow:0 18px 46px rgba(9,38,63,.10); border-radius:22px; }
+  section { padding-top:96px; padding-bottom:96px; }
+  h2 { letter-spacing:-.04em; }
+  .card { border-radius:24px; box-shadow:0 5px 20px rgba(9,38,63,.035); }
+  .card:hover { box-shadow:0 24px 54px rgba(9,38,63,.14); }
+  .card .media { background:#f0f5f9; }
+  .kit-item, .ben, .c-card { border-radius:20px; box-shadow:0 6px 22px rgba(9,38,63,.035); transition:transform .2s ease, box-shadow .2s ease; }
+  .kit-item:hover, .ben:hover, .c-card:hover { transform:translateY(-3px); box-shadow:0 14px 32px rgba(9,38,63,.09); }
+  .step { backdrop-filter:blur(8px); }
+  a:focus-visible, button:focus-visible { outline:3px solid #f3a43b; outline-offset:3px; }
+  .seasonal-note { display:none; }
+  /* New Year accents are isolated: switch off with NEW_YEAR_MODE = false below. */
+  body.new-year .seasonal-note { display:inline-flex; align-items:center; gap:8px; margin:-5px 0 17px; padding:7px 13px; border:1px solid rgba(255,255,255,.25); border-radius:30px; color:#f8e7bd; background:rgba(255,255,255,.09); font-size:.82rem; font-weight:700; box-shadow:inset 0 1px rgba(255,255,255,.08); }
+  body.new-year .seasonal-note::before { content:"✦"; color:#f5c96b; font-size:1rem; }
+  body.new-year .hero::before { content:""; position:absolute; z-index:1; pointer-events:none; inset:0; opacity:.28; background-image:radial-gradient(2px 2px at 12% 22%,#fff 98%,transparent),radial-gradient(2px 2px at 31% 68%,#fff 98%,transparent),radial-gradient(1.5px 1.5px at 59% 17%,#fff 98%,transparent),radial-gradient(2px 2px at 78% 53%,#fff 98%,transparent),radial-gradient(1.5px 1.5px at 92% 28%,#fff 98%,transparent); }
+  body.new-year .hero .wrap { z-index:2; }
+  body.new-year .badge { border-color:rgba(245,201,107,.35); }
+  @media (max-width:720px) { .hero .wrap { padding-top:42px; padding-bottom:64px; } section { padding-top:68px; padding-bottom:68px; } .seasonal-note { font-size:.74rem !important; line-height:1.4; max-width:100%; } }
+  /* Moslashuv: planshetda telefon raqami va telefonda uzun ruscha so'zlar sig'ishi uchun */
+  .logo, nav a { white-space:nowrap; }
+  @media (max-width:980px) { .head-call span { display:none; } .head-call { padding:9px; } }
+  @media (max-width:480px) { :lang(ru) .kit-grid { grid-template-columns:1fr; } }
+  @media (max-width:350px) { .hero h1 { font-size:1.65rem; } .promo h3 { font-size:1.2rem; } header .wrap { gap:8px; } nav { gap:10px; } .logo { font-size:1.05rem; } }
+  @media (prefers-reduced-motion:reduce) { *, *::before, *::after { scroll-behavior:auto !important; transition-duration:.01ms !important; animation-duration:.01ms !important; } }
+
 </style>
 </head>
 <body>
 
+<!-- Ikonkalar (SVG sprite) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-tg" viewBox="0 0 24 24"><path d="M21.5 4.5 2.8 11.7c-.9.4-.9 1.6.1 1.9l4.6 1.5 1.8 5.4c.2.7 1.1.9 1.6.4l2.6-2.4 4.6 3.4c.6.4 1.4.1 1.6-.6l3.2-15.4c.2-.9-.6-1.6-1.4-1.4zM9.5 14.6l8-6.9"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></symbol>
+  <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><path d="M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="m17 1 4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></symbol>
+  <symbol id="i-palette" viewBox="0 0 24 24"><circle cx="13.5" cy="6.5" r="1.2"/><circle cx="17.5" cy="10.5" r="1.2"/><circle cx="8.5" cy="7.5" r="1.2"/><circle cx="6.5" cy="12.5" r="1.2"/><path d="M12 2a10 10 0 0 0 0 20c.9 0 1.7-.8 1.7-1.7 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.8-1.7 1.7-1.7h2A5.6 5.6 0 0 0 22 10.9C22 6 17.5 2 12 2z"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></symbol>
+  <symbol id="i-drill" viewBox="0 0 24 24"><path d="M4 20 14 10M14 10l3-3 3 1 1-1-3-4-1 1 1 3-3 3"/><path d="m7 17 2 2"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></symbol>
+  <symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 12c2-4 4-4 6 0s4 4 6 0 4-4 6 0M2 18c2-4 4-4 6 0M16 18c2-4 4-4 6 0"/></symbol>
+  <symbol id="i-pedal" viewBox="0 0 24 24"><rect x="4" y="14" width="16" height="6" rx="2"/><path d="M7 14 9 6h6l2 8"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2.7 6.3 8.4a8 8 0 1 0 11.4 0z"/></symbol>
+  <symbol id="i-wind" viewBox="0 0 24 24"><path d="M9.6 4.6A2 2 0 1 1 11 8H2M12.6 19.4A2 2 0 1 0 14 16H2M17.7 7.7A2.5 2.5 0 1 1 19.5 12H2"/></symbol>
+  <symbol id="i-chair" viewBox="0 0 24 24"><path d="M6 3v9h10M6 12l-2 9M16 12l2 9M5 17h14"/><circle cx="11" cy="7" r="0"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 16V8l-9-5-9 5v8l9 5 9-5z"/><path d="M3.3 7 12 12l8.7-5M12 22V12"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24"><path d="M22.5 6.4a2.8 2.8 0 0 0-2-2C18.9 4 12 4 12 4s-6.9 0-8.5.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1 12a29 29 0 0 0 .5 5.6 2.8 2.8 0 0 0 2 2c1.6.4 8.5.4 8.5.4s6.9 0 8.5-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 23 12a29 29 0 0 0-.5-5.6z"/><path d="m9.8 15.5 5.7-3.5-5.7-3.5z"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9 4.5 3h15L21 9M3 9h18v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0zM5 13v8h14v-8M10 21v-5h4v5"/></symbol>
+</svg>
+
 <header>
   <div class="wrap">
-    <a href="#" class="logo">
-      <img src="img/logo.jpg" alt="Pro Dental Tech logotipi">
+    <a href="#top" class="logo">
+      <img src="img/logo.jpg" alt="Pro Dental Tech logotipi" width="46" height="46">
       <span>Pro Dental <b>Tech</b></span>
     </a>
     <nav>
       <a href="#kreslolar" data-ru="Кресла">Kreslolar</a>
+      <a href="#komplekt" data-ru="Комплект">Komplekt</a>
       <a href="#materiallar" data-ru="Материалы">Materiallar</a>
       <a href="#aloqa" data-ru="Контакты">Aloqa</a>
+      <a class="head-call" href="tel:+998946885606" aria-label="Qo'ng'iroq qilish"><svg class="i"><use href="#i-phone"/></svg><span>+998 94 688 56 06</span></a>
       <button class="lang" id="lang" type="button" aria-label="Til / Язык">RU</button>
     </nav>
   </div>
 </header>
 
-<div class="hero">
+<div class="hero" id="top">
   <div class="wrap">
-    <img src="img/logo.jpg" alt="">
-    <h1>Pro Dental Tech</h1>
-    <p data-ru="Официальный дилер HAGER в Узбекистане. Стоматологические кресла — полный комплект, гарантия 2 года и бесплатный сервис">HAGER'ning O'zbekistondagi rasmiy dileri. Stomatologik kreslolar — to'liq komplekt, 2 yil kafolat va bepul servis</p>
-    <div class="btns">
-      <a class="btn" href="tel:+998946885606">📞 +998 94 688 56 06</a>
-      <a class="btn tg" href="https://t.me/prodentaltech_bot" target="_blank" rel="noopener" data-ru="✈️ Заказать в Telegram">✈️ Telegram orqali buyurtma</a>
+    <div>
+      <div class="badge"><i></i><span data-ru="Официальный дилер HAGER в Узбекистане">HAGER'ning O'zbekistondagi rasmiy dileri</span></div>
+      <div class="seasonal-note" data-ru="Новогоднее настроение — надёжный старт нового года с HAGER">Yangi yil kayfiyati — yangi yilni HAGER bilan ishonchli boshlang</div>
+      <h1 data-ru="Стоматологические кресла &lt;em&gt;HAGER&lt;/em&gt; — с полным комплектом">Stomatologik kreslolar <em>HAGER</em> — to'liq komplekt bilan</h1>
+      <p class="lead" data-ru="Наконечники NSK, лампа и скалер Woodpecker, компрессор и стул врача — всё в комплекте. Доставим и установим бесплатно по всему Узбекистану.">NSK nakonechniklar, Woodpecker chiroq va skaler, kompressor va shifokor stuli — hammasi komplektda. Butun O'zbekiston bo'ylab bepul yetkazib, o'rnatib beramiz.</p>
+      <div class="from"><span data-ru="Цена от">Narxi</span><b>2 400 $</b><span data-ru="">dan</span></div>
+      <div class="btns">
+        <a class="btn btn-tg" href="https://t.me/prodentaltech_bot" target="_blank" rel="noopener"><svg class="i"><use href="#i-tg"/></svg><span data-ru="Заказать в Telegram">Telegram orqali buyurtma</span></a>
+        <a class="btn btn-white" href="tel:+998946885606"><svg class="i"><use href="#i-phone"/></svg>+998 94 688 56 06</a>
+      </div>
+      <div class="chips">
+        <div><svg class="i"><use href="#i-shield"/></svg><span data-ru="Гарантия 2 года">2 yil kafolat</span></div>
+        <div><svg class="i"><use href="#i-tool"/></svg><span data-ru="2 года бесплатного сервиса">2 yil bepul servis</span></div>
+        <div><svg class="i"><use href="#i-truck"/></svg><span data-ru="Бесплатная доставка и установка">Bepul yetkazish va o'rnatish</span></div>
+      </div>
+    </div>
+    <div class="hero-media">
+      <div class="photo"><img src="img/g3.jpg" alt="HAGER G3 stomatologik kreslo ko'rgazma zalida" width="1080" height="1080" fetchpriority="high"></div>
+      <div class="float f1"><div class="ic"><svg class="i"><use href="#i-clock"/></svg></div><div><b data-ru="Мастер за 1 день">Usta 1 kunda</b><span data-ru="в течение рабочего дня">ish kuni ichida keladi</span></div></div>
+      <div class="float f2"><div class="ic"><svg class="i"><use href="#i-gift"/></svg></div><div><b data-ru="Старт-пакет">Start paket</b><span data-ru="в подарок">sovg'a</span></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="box rv">
+      <div><b data-ru="5 моделей">5 model</b><span data-ru="кресел HAGER в наличии">HAGER kreslolari mavjud</span></div>
+      <div><b data-ru="2 года">2 yil</b><span data-ru="гарантия и бесплатный сервис">kafolat va bepul servis</span></div>
+      <div><b data-ru="1 день">1 kun</b><span data-ru="мастер приезжает">ichida usta yetib keladi</span></div>
+      <div><b data-ru="Весь Узбекистан">Butun O'zbekiston</b><span data-ru="бесплатная доставка">bo'ylab bepul yetkazish</span></div>
     </div>
   </div>
 </div>
 
 <section id="kreslolar">
   <div class="wrap">
-    <h2 data-ru="Стоматологические кресла">Stomatologik kreslolar</h2>
+    <span class="eyebrow" data-ru="Каталог">Katalog</span>
+    <h2 data-ru="Стоматологические кресла HAGER">HAGER stomatologik kreslolari</h2>
+    <p class="sub" data-ru="Каждое кресло продаётся с полным комплектом, гарантией 2 года и 2 годами бесплатного сервиса.">Har bir kreslo to'liq komplekt, 2 yil kafolat va 2 yil bepul servis bilan sotiladi.</p>
     <div class="grid">
-      <div class="card">
-        <img src="img/h5.jpg" alt="HAGER H5 stomatologik kreslo">
-        <div>
+
+      <article class="card rv">
+        <div class="media"><span class="tag" data-ru="Новинка">Yangi</span><img src="img/h5.jpg" alt="HAGER H5 stomatologik kreslo" width="1080" height="1182" loading="lazy"></div>
+        <div class="body">
           <h3>HAGER H5</h3>
-          <p data-ru="Новая модель. С полным комплектом. Гарантия: 2 года, 2 года бесплатного сервиса.">Yangi model. To'liq komplekt bilan. Kafolat: 2 yil, 2 yil bepul servis.</p>
-          <div class="price" data-usd="2400">2 400 $</div>
-          <div class="som"></div>
-          <a class="btn tg" href="https://t.me/prodentaltech_bot" target="_blank" rel="noopener" data-ru="Заказать">Buyurtma berish</a>
+          <p class="desc" data-ru="Новая модель — самая доступная цена">Yangi model — eng qulay narx</p>
+          <ul class="feat">
+            <li><svg class="i"><use href="#i-check"/></svg><span data-ru="Полный комплект">To'liq komplekt</span></li>
+            <li><svg class="i"><use href="#i-check"/></svg><span data-ru="Гарантия 2 года + 2 года сервиса">2 yil kafolat + 2 yil servis</span></li>
+          </ul>
+          <div class="foot">
+            <div><div class="price" data-usd="2400">2 400 $</div><div class="som">≈ 29&nbsp;200&nbsp;000 so'm</div></div>
+            <a class="btn btn-tg" href="https://t.me/prodentaltech_bot" target="_blank" rel="noopener" data-ru="Заказать">Buyurtma</a>
+          </div>
         </div>
-      </div>
-      <div class="card">
-        <img src="img/g3.jpg" alt="HAGER G3 stomatologik kreslo">
-        <div>
+      </article>
+
+      <article class="card rv">
+        <div class="media"><span class="tag dark" data-ru="Премиум">Premium</span><img src="img/g3.jpg" alt="HAGER G3 stomatologik kreslo" width="1080" height="1080" loading="lazy"></div>
+        <div class="body">
           <h3>HAGER G3</h3>
-          <p data-ru="Чёрный премиум-дизайн. С полным комплектом. Гарантия: 2 года, 2 года бесплатного сервиса.">Qora premium dizayn. To'liq komplekt bilan. Kafolat: 2 yil, 2 yil bepul servis.</p>
-          <div class="price" data-usd="2700">2 700 $</div>
-          <div class="som"></div>
-          <a class="btn tg" href="https://t.me/prodentaltech_bot" target="_blank" rel="noopener" data-ru="Заказать">Buyurtma berish</a>
+          <p class="desc" data-ru="Чёрный премиум-дизайн">Qora premium dizayn</p>
+          <ul class="feat">
+            <li><svg class="i"><use href="#i-check"/></svg><span data-ru="Полный комплект">To'liq komplekt</span></li>
+            <li><svg class="i"><use href="#i-check"/></svg><span data-ru="Гарантия 2 года + 2 года сервиса">2 yil kafolat + 2 yil servis</span></li>
+          </ul>
+          <div class="foot">
+            <div><div class="price" data-usd="2700">2 700 $</div><div class="som">≈ 32&nbsp;900&nbsp;000 so'm</div></div>
+            <a class="btn btn-tg" href="https://t.me/prodentaltech_bot" target="_blank" rel="noopener" data-ru="Заказать">Buyurtma</a>
+          </div>
         </div>
-      </div>
-      <div class="card">
-        <img src="img/g6.jpg" alt="HAGER G6 stomatologik kreslo">
-        <div>
+      </article>
+
+      <article class="card rv">
+        <div class="media"><span class="tag" data-ru="Новинка">Yangi</span><img src="img/g6.jpg" alt="HAGER G6 stomatologik kreslo" width="1080" height="1182" loading="lazy"></div>
+        <div class="body">
           <h3>HAGER G6</h3>
-          <p data-ru="Новая модель. С полным комплектом. Гарантия: 2 года, 2 года бесплатного сервиса.">Yangi model. To'liq komplekt bilan. Kafolat: 2 yil, 2 yil bepul servis.</p>
-          <div class="price" data-usd="2700">2 700 $</div>
-          <div class="som"></div>
-          <a class="btn tg" href="https://t.me/prodentaltech_bot" target="_blank" rel="noopener" data-ru="Заказать">Buyurtma berish</a>
+          <p class="desc" data-ru="Новая модель">Yangi model</p>
+          <ul class="feat">
+            <li><svg class="i"><use href="#i-check"/></svg><span data-ru="Полный комплект">To'liq komplekt</span></li>
+            <li><svg class="i"><use href="#i-check"/></svg><span data-ru="Гарантия 2 года + 2 года сервиса">2 yil kafolat + 2 yil servis</span></li>
+          </ul>
+          <div class="foot">
+            <div><div class="price" data-usd="2700">2 700 $</div><div class="som">≈ 32&nbsp;900&nbsp;000 so'm</div></div>
+            <a class="btn btn-tg" href="https://t.me/prodentaltech_bot" target="_blank" rel="noopener" data-ru="Заказать">Buyurtma</a>
+          </div>
         </div>
-      </div>
-      <div class="card">
-        <img src="img/g1.jpg" alt="HAGER G1 stomatologik kreslo">
-        <div>
+      </article>
+
+      <article class="card rv">
+        <div class="media"><img src="img/g1.jpg" alt="HAGER G1 stomatologik kreslo" width="1080" height="1080" loading="lazy"></div>
+        <div class="body">
           <h3>HAGER G1</h3>
-          <p data-ru="Современная модель. С полным комплектом. Гарантия: 2 года, 2 года бесплатного сервиса.">Zamonaviy model. To'liq komplekt bilan. Kafolat: 2 yil, 2 yil bepul servis.</p>
-          <div class="price" data-usd="2900">2 900 $</div>
-          <div class="som"></div>
-          <a class="btn tg" href="https://t.me/prodentaltech_bot" target="_blank" rel="noopener" data-ru="Заказать">Buyurtma berish</a>
+          <p class="desc" data-ru="Современная модель">Zamonaviy model</p>
+          <ul class="feat">
+            <li><svg class="i"><use href="#i-check"/></svg><span data-ru="Полный комплект">To'liq komplekt</span></li>
+            <li><svg class="i"><use href="#i-check"/></svg><span data-ru="Гарантия 2 года + 2 года сервиса">2 yil kafolat + 2 yil servis</span></li>
+          </ul>
+          <div class="foot">
+            <div><div class="price" data-usd="2900">2 900 $</div><div class="som">≈ 35&nbsp;300&nbsp;000 so'm</div></div>
+            <a class="btn btn-tg" href="https://t.me/prodentaltech_bot" target="_blank" rel="noopener" data-ru="Заказать">Buyurtma</a>
+          </div>
         </div>
-      </div>
-      <div class="card">
-        <img src="img/p3.jpg" alt="HAGER P3 stomatologik kreslo">
-        <div>
+      </article>
+
+      <article class="card rv">
+        <div class="media"><span class="tag" data-ru="Новинка">Yangi</span><img src="img/p3.jpg" alt="HAGER P3 stomatologik kreslo" width="1080" height="1182" loading="lazy"></div>
+        <div class="body">
           <h3>HAGER P3</h3>
-          <p data-ru="Новая модель. С полным комплектом. Гарантия: 2 года, 2 года бесплатного сервиса.">Yangi model. To'liq komplekt bilan. Kafolat: 2 yil, 2 yil bepul servis.</p>
-          <div class="price" data-usd="2900">2 900 $</div>
-          <div class="som"></div>
-          <a class="btn tg" href="https://t.me/prodentaltech_bot" target="_blank" rel="noopener" data-ru="Заказать">Buyurtma berish</a>
+          <p class="desc" data-ru="Новая модель">Yangi model</p>
+          <ul class="feat">
+            <li><svg class="i"><use href="#i-check"/></svg><span data-ru="Полный комплект">To'liq komplekt</span></li>
+            <li><svg class="i"><use href="#i-check"/></svg><span data-ru="Гарантия 2 года + 2 года сервиса">2 yil kafolat + 2 yil servis</span></li>
+          </ul>
+          <div class="foot">
+            <div><div class="price" data-usd="2900">2 900 $</div><div class="som">≈ 35&nbsp;300&nbsp;000 so'm</div></div>
+            <a class="btn btn-tg" href="https://t.me/prodentaltech_bot" target="_blank" rel="noopener" data-ru="Заказать">Buyurtma</a>
+          </div>
         </div>
-      </div>
+      </article>
+
+      <article class="card rv" style="background:linear-gradient(160deg,var(--navy),#0a4a82);color:#fff;border:0">
+        <div class="body" style="justify-content:center;gap:14px;padding:34px">
+          <svg class="i" style="width:46px;height:46px;color:#7cc4ff"><use href="#i-palette"/></svg>
+          <h3 style="color:#fff" data-ru="Выберите цвет">Rangini tanlang</h3>
+          <p style="opacity:.8" data-ru="Все модели доступны в чёрном, бежевом и оранжевом цвете.">Barcha modellar qora, bej va to'q sariq (oranj) ranglarda mavjud.</p>
+          <div class="colors" style="color:#fff;gap:10px"><i style="background:#1d1d1f;width:26px;height:26px"></i><i style="background:#d9c4a3;width:26px;height:26px"></i><i style="background:#f07b1a;width:26px;height:26px"></i></div>
+          <p style="opacity:.8" data-ru="Не можете выбрать? Приходите в шоурум — покажем все кресла вживую.">Tanlay olmayapsizmi? Ko'rgazma zalimizga keling — barcha kreslolarni jonli ko'rsatamiz.</p>
+          <a class="btn btn-white" href="#aloqa" style="align-self:flex-start"><svg class="i"><use href="#i-pin"/></svg><span data-ru="Адрес шоурума">Ko'rgazma zali manzili</span></a>
+        </div>
+      </article>
+
     </div>
-    <ul class="perks">
-      <li data-ru="<b>Комплект:</b> угловой наконечник NSK, прямой наконечник NSK, турбинный наконечник, полимеризационная лампа Woodpecker, скалер Woodpecker, педаль, керамическая плевательница, компрессор 32 л, стул врача"><b>Komplekt:</b> NSK burchakli nakonechnik, NSK to'g'ri nakonechnik, turbinali nakonechnik, Woodpecker yorug'lik chirog'i, Woodpecker skaler, pedal, keramik tupurgich, 32 L havo kompressori, shifokor stuli</li>
-      <li data-ru="🛠 2 года бесплатного сервиса, мастер приезжает в течение 1 рабочего дня">🛠 2 yil bepul servis, usta 1 ish kunida keladi</li>
-      <li data-ru="🎨 Цвета: чёрный, бежевый, оранжевый">🎨 Ranglar: qora, bej, to'q sariq (oranj)</li>
-      <li data-ru="🎁 Стартовый пакет в подарок к креслу">🎁 Kreslo bilan start paket sovg'a</li>
-      <li data-ru="🔄 Trade-in: принимаем ваше старое рабочее кресло — мастер оценит его, и мы его выкупим">🔄 Trade-in: eski ishlaydigan kreslongizni olamiz — usta baholaydi, biz sotib olamiz</li>
-      <li data-ru="🚚 Бесплатная доставка и установка по всему Узбекистану">🚚 Butun O'zbekiston bo'ylab bepul yetkazish va o'rnatish</li>
-    </ul>
+  </div>
+</section>
+
+<section class="kit" id="komplekt">
+  <div class="wrap">
+    <span class="eyebrow" data-ru="Что входит">Nimalar kiradi</span>
+    <h2 data-ru="Полный комплект — без доплат">To'liq komplekt — qo'shimcha to'lovsiz</h2>
+    <p class="sub" data-ru="К каждому креслу HAGER вы получаете всё необходимое, чтобы сразу начать приём пациентов.">Har bir HAGER kreslosi bilan bemor qabul qilishni darhol boshlash uchun kerakli hamma narsa beriladi.</p>
+    <div class="kit-grid">
+      <div class="kit-item rv"><div class="ic"><svg class="i"><use href="#i-drill"/></svg></div><div><span data-ru="Угловой наконечник">Burchakli nakonechnik</span><small>NSK</small></div></div>
+      <div class="kit-item rv"><div class="ic"><svg class="i"><use href="#i-drill"/></svg></div><div><span data-ru="Прямой наконечник">To'g'ri nakonechnik</span><small>NSK</small></div></div>
+      <div class="kit-item rv"><div class="ic"><svg class="i"><use href="#i-wind"/></svg></div><div><span data-ru="Турбинный наконечник">Turbinali nakonechnik</span></div></div>
+      <div class="kit-item rv"><div class="ic"><svg class="i"><use href="#i-bulb"/></svg></div><div><span data-ru="Полимеризационная лампа">Yorug'lik chirog'i</span><small>Woodpecker</small></div></div>
+      <div class="kit-item rv"><div class="ic"><svg class="i"><use href="#i-wave"/></svg></div><div><span data-ru="Скалер">Skaler</span><small>Woodpecker</small></div></div>
+      <div class="kit-item rv"><div class="ic"><svg class="i"><use href="#i-pedal"/></svg></div><div><span data-ru="Педаль">Pedal</span></div></div>
+      <div class="kit-item rv"><div class="ic"><svg class="i"><use href="#i-drop"/></svg></div><div><span data-ru="Керамическая плевательница">Keramik tupurgich</span></div></div>
+      <div class="kit-item rv"><div class="ic"><svg class="i"><use href="#i-wind"/></svg></div><div><span data-ru="Воздушный компрессор">Havo kompressori</span><small>32 L</small></div></div>
+      <div class="kit-item rv"><div class="ic"><svg class="i"><use href="#i-chair"/></svg></div><div><span data-ru="Стул врача">Shifokor stuli</span></div></div>
+    </div>
+    <div class="gift rv"><svg class="i ic"><use href="#i-gift"/></svg><span data-ru="+ Стартовый пакет в подарок к каждому креслу">+ Har bir kreslo bilan start paket sovg'a</span></div>
+  </div>
+</section>
+
+<section id="afzalliklar">
+  <div class="wrap">
+    <span class="eyebrow" data-ru="Почему мы">Nega biz</span>
+    <h2 data-ru="Почему выбирают Pro Dental Tech">Nega Pro Dental Tech'ni tanlashadi</h2>
+    <p class="sub" data-ru="Мы не только продаём кресло — мы устанавливаем его и обслуживаем.">Biz faqat kreslo sotmaymiz — o'rnatamiz va xizmat ko'rsatamiz.</p>
+    <div class="ben-grid">
+      <div class="ben rv"><div class="ic"><svg class="i"><use href="#i-award"/></svg></div><h3 data-ru="Официальный дилер">Rasmiy diler</h3><p data-ru="Официальный дилер HAGER в Узбекистане, зарегистрированная компания PRO DENTAL TECH MChJ.">HAGER'ning O'zbekistondagi rasmiy dileri, ro'yxatdan o'tgan PRO DENTAL TECH MChJ kompaniyasi.</p></div>
+      <div class="ben rv"><div class="ic"><svg class="i"><use href="#i-shield"/></svg></div><h3 data-ru="Гарантия 2 года">2 yil kafolat</h3><p data-ru="На каждое кресло — 2 года гарантии и 2 года бесплатного сервиса.">Har bir kreslo uchun 2 yil kafolat va 2 yil bepul servis.</p></div>
+      <div class="ben rv"><div class="ic"><svg class="i"><use href="#i-clock"/></svg></div><h3 data-ru="Мастер за 1 день">Usta 1 kunda</h3><p data-ru="При неисправности наш мастер приезжает в течение 1 рабочего дня.">Nosozlik bo'lsa, ustamiz 1 ish kuni ichida yetib keladi.</p></div>
+      <div class="ben rv"><div class="ic"><svg class="i"><use href="#i-truck"/></svg></div><h3 data-ru="Доставка и установка">Yetkazish va o'rnatish</h3><p data-ru="Бесплатно доставим и установим кресло в любой регион Узбекистана.">Kresloni O'zbekistonning istalgan hududiga bepul yetkazib, o'rnatib beramiz.</p></div>
+      <div class="ben rv"><div class="ic"><svg class="i"><use href="#i-swap"/></svg></div><h3>Trade-in</h3><p data-ru="Сдайте старое рабочее кресло — мастер оценит, а мы его выкупим.">Eski ishlaydigan kreslongizni topshiring — usta baholaydi, biz sotib olamiz.</p></div>
+      <div class="ben rv"><div class="ic"><svg class="i"><use href="#i-store"/></svg></div><h3 data-ru="Шоурум в Ташкенте">Toshkentda ko'rgazma zali</h3><p data-ru="Посмотрите и протестируйте кресла вживую до покупки.">Sotib olishdan oldin kreslolarni jonli ko'ring va sinab ko'ring.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="steps-sec">
+  <div class="wrap">
+    <span class="eyebrow" data-ru="Как купить">Qanday sotib olinadi</span>
+    <h2 data-ru="4 простых шага">4 ta oddiy qadam</h2>
+    <p class="sub" data-ru="От заявки до первого пациента.">Arizadan birinchi bemorgacha.</p>
+    <div class="steps">
+      <div class="step rv"><h3 data-ru="Заявка">Ariza</h3><p data-ru="Позвоните или напишите в Telegram — ответим на все вопросы.">Qo'ng'iroq qiling yoki Telegram'ga yozing — barcha savollarga javob beramiz.</p></div>
+      <div class="step rv"><h3 data-ru="Выбор кресла">Kreslo tanlash</h3><p data-ru="Выберите модель и цвет — в шоуруме или по фото и видео.">Model va rangni tanlang — ko'rgazma zalida yoki rasm va video orqali.</p></div>
+      <div class="step rv"><h3 data-ru="Договор и оплата">Shartnoma va to'lov</h3><p data-ru="Оформляем официальный договор и счёт-фактуру.">Rasmiy shartnoma va hisob-faktura rasmiylashtiramiz.</p></div>
+      <div class="step rv"><h3 data-ru="Доставка и установка">Yetkazish va o'rnatish</h3><p data-ru="Бесплатно доставляем, устанавливаем и запускаем кресло.">Bepul yetkazamiz, o'rnatamiz va ishga tushirib beramiz.</p></div>
+    </div>
   </div>
 </section>
 
 <section id="materiallar">
-  <div class="wrap" style="text-align:center">
-    <h2 data-ru="Стоматологические материалы">Stomatologik materiallar</h2>
-    <p style="max-width:700px;margin:0 auto 24px" data-ru="Кроме кресел, у нас есть все виды стоматологических материалов и расходников. Актуальные товары с фото и цены публикуем в нашем Telegram-канале.">Kreslolardan tashqari bizda barcha turdagi stomatologik materiallar va sarf materiallari bor. Mahsulotlarning rasmlari va narxlari Telegram kanalimizda.</p>
-    <div class="btns">
-      <a class="btn tg" href="https://t.me/pro_dental_shop" target="_blank" rel="noopener" data-ru="✈️ Смотреть товары в Telegram">✈️ Mahsulotlarni Telegram'da ko'rish</a>
+  <div class="wrap duo">
+    <div class="promo a rv">
+      <div class="big"><svg class="i"><use href="#i-swap"/></svg></div>
+      <h3 data-ru="Обменяйте старое кресло">Eski kreslongizni almashtiring</h3>
+      <p data-ru="Trade-in: принимаем ваше старое рабочее кресло. Мастер оценит его, а мы выкупим — сумма пойдёт в счёт нового HAGER.">Trade-in: eski ishlaydigan kreslongizni olamiz. Usta baholaydi, biz sotib olamiz — pulini yangi HAGER uchun ishlatasiz.</p>
+      <a class="btn btn-navy" href="https://t.me/prodentaltech_bot" target="_blank" rel="noopener"><svg class="i"><use href="#i-tg"/></svg><span data-ru="Узнать цену">Narxini bilish</span></a>
+    </div>
+    <div class="promo b rv">
+      <div class="big"><svg class="i"><use href="#i-box"/></svg></div>
+      <h3 data-ru="Стоматологические материалы">Stomatologik materiallar</h3>
+      <p data-ru="Кроме кресел, у нас есть все виды стоматологических материалов и расходников. Фото и цены — в нашем Telegram-канале.">Kreslolardan tashqari bizda barcha turdagi stomatologik materiallar va sarf materiallari bor. Rasmlar va narxlar — Telegram kanalimizda.</p>
+      <a class="btn btn-tg" href="https://t.me/pro_dental_shop" target="_blank" rel="noopener"><svg class="i"><use href="#i-tg"/></svg><span data-ru="Смотреть товары">Mahsulotlarni ko'rish</span></a>
     </div>
   </div>
 </section>
 
-<section id="aloqa">
+<section class="contact" id="aloqa">
   <div class="wrap">
-    <h2 data-ru="Контакты">Aloqa</h2>
-    <div class="grid contact-info" style="text-align:center">
-      <div><p data-ru="Телефон">Telefon</p>
-        <a class="cl" href="tel:+998946885606">+998 94 688 56 06</a>
-        <a class="cl" href="tel:+998999935106">+998 99 993 51 06</a>
-      </div>
-      <div><p data-ru="Адрес">Manzil</p><b data-ru="Ташкент, Юнусабад 17-квартал<br>(рядом с M Cosmetics)">Toshkent, Yunusobod 17-kvartal<br>(M Cosmetics yonida)</b></div>
-      <div><p data-ru="Время работы">Ish vaqti</p><b data-ru="Пн–Сб: 9:00 – 18:00">Du–Sha: 9:00 – 18:00</b></div>
-      <div><p>Telegram / Instagram</p>
-        <a class="cl" href="https://t.me/prodentaltech_bot" target="_blank" rel="noopener">@prodentaltech_bot</a>
-        <a class="cl" href="https://t.me/pro_dental_shop" target="_blank" rel="noopener">t.me/pro_dental_shop</a>
-        <a class="cl" href="https://instagram.com/pro_dental_tech" target="_blank" rel="noopener">@pro_dental_tech</a>
-        <a class="cl" href="https://instagram.com/hager_uzbekistan" target="_blank" rel="noopener">@hager_uzbekistan</a>
-        <a class="cl" href="https://www.youtube.com/@Hager_uzbekistan" target="_blank" rel="noopener">YouTube</a>
-      </div>
+    <span class="eyebrow" data-ru="Контакты">Aloqa</span>
+    <h2 data-ru="Приходите в наш шоурум">Ko'rgazma zalimizga keling</h2>
+    <p class="sub" data-ru="Покажем все кресла вживую и ответим на вопросы.">Barcha kreslolarni jonli ko'rsatamiz va savollaringizga javob beramiz.</p>
+    <div class="c-grid">
+      <div class="c-card rv"><div class="ic"><svg class="i"><use href="#i-phone"/></svg></div><h3 data-ru="Телефон">Telefon</h3>
+        <a href="tel:+998946885606">+998 94 688 56 06</a>
+        <a href="tel:+998999935106">+998 99 993 51 06</a></div>
+      <div class="c-card rv"><div class="ic"><svg class="i"><use href="#i-pin"/></svg></div><h3 data-ru="Адрес">Manzil</h3>
+        <div class="v" data-ru="Ташкент, Юнусабад 17-квартал">Toshkent, Yunusobod 17-kvartal</div>
+        <div class="note" data-ru="рядом с клиникой «Здоровье Дети»">«Здоровье Дети» klinikasi yonida</div></div>
+      <div class="c-card rv"><div class="ic"><svg class="i"><use href="#i-clock"/></svg></div><h3 data-ru="Время работы">Ish vaqti</h3>
+        <div class="v" data-ru="Пн–Сб: 9:00 – 18:00">Du–Sha: 9:00 – 18:00</div>
+        <div class="note" data-ru="Воскресенье — выходной">Yakshanba — dam olish kuni</div></div>
+      <div class="c-card rv"><div class="ic"><svg class="i"><use href="#i-tg"/></svg></div><h3 data-ru="Соцсети">Ijtimoiy tarmoqlar</h3>
+        <a href="https://t.me/prodentaltech_bot" target="_blank" rel="noopener">Telegram bot</a>
+        <a href="https://t.me/pro_dental_shop" target="_blank" rel="noopener" data-ru="Telegram-канал">Telegram kanal</a>
+        <a href="https://instagram.com/pro_dental_tech_" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.youtube.com/@Hager_uzbekistan" target="_blank" rel="noopener">YouTube</a></div>
     </div>
-    <div class="map">
-      <iframe src="https://yandex.uz/map-widget/v1/?ll=69.310083%2C41.369245&pt=69.310083%2C41.369245%2Cpm2rdm&z=17" loading="lazy" title="Xarita"></iframe>
+    <div class="map rv">
+      <iframe src="https://yandex.uz/map-widget/v1/?ll=69.310083%2C41.369245&amp;pt=69.310083%2C41.369245%2Cpm2rdm&amp;z=17" loading="lazy" title="Pro Dental Tech xaritada"></iframe>
     </div>
   </div>
 </section>
 
 <footer>
-  <div data-ru="© 2026 PRO DENTAL TECH MChJ — официальный дилер HAGER в Узбекистане. Все права защищены.">© 2026 PRO DENTAL TECH MChJ — HAGER'ning O'zbekistondagi rasmiy dileri. Barcha huquqlar himoyalangan.</div>
-  <div style="font-size:.85rem;opacity:.8;margin-top:4px" data-ru="ИНН: 313 377 529">STIR: 313 377 529</div>
+  <div class="wrap">
+    <div class="f-top">
+      <a href="#top" class="logo"><img src="img/logo.jpg" alt="" width="46" height="46" loading="lazy"><span>Pro Dental <b>Tech</b></span></a>
+      <div class="f-links">
+        <a href="#kreslolar" data-ru="Кресла">Kreslolar</a>
+        <a href="#komplekt" data-ru="Комплект">Komplekt</a>
+        <a href="#materiallar" data-ru="Материалы">Materiallar</a>
+        <a href="#aloqa" data-ru="Контакты">Aloqa</a>
+        <a href="https://instagram.com/pro_dental_tech_" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i"><use href="#i-insta"/></svg></a>
+        <a href="https://www.youtube.com/@Hager_uzbekistan" target="_blank" rel="noopener" aria-label="YouTube"><svg class="i"><use href="#i-yt"/></svg></a>
+        <a href="https://t.me/pro_dental_shop" target="_blank" rel="noopener" aria-label="Telegram"><svg class="i"><use href="#i-tg"/></svg></a>
+      </div>
+    </div>
+    <div class="f-bot">
+      <div data-ru="© 2026 PRO DENTAL TECH MChJ — официальный дилер HAGER в Узбекистане.">© 2026 PRO DENTAL TECH MChJ — HAGER'ning O'zbekistondagi rasmiy dileri.</div>
+      <div data-ru="ИНН: 313 377 529">STIR: 313 377 529</div>
+    </div>
+  </div>
 </footer>
 
+<a class="fab" href="https://t.me/prodentaltech_bot" target="_blank" rel="noopener" aria-label="Telegram orqali yozish"><svg class="i"><use href="#i-tg"/></svg></a>
+<div class="mbar">
+  <a class="btn call" href="tel:+998946885606"><svg class="i"><use href="#i-phone"/></svg><span data-ru="Позвонить">Qo'ng'iroq</span></a>
+  <a class="btn btn-tg" href="https://t.me/prodentaltech_bot" target="_blank" rel="noopener"><svg class="i"><use href="#i-tg"/></svg>Telegram</a>
+</div>
+
 <script>
-  // UZ/RU: each [data-ru] element keeps its Uzbek HTML in data-uz
+  // BAYRAM DIZAYNI: bayram mavsumi tugagach false qiling — asosiy premium dizayn saqlanadi.
+  const NEW_YEAR_MODE = true;
+  document.body.classList.toggle('new-year', NEW_YEAR_MODE);
+
+  // UZ/RU: har bir [data-ru] elementining o'zbekcha HTML'i data-uz ga saqlanadi
   var els = document.querySelectorAll('[data-ru]'), lang = 'uz', rate = null;
   els.forEach(function (e) { e.dataset.uz = e.innerHTML; });
   function setLang(l) {
@@ -231,11 +621,18 @@
   }
   document.getElementById('lang').onclick = function () { setLang(lang === 'uz' ? 'ru' : 'uz'); };
   try { if (localStorage.getItem('lang') === 'ru') setLang('ru'); } catch (_) {}
-  // Central Bank USD rate, same source as the Telegram bot; if it fails, only $ is shown
+  // Markaziy bank USD kursi (Telegram bot bilan bir xil manba); ishlamasa faqat $ ko'rinadi
   fetch('https://cbu.uz/uz/arkhiv-kursov-valyut/json/USD/')
     .then(function (r) { return r.json(); })
     .then(function (d) { rate = parseFloat(String(d[0].Rate).replace(',', '.')); showSom(); })
     .catch(function () {});
+  // Scroll animatsiyasi
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (en) {
+      en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } });
+    }, { threshold: .12 });
+    document.querySelectorAll('.rv').forEach(function (e) { io.observe(e); });
+  } else { document.querySelectorAll('.rv').forEach(function (e) { e.classList.add('in'); }); }
 </script>
 </body>
 </html>
