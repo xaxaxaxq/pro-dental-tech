@@ -1,0 +1,882 @@
+{
+ "cats": [
+  {
+   "uz": "Plomba materiallari",
+   "ru": "Пломбировочные материалы"
+  },
+  {
+   "uz": "Anesteziya",
+   "ru": "Анестезия"
+  },
+  {
+   "uz": "Instrumentlar",
+   "ru": "Инструменты"
+  },
+  {
+   "uz": "Endodontiya (kanal)",
+   "ru": "Эндодонтия (каналы)"
+  },
+  {
+   "uz": "Yordamchi materiallar",
+   "ru": "Вспомогательные материалы"
+  },
+  {
+   "uz": "Sementlar",
+   "ru": "Цементы"
+  },
+  {
+   "uz": "Uskunalar",
+   "ru": "Оборудование"
+  },
+  {
+   "uz": "Zubtexnika",
+   "ru": "Зуботехнические материалы"
+  },
+  {
+   "uz": "Ortodontiya",
+   "ru": "Ортодонтия"
+  }
+ ],
+ "items": [
+  {
+   "key": "50349e34",
+   "name": "Megafill MH",
+   "cat": 0,
+   "photo": true
+  },
+  {
+   "key": "b3190df4",
+   "name": "Artecain Huons",
+   "cat": 1,
+   "photo": true
+  },
+  {
+   "key": "f98d5e42",
+   "name": "XsFill nabor",
+   "cat": 0,
+   "photo": true
+  },
+  {
+   "key": "8f305f64",
+   "name": "Ruby nano",
+   "cat": 0,
+   "photo": true
+  },
+  {
+   "key": "8fa78edf",
+   "name": "Elevator nabori (10 ta)",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "132d55b5",
+   "name": "Belodez 3%",
+   "cat": 3,
+   "photo": true
+  },
+  {
+   "key": "593dcffe",
+   "name": "Blossom Dental Dam (kofferdam plastinalari)",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "db3e80e0",
+   "name": "Endofill",
+   "cat": 3,
+   "photo": true
+  },
+  {
+   "key": "1a8399b8",
+   "name": "Pistolet nasadka",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "3a44f1d0",
+   "name": "Xarizma 4 tali",
+   "cat": 0,
+   "photo": true
+  },
+  {
+   "key": "591dfee9",
+   "name": "Denfil",
+   "cat": 0,
+   "photo": true
+  },
+  {
+   "key": "286c0c86",
+   "name": "B&E Flow A2 oquvchan kompozit (2×1,2 ml)",
+   "cat": 0,
+   "photo": true
+  },
+  {
+   "key": "f9a4ec4f",
+   "name": "Pulpodent",
+   "cat": 3,
+   "photo": true
+  },
+  {
+   "key": "c894cb5a",
+   "name": "Tiedent",
+   "cat": 3,
+   "photo": true
+  },
+  {
+   "key": "c6cc9b7d",
+   "name": "Yodoform",
+   "cat": 3,
+   "photo": true
+  },
+  {
+   "key": "7e8ea5d8",
+   "name": "Rezodent",
+   "cat": 3,
+   "photo": true
+  },
+  {
+   "key": "7842ed5c",
+   "name": "Devit C",
+   "cat": 3,
+   "photo": true
+  },
+  {
+   "key": "f6e58578",
+   "name": "Gutta cutter",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "6a672018",
+   "name": "Belacin",
+   "cat": 5,
+   "photo": true
+  },
+  {
+   "key": "005a3fdd",
+   "name": "Dual core",
+   "cat": 5,
+   "photo": true
+  },
+  {
+   "key": "6af162c1",
+   "name": "XtraLute",
+   "cat": 5,
+   "photo": true
+  },
+  {
+   "key": "8f005cb0",
+   "name": "Belak-F",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "4665d928",
+   "name": "Argenat 2 komponentli",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "b9c1a5a3",
+   "name": "Sure cord nitka",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "ceedd6e1",
+   "name": "Kapramin",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "3a8e5b34",
+   "name": "Etch-37 protravka",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "d4d99b73",
+   "name": "Tish sug'urish shiptslari nabori",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "7eb81013",
+   "name": "Kofferdam nabori",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "f295e45e",
+   "name": "Monoblok 24\"",
+   "cat": 6,
+   "photo": true
+  },
+  {
+   "key": "1f956823",
+   "name": "Avtoklav B klass 23 L",
+   "cat": 6,
+   "photo": true
+  },
+  {
+   "key": "967e04b4",
+   "name": "Xs-FiL kompozit 4 g",
+   "cat": 0,
+   "photo": true
+  },
+  {
+   "key": "2b6e80be",
+   "name": "RubyFlow",
+   "cat": 0,
+   "photo": true
+  },
+  {
+   "key": "6c2b9672",
+   "name": "i-FIX",
+   "cat": 5,
+   "photo": true
+  },
+  {
+   "key": "eeb31b3a",
+   "name": "ChemiCore A3",
+   "cat": 5,
+   "photo": true
+  },
+  {
+   "key": "3f442aed",
+   "name": "Gutta-percha shtiftlar .04",
+   "cat": 3,
+   "photo": true
+  },
+  {
+   "key": "d00789eb",
+   "name": "Cresodent pasta",
+   "cat": 3,
+   "photo": true
+  },
+  {
+   "key": "81088792",
+   "name": "B&E Prep EDTA",
+   "cat": 3,
+   "photo": true
+  },
+  {
+   "key": "dc238851",
+   "name": "EndoArt mashina fayllari",
+   "cat": 3,
+   "photo": true
+  },
+  {
+   "key": "4fe7a139",
+   "name": "Metall bankacha 10 sm",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "3469177e",
+   "name": "Paxta valiklar RubyPlaton №2",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "5b823699",
+   "name": "Artikulyatsion qog'oz RubyMark",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "56af8502",
+   "name": "Artikulyatsion qog'oz Yamina",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "e55d8eed",
+   "name": "Belowax bazis mumi",
+   "cat": 7,
+   "photo": true
+  },
+  {
+   "key": "ac3655a6",
+   "name": "Izalgin",
+   "cat": 7,
+   "photo": true
+  },
+  {
+   "key": "1289ed18",
+   "name": "Breketlar MIM Monoblock Mini",
+   "cat": 8,
+   "photo": true
+  },
+  {
+   "key": "364f302e",
+   "name": "Blossom nitril perchatka (qora)",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "45db6b57",
+   "name": "Blossom nitril perchatka (ko'k)",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "dd336661",
+   "name": "Blossom nitril perchatka (pushti)",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "e19a2dab",
+   "name": "Cresodent suyuqligi",
+   "cat": 3,
+   "photo": true
+  },
+  {
+   "key": "079e1143",
+   "name": "Dentin pasta",
+   "cat": 0,
+   "photo": true
+  },
+  {
+   "key": "98041004",
+   "name": "Megafill Ceram",
+   "cat": 0,
+   "photo": true
+  },
+  {
+   "key": "e5b314f5",
+   "name": "Elevator (donali)",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "42b7a1f2",
+   "name": "Luksator nabori (8 ta)",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "d288a968",
+   "name": "Luksator nabori (7 ta)",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "a153d126",
+   "name": "Baxilla",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "e7f8b34b",
+   "name": "Sterilizatsiya tovoqi VDS-ESS",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "d2129545",
+   "name": "TW-1L skeller nasadka klyuchi",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "cc16f847",
+   "name": "Tibbiy maska Qualident",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "2731b4b3",
+   "name": "Alpha-Pro polirovka pastasi",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "349b4abc",
+   "name": "MANI DIA-BURS TR-14",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "902dffe8",
+   "name": "MANI DIA-BURS TC-21F",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "21ce8d73",
+   "name": "MANI DIA-BURS TF-S22",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "db5e06fc",
+   "name": "MANI DIA-BURS EX-41",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "ebf6ae66",
+   "name": "MANI DIA-BURS TF-42",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "09b5a10e",
+   "name": "MANI DIA-BURS TF-11",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "28125b58",
+   "name": "MANI DIA-BURS FO-21",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "d82dd227",
+   "name": "MANI DIA-BURS FO-25",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "372e676c",
+   "name": "MANI DIA-BURS FO-32",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "59028fbe",
+   "name": "MANI DIA-BURS TR-13",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "1d1edea3",
+   "name": "MANI DIA-BURS SI-48",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "209ee9b9",
+   "name": "MANI DIA-BURS EX-31",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "b47acc6a",
+   "name": "MANI DIA-BURS WR-13",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "a3498746",
+   "name": "MANI DIA-BURS SR-13",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "c71ed71f",
+   "name": "MANI DIA-BURS RS-21",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "4b7c28af",
+   "name": "MANI DIA-BURS SF-12",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "e078dd1f",
+   "name": "MANI DIA-BURS FO-11",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "68d5fb35",
+   "name": "MANI DIA-BURS BC-43",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "efeb84d9",
+   "name": "Garin Dental H-file #20 25 mm",
+   "cat": 3,
+   "photo": true
+  },
+  {
+   "key": "8e9ad159",
+   "name": "Garin Dental H-file #15 25 mm",
+   "cat": 3,
+   "photo": true
+  },
+  {
+   "key": "3779ba41",
+   "name": "Garin Dental H-file #25 25 mm",
+   "cat": 3,
+   "photo": true
+  },
+  {
+   "key": "ea965732",
+   "name": "Garin Dental K-file #20 25 mm",
+   "cat": 3,
+   "photo": true
+  },
+  {
+   "key": "dd04487a",
+   "name": "MANI K-Files #15 25 mm",
+   "cat": 3,
+   "photo": true
+  },
+  {
+   "key": "930601d4",
+   "name": "MANI H-Files #15 25 mm",
+   "cat": 3,
+   "photo": true
+  },
+  {
+   "key": "2e692174",
+   "name": "Tish sug'urish shiptslari (donali)",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "deacbc8e",
+   "name": "Jarrohlik aspirator uchliklari 1/4 (25 dona)",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "edaed193",
+   "name": "Qualident qolip qoshiqlari IFB-000A (10 dona)",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "4cef2a92",
+   "name": "Himoya ekrani Face Shield",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "6de93e25",
+   "name": "Ultratovush skaler qo'l dastagi HD-1",
+   "cat": 6,
+   "photo": true
+  },
+  {
+   "key": "fd4a9353",
+   "name": "MANI DIA-BURS TC-11EF",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "6e9b7798",
+   "name": "MANI DIA-BURS CE-16EF",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "c149a8fa",
+   "name": "MANI DIA-BURS TR-13EF",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "608343b6",
+   "name": "MANI DIA-BURS BR-40EF",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "da62a262",
+   "name": "MANI DIA-BURS FO-20EF",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "f91109f1",
+   "name": "MANI DIA-BURS TR-26EF",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "120cbab7",
+   "name": "MANI DIA-BURS EX-36EF",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "c338f119",
+   "name": "MANI DIA-BURS CR-11F",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "2cf8e82f",
+   "name": "MANI DIA-BURS EX-21F",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "d0ce1ac7",
+   "name": "MANI DIA-BURS Pro-3F",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "2a4f2bc1",
+   "name": "MANI DIA-BURS CE-13F",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "dc3f3d7e",
+   "name": "MANI DIA-BURS TR-26F",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "1a88ba74",
+   "name": "MANI DIA-BURS CE-16F",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "74d8b761",
+   "name": "MANI DIA-BURS CR-22F",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "65e0d57e",
+   "name": "MANI DIA-BURS BR-40",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "ee2a32de",
+   "name": "MANI DIA-BURS TC-21",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "2593015d",
+   "name": "MANI DIA-BURS BR-41",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "d3523511",
+   "name": "MANI DIA-BURS BC-42",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "45b23c67",
+   "name": "MANI DIA-BURS TR-25",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "bb4c5861",
+   "name": "Charisma Smart + GLUMA 2 Bond to'plami (8×4 g)",
+   "cat": 0,
+   "photo": true
+  },
+  {
+   "key": "253244e2",
+   "name": "Mikroapplikatorlar VDS (400 dona) + Ergo dastak",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "515f912b",
+   "name": "Air Prophy Unit (pesokstruy uchligi)",
+   "cat": 6,
+   "photo": true
+  },
+  {
+   "key": "9a0d7ff4",
+   "name": "Artikain adrenalin bilan forte (Binergiya)",
+   "cat": 1,
+   "photo": true
+  },
+  {
+   "key": "ab3cf70e",
+   "name": "Amazing White Premium oqartirish tizimi",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "cb3ae1ce",
+   "name": "OptiBond Solo Plus adgeziv (Kerr), 5 ml",
+   "cat": 0,
+   "photo": true
+  },
+  {
+   "key": "c9c2cdff",
+   "name": "Stimul-OSS stomatologik gubka (Ø11 mm)",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "07a57ff7",
+   "name": "DiSiLan mahalliy anesteziya pastasi",
+   "cat": 1,
+   "photo": true
+  },
+  {
+   "key": "08acc861",
+   "name": "Palfique Estelite Paste kompozit (Tokuyama), 3,8 g",
+   "cat": 0,
+   "photo": true
+  },
+  {
+   "key": "be406b7f",
+   "name": "Estelite Σ Quick kompozit (Tokuyama), 3,8 g",
+   "cat": 0,
+   "photo": true
+  },
+  {
+   "key": "4d58ed1d",
+   "name": "Stomatologik salfetkalar (nagrudnik)",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "173879fb",
+   "name": "HUGE Perfit ottisk materiali (Putty + Light Body)",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "a418f050",
+   "name": "Zhermack Zetaplus ottisk materiali (Intro Kit)",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "ae8bc064",
+   "name": "Skeller uchun nasadkalar Refine (5 dona)",
+   "cat": 2,
+   "photo": true
+  },
+  {
+   "key": "44bbad31",
+   "name": "Woodpecker UDS-J ultratovush skeller",
+   "cat": 6,
+   "photo": true
+  },
+  {
+   "key": "8933cf30",
+   "name": "EsFlow A2 oquvchan kompozit (Spident)",
+   "cat": 0,
+   "photo": true
+  },
+  {
+   "key": "a1651758",
+   "name": "B&E Flow A1 oquvchan kompozit (2×1,2 ml)",
+   "cat": 0,
+   "photo": true
+  },
+  {
+   "key": "2f175390",
+   "name": "B&E Flow A3 oquvchan kompozit (2×1,2 ml)",
+   "cat": 0,
+   "photo": true
+  },
+  {
+   "key": "b7f29337",
+   "name": "B&E INO oquvchan kompozit — Base & Liner (2×1,2 ml)",
+   "cat": 0,
+   "photo": true
+  },
+  {
+   "key": "d5b601c7",
+   "name": "Blossom nitril perchatka (lila)",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "2137dbc3",
+   "name": "Qualident sterilizatsiya rulon SR-001 — 50 mm × 200 m",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "d8b6cc17",
+   "name": "Qualident sterilizatsiya rulon SR-002 — 55 mm × 200 m",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "d895b045",
+   "name": "Qualident sterilizatsiya rulon SR-003 — 75 mm × 200 m",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "aef86ab3",
+   "name": "Qualident sterilizatsiya rulon SR-004 — 100 mm × 200 m",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "b89594ea",
+   "name": "Qualident sterilizatsiya rulon SR-005 — 125 mm × 200 m",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "d9da2595",
+   "name": "Qualident sterilizatsiya rulon SR-006 — 150 mm × 200 m",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "14f087ce",
+   "name": "Qualident sterilizatsiya rulon SR-007 — 200 mm × 200 m",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "bb9399d8",
+   "name": "Qualident sterilizatsiya rulon SR-008 — 250 mm × 200 m",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "8d3deb92",
+   "name": "Qualident sterilizatsiya rulon SR-009 — 300 mm × 200 m",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "aa5edc6c",
+   "name": "Qualident sterilizatsiya rulon SR-010 — 350 mm × 200 m",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "d9eac485",
+   "name": "Qualident sterilizatsiya rulon SR-011 — 400 mm × 200 m",
+   "cat": 4,
+   "photo": true
+  },
+  {
+   "key": "8ea91ecc",
+   "name": "Avtoklav B klass 23 L (sensorli ekran)",
+   "cat": 6,
+   "photo": true
+  },
+  {
+   "key": "e27eb8e0",
+   "name": "Kraft paketlar (250 dona)",
+   "cat": 4,
+   "photo": false
+  }
+ ]
+}

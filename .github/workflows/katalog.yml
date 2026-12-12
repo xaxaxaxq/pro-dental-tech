@@ -1,0 +1,28 @@
+name: Katalogni yangilash
+on:
+  workflow_dispatch:        # Actions bo'limidagi "Run workflow" tugmasi
+  schedule:
+    - cron: "0 1 * * *"     # har kuni 06:00 (Toshkent)
+permissions:
+  contents: write
+  pages: write
+jobs:
+  yangilash:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: pip install pillow==13.0.0
+      - run: python tools/test_katalog.py && python tools/katalog_yangilash.py
+        env:
+          KATALOG_URL: ${{ secrets.KATALOG_URL }}
+      - name: O'zgargan bo'lsa saytga chiqarish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add katalog.json img/katalog
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Katalog yangilandi"
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"  # GITHUB_TOKEN push'i Pages'ni o'zi ishga tushirmaydi

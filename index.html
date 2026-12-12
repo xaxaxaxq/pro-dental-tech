@@ -286,6 +286,34 @@
   @media (max-width:980px) { .head-call span { display:none; } .head-call { padding:9px; } }
   @media (max-width:480px) { :lang(ru) .kit-grid { grid-template-columns:1fr; } }
   @media (max-width:350px) { .hero h1 { font-size:1.65rem; } .promo h3 { font-size:1.2rem; } header .wrap { gap:8px; } nav { gap:10px; } .logo { font-size:1.05rem; } }
+  /* Materiallar katalogi */
+  .kat-top { display:flex; flex-direction:column; gap:16px; margin-bottom:26px; }
+  .kat-search { width:100%; max-width:460px; margin:0 auto; padding:14px 22px; border:1px solid var(--line); border-radius:40px; font:inherit; font-size:1rem; color:var(--text); background:#fff; box-shadow:0 6px 22px rgba(9,38,63,.05); }
+  .kat-search:focus { outline:2px solid var(--blue); outline-offset:1px; }
+  .kat-cats { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; }
+  .kat-cats button { padding:9px 16px; border:1px solid var(--line); border-radius:30px; background:#fff; color:var(--navy); font:inherit; font-size:.88rem; font-weight:700; white-space:nowrap; cursor:pointer; transition:background .2s ease, color .2s ease; }
+  .kat-cats button small { opacity:.6; font-weight:600; }
+  .kat-cats button[aria-pressed=true] { background:var(--navy); border-color:var(--navy); color:#fff; }
+  .kat-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px; }
+  .kat-grid > p { grid-column:1/-1; text-align:center; color:var(--muted); }
+  .mcard { display:flex; flex-direction:column; background:#fff; border:1px solid var(--line); border-radius:20px; overflow:hidden; box-shadow:0 5px 20px rgba(9,38,63,.035); transition:transform .2s ease, box-shadow .2s ease; }
+  .mcard:hover { transform:translateY(-4px); box-shadow:0 18px 40px rgba(9,38,63,.12); }
+  .mcard .media { aspect-ratio:1; display:grid; place-items:center; background:#f0f5f9; color:#a9bccb; }
+  .mcard .media img { width:100%; height:100%; object-fit:contain; }
+  .mcard .media svg { width:54px; height:54px; }
+  .mcard .body { flex:1; display:flex; flex-direction:column; gap:14px; padding:16px; }
+  .mcard h3 { flex:1; color:var(--navy); font-size:.98rem; line-height:1.35; overflow-wrap:anywhere; }
+  .mcard .btn { padding:11px 12px; font-size:.88rem; }
+  .kat-more { display:flex; margin:30px auto 0; font:inherit; font-weight:700; }
+  .kat-more[hidden] { display:none; }
+  .duo-sec { padding-top:0; }
+  @media (max-width:980px) { .kat-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+  @media (max-width:720px) {
+    .kat-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+    .kat-cats { flex-wrap:nowrap; justify-content:flex-start; overflow-x:auto; margin:0 -20px; padding:2px 20px 6px; scrollbar-width:none; }
+    .mcard .body { padding:12px; gap:10px; } .mcard h3 { font-size:.86rem; } .mcard .btn { padding:11px 6px; font-size:.82rem; } .mcard .btn svg { display:none; }
+  }
+  @media (max-width:350px) { .mcard .btn { padding:11px 2px; font-size:.74rem; } }
   @media (prefers-reduced-motion:reduce) { *, *::before, *::after { scroll-behavior:auto !important; transition-duration:.01ms !important; animation-duration:.01ms !important; } }
 
 </style>
@@ -526,6 +554,20 @@
 </section>
 
 <section id="materiallar">
+  <div class="wrap">
+    <span class="eyebrow" data-ru="Материалы">Materiallar</span>
+    <h2 data-ru="Каталог стоматологических материалов">Stomatologik materiallar katalogi</h2>
+    <p class="sub" data-ru="Выберите товар и оформите заказ в нашем Telegram-боте.">Mahsulotni tanlang va Telegram botimiz orqali buyurtma bering.</p>
+    <div class="kat-top" id="kat-top" hidden>
+      <input class="kat-search" id="kat-search" type="search" autocomplete="off">
+      <div class="kat-cats" id="kat-cats"></div>
+    </div>
+    <div class="kat-grid" id="kat-grid"><p><a href="https://t.me/prodentaltech_bot" target="_blank" rel="noopener" data-ru="Открыть каталог в Telegram-боте">Katalogni Telegram botda ochish</a></p></div>
+    <button class="btn btn-navy kat-more" id="kat-more" type="button" hidden></button>
+  </div>
+</section>
+
+<section class="duo-sec">
   <div class="wrap duo">
     <div class="promo a rv">
       <div class="big"><svg class="i"><use href="#i-swap"/></svg></div>
@@ -596,10 +638,64 @@
   <a class="btn btn-tg" href="https://t.me/prodentaltech_bot" target="_blank" rel="noopener"><svg class="i"><use href="#i-tg"/></svg>Telegram</a>
 </div>
 
+<template id="kat-card">
+  <article class="mcard">
+    <div class="media"><img width="640" height="640" loading="lazy"><svg class="i"><use href="#i-box"/></svg></div>
+    <div class="body"><h3></h3><a class="btn btn-tg" target="_blank" rel="noopener"><svg class="i"><use href="#i-tg"/></svg><span></span></a></div>
+  </article>
+</template>
+
 <script>
   // BAYRAM DIZAYNI: bayram mavsumi tugagach false qiling — asosiy premium dizayn saqlanadi.
   const NEW_YEAR_MODE = true;
   document.body.classList.toggle('new-year', NEW_YEAR_MODE);
+
+  // Materiallar katalogi: katalog.json bot bazasidan tools/katalog_yangilash.py orqali yangilanadi (narxlarsiz)
+  var kat = null, katCat = -1, katMax = 12;
+  function $(id) { return document.getElementById(id); }
+  function norm(s) { return s.toLowerCase().replace(/['`‘’ʻʼ]/g, ''); } // o' va oʻ qidiruvda bir xil
+  function showKat() {
+    if (!kat) return;
+    var ru = lang === 'ru', words = norm($('kat-search').value).split(/\s+/);
+    $('kat-search').placeholder = ru ? 'Поиск товара…' : 'Mahsulot qidirish…';
+    $('kat-search').setAttribute('aria-label', ru ? 'Поиск товара' : 'Mahsulot qidirish');
+    $('kat-cats').querySelectorAll('button').forEach(function (b) {
+      var c = +b.dataset.cat;
+      b.firstChild.textContent = (c < 0 ? (ru ? 'Все' : 'Hammasi') : kat.cats[c][lang]) + ' ';
+      b.setAttribute('aria-pressed', c === katCat);
+    });
+    var found = kat.items.filter(function (p) {
+      var n = norm(p.name);
+      return (katCat < 0 || p.cat === katCat) && words.every(function (w) { return n.indexOf(w) >= 0; });
+    });
+    $('kat-grid').replaceChildren.apply($('kat-grid'), found.slice(0, katMax).map(function (p) {
+      var e = $('kat-card').content.cloneNode(true), a = e.querySelector('a'), img = e.querySelector('img');
+      if (p.photo) { img.src = 'img/katalog/' + p.key + '.webp'; img.alt = p.name; e.querySelector('.media svg').remove(); }
+      else img.remove();
+      e.querySelector('h3').textContent = p.name;
+      a.href = 'https://t.me/prodentaltech_bot?start=p_' + p.key; // bot shu mahsulot kartochkasini ochadi
+      a.lastChild.textContent = ru ? 'Заказать' : 'Buyurtma berish';
+      a.setAttribute('aria-label', a.lastChild.textContent + ': ' + p.name);
+      return e;
+    }));
+    if (!found.length) $('kat-grid').innerHTML = ru ? '<p>Ничего не найдено.</p>' : '<p>Hech narsa topilmadi.</p>';
+    $('kat-more').hidden = found.length <= katMax;
+    $('kat-more').textContent = (ru ? 'Показать ещё' : "Yana ko'rsatish") + ' (' + (found.length - katMax) + ')';
+  }
+  fetch('katalog.json').then(function (r) { return r.json(); }).then(function (d) {
+    kat = d;
+    for (var c = -1; c < d.cats.length; c++) {
+      var b = document.createElement('button'), n = document.createElement('small');
+      n.textContent = d.items.filter(function (p) { return c < 0 || p.cat === c; }).length;
+      b.type = 'button'; b.dataset.cat = c; b.append('', n);
+      $('kat-cats').append(b);
+    }
+    $('kat-top').hidden = false;
+    showKat();
+  }).catch(function () {}); // yuklanmasa botga havola qoladi
+  $('kat-cats').onclick = function (e) { var b = e.target.closest('button'); if (b) { katCat = +b.dataset.cat; katMax = 12; showKat(); } };
+  $('kat-search').oninput = function () { katMax = 12; showKat(); };
+  $('kat-more').onclick = function () { katMax += 24; showKat(); };
 
   // UZ/RU: har bir [data-ru] elementining o'zbekcha HTML'i data-uz ga saqlanadi
   var els = document.querySelectorAll('[data-ru]'), lang = 'uz', rate = null;
@@ -610,6 +706,7 @@
     document.documentElement.lang = l;
     document.getElementById('lang').textContent = l === 'uz' ? 'RU' : 'UZ';
     showSom();
+    showKat();
     try { localStorage.setItem('lang', l); } catch (_) {}
   }
   function showSom() {
