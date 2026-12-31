@@ -1297,6 +1297,24 @@
    "ru": "Крафт-пакеты (250 шт.)",
    "uz_info": "Kraft paketlar, 250 dona.",
    "ru_info": "Крафт-пакеты, 250 шт."
+  },
+  {
+   "key": "b45fd897",
+   "cat": 0,
+   "photo": true,
+   "uz": "Charisma Smart A2 4 g (Xarizma)",
+   "ru": "Charisma Smart A2 4 g (Xarizma)",
+   "uz_info": "Kulzer (Germaniya) Charisma Smart — yorug'likda qotadigan universal submikron-gibrid kompozit, rentgenkontrast. Rangi A2. 1 dona shprits, 4 g.",
+   "ru_info": ""
+  },
+  {
+   "key": "45226925",
+   "cat": 0,
+   "photo": true,
+   "uz": "Charisma Smart A3 4 g (Xarizma)",
+   "ru": "Charisma Smart A3 4 g (Xarizma)",
+   "uz_info": "Kulzer (Germaniya) Charisma Smart — yorug'likda qotadigan universal submikron-gibrid kompozit, rentgenkontrast. Rangi A3. 1 dona shprits, 4 g.",
+   "ru_info": ""
   }
  ]
 }
