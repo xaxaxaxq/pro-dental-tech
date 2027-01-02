@@ -5,14 +5,6 @@
    "ru": "Пломбировочные материалы"
   },
   {
-   "uz": "Anesteziya",
-   "ru": "Анестезия"
-  },
-  {
-   "uz": "Instrumentlar",
-   "ru": "Инструменты"
-  },
-  {
    "uz": "Endodontiya (kanal)",
    "ru": "Эндодонтия (каналы)"
   },
@@ -25,16 +17,16 @@
    "ru": "Цементы"
   },
   {
+   "uz": "Instrumentlar",
+   "ru": "Инструменты"
+  },
+  {
    "uz": "Uskunalar",
    "ru": "Оборудование"
   },
   {
    "uz": "Zubtexnika",
    "ru": "Зуботехнические материалы"
-  },
-  {
-   "uz": "Ortodontiya",
-   "ru": "Ортодонтия"
   }
  ],
  "items": [
@@ -46,15 +38,6 @@
    "ru": "Megafill MH",
    "uz_info": "Megadenta (Germaniya) mikrogibrid kompozit plomba materiali. Yorug'lik bilan qotadi, old va chaynov tishlarini tiklash uchun.",
    "ru_info": "Микрогибридный композитный пломбировочный материал Megadenta (Германия). Светового отверждения, для реставрации передних и жевательных зубов."
-  },
-  {
-   "key": "b3190df4",
-   "cat": 1,
-   "photo": true,
-   "uz": "Artecain Huons",
-   "ru": "Artecain Huons",
-   "uz_info": "Huons (Koreya) artikain asosidagi mahalliy og'riqsizlantirish vositasi, karpulada.",
-   "ru_info": "Местный анестетик на основе артикаина Huons (Корея), в карпулах."
   },
   {
    "key": "f98d5e42",
@@ -75,17 +58,8 @@
    "ru_info": "Ruby nano — нанокомпозитный пломбировочный материал."
   },
   {
-   "key": "8fa78edf",
-   "cat": 2,
-   "photo": true,
-   "uz": "Elevator nabori (10 ta)",
-   "ru": "Набор элеваторов (10 шт.)",
-   "uz_info": "VDS-ESS elevatorlar to'plami, 10 dona, zanglamaydigan po'lat.",
-   "ru_info": "Набор элеваторов VDS-ESS, 10 штук, нержавеющая сталь."
-  },
-  {
    "key": "132d55b5",
-   "cat": 3,
+   "cat": 1,
    "photo": true,
    "uz": "Belodez 3%",
    "ru": "Белодез 3%",
@@ -94,7 +68,7 @@
   },
   {
    "key": "593dcffe",
-   "cat": 4,
+   "cat": 2,
    "photo": true,
    "uz": "Blossom Dental Dam (kofferdam plastinalari)",
    "ru": "Blossom Dental Dam (пластины для коффердама)",
@@ -103,7 +77,7 @@
   },
   {
    "key": "db3e80e0",
-   "cat": 3,
+   "cat": 1,
    "photo": true,
    "uz": "Endofill",
    "ru": "Endofill",
@@ -112,21 +86,12 @@
   },
   {
    "key": "1a8399b8",
-   "cat": 4,
+   "cat": 2,
    "photo": true,
    "uz": "Pistolet nasadka",
    "ru": "Насадки для пистолета",
    "uz_info": "nasadka",
    "ru_info": "Насадки."
-  },
-  {
-   "key": "3a44f1d0",
-   "cat": 0,
-   "photo": true,
-   "uz": "Xarizma 4 tali",
-   "ru": "Харизма, 4 шприца",
-   "uz_info": "Fotopolimer plomba materiali, 4 ta shprits.",
-   "ru_info": "Фотополимерный пломбировочный материал, 4 шприца."
   },
   {
    "key": "591dfee9",
@@ -148,7 +113,7 @@
   },
   {
    "key": "f9a4ec4f",
-   "cat": 3,
+   "cat": 1,
    "photo": true,
    "uz": "Pulpodent",
    "ru": "Пульподент",
@@ -157,7 +122,7 @@
   },
   {
    "key": "c894cb5a",
-   "cat": 3,
+   "cat": 1,
    "photo": true,
    "uz": "Tiedent",
    "ru": "Тиэдент",
@@ -166,7 +131,7 @@
   },
   {
    "key": "c6cc9b7d",
-   "cat": 3,
+   "cat": 1,
    "photo": true,
    "uz": "Yodoform",
    "ru": "Йодоформ",
@@ -175,7 +140,7 @@
   },
   {
    "key": "7e8ea5d8",
-   "cat": 3,
+   "cat": 1,
    "photo": true,
    "uz": "Rezodent",
    "ru": "Резодент",
@@ -183,26 +148,8 @@
    "ru_info": "Материал для пломбирования каналов."
   },
   {
-   "key": "7842ed5c",
-   "cat": 3,
-   "photo": true,
-   "uz": "Devit C",
-   "ru": "Девит C",
-   "uz_info": "Devitalizatsiya pastasi.",
-   "ru_info": "Девитализирующая паста."
-  },
-  {
-   "key": "f6e58578",
-   "cat": 2,
-   "photo": true,
-   "uz": "Gutta cutter",
-   "ru": "Gutta cutter",
-   "uz_info": "Gutta-perchani kesuvchi simsiz asbob (issiq uchli).",
-   "ru_info": "Беспроводной прибор для обрезки гуттаперчи (с горячим наконечником)."
-  },
-  {
    "key": "6a672018",
-   "cat": 5,
+   "cat": 3,
    "photo": true,
    "uz": "Belacin",
    "ru": "Белацин",
@@ -210,17 +157,8 @@
    "ru_info": "Силикатный пломбировочный цемент, двухкомпонентный (ВладМиВа)."
   },
   {
-   "key": "005a3fdd",
-   "cat": 5,
-   "photo": true,
-   "uz": "Dual core",
-   "ru": "Dual core",
-   "uz_info": "Ikki xil qotadigan kompozit sement.",
-   "ru_info": "Композитный цемент двойного отверждения."
-  },
-  {
    "key": "6af162c1",
-   "cat": 5,
+   "cat": 3,
    "photo": true,
    "uz": "XtraLute",
    "ru": "XtraLute",
@@ -229,7 +167,7 @@
   },
   {
    "key": "8f005cb0",
-   "cat": 4,
+   "cat": 2,
    "photo": true,
    "uz": "Belak-F",
    "ru": "Белак-F",
@@ -237,26 +175,8 @@
    "ru_info": "Фторсодержащий профилактический лак (ВладМиВа)."
   },
   {
-   "key": "4665d928",
-   "cat": 4,
-   "photo": true,
-   "uz": "Argenat 2 komponentli",
-   "ru": "Аргенат двухкомпонентный",
-   "uz_info": "Kumushli preparat, ikki komponentli.",
-   "ru_info": "Препарат серебра, двухкомпонентный."
-  },
-  {
-   "key": "b9c1a5a3",
-   "cat": 4,
-   "photo": true,
-   "uz": "Sure cord nitka",
-   "ru": "Нить Sure-Cord",
-   "uz_info": "Retraksion ip.",
-   "ru_info": "Ретракционная нить."
-  },
-  {
    "key": "ceedd6e1",
-   "cat": 4,
+   "cat": 2,
    "photo": true,
    "uz": "Kapramin",
    "ru": "Капрамин",
@@ -265,7 +185,7 @@
   },
   {
    "key": "3a8e5b34",
-   "cat": 4,
+   "cat": 2,
    "photo": true,
    "uz": "Etch-37 protravka",
    "ru": "Протравка Etch-37",
@@ -274,7 +194,7 @@
   },
   {
    "key": "d4d99b73",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "Tish sug'urish shiptslari nabori",
    "ru": "Набор щипцов для удаления зубов",
@@ -283,7 +203,7 @@
   },
   {
    "key": "7eb81013",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "Kofferdam nabori",
    "ru": "Набор для коффердама",
@@ -292,7 +212,7 @@
   },
   {
    "key": "f295e45e",
-   "cat": 6,
+   "cat": 5,
    "photo": true,
    "uz": "Monoblok 24\"",
    "ru": "Моноблок 24\"",
@@ -301,7 +221,7 @@
   },
   {
    "key": "1f956823",
-   "cat": 6,
+   "cat": 5,
    "photo": true,
    "uz": "Avtoklav B klass 23 L",
    "ru": "Автоклав класса B, 23 л",
@@ -328,7 +248,7 @@
   },
   {
    "key": "6c2b9672",
-   "cat": 5,
+   "cat": 3,
    "photo": true,
    "uz": "i-FIX",
    "ru": "i-FIX",
@@ -337,7 +257,7 @@
   },
   {
    "key": "eeb31b3a",
-   "cat": 5,
+   "cat": 3,
    "photo": true,
    "uz": "ChemiCore A3",
    "ru": "ChemiCore A3",
@@ -346,7 +266,7 @@
   },
   {
    "key": "3f442aed",
-   "cat": 3,
+   "cat": 1,
    "photo": true,
    "uz": "Gutta-percha shtiftlar .04",
    "ru": "Гуттаперчевые штифты .04",
@@ -355,7 +275,7 @@
   },
   {
    "key": "d00789eb",
-   "cat": 3,
+   "cat": 1,
    "photo": true,
    "uz": "Cresodent pasta",
    "ru": "Крезодент паста",
@@ -364,7 +284,7 @@
   },
   {
    "key": "81088792",
-   "cat": 3,
+   "cat": 1,
    "photo": true,
    "uz": "B&E Prep EDTA",
    "ru": "B&E Prep EDTA",
@@ -373,7 +293,7 @@
   },
   {
    "key": "dc238851",
-   "cat": 3,
+   "cat": 1,
    "photo": true,
    "uz": "EndoArt mashina fayllari",
    "ru": "Машинные файлы EndoArt",
@@ -382,7 +302,7 @@
   },
   {
    "key": "4fe7a139",
-   "cat": 4,
+   "cat": 2,
    "photo": true,
    "uz": "Metall bankacha 10 sm",
    "ru": "Металлическая банка 10 см",
@@ -391,7 +311,7 @@
   },
   {
    "key": "3469177e",
-   "cat": 4,
+   "cat": 2,
    "photo": true,
    "uz": "Paxta valiklar RubyPlaton №2",
    "ru": "Ватные валики RubyPlaton №2",
@@ -400,7 +320,7 @@
   },
   {
    "key": "5b823699",
-   "cat": 4,
+   "cat": 2,
    "photo": true,
    "uz": "Artikulyatsion qog'oz RubyMark",
    "ru": "Артикуляционная бумага RubyMark",
@@ -409,7 +329,7 @@
   },
   {
    "key": "56af8502",
-   "cat": 4,
+   "cat": 2,
    "photo": true,
    "uz": "Artikulyatsion qog'oz Yamina",
    "ru": "Артикуляционная бумага Yamina",
@@ -418,7 +338,7 @@
   },
   {
    "key": "e55d8eed",
-   "cat": 7,
+   "cat": 6,
    "photo": true,
    "uz": "Belowax bazis mumi",
    "ru": "Воск базисный Беловакс",
@@ -427,7 +347,7 @@
   },
   {
    "key": "ac3655a6",
-   "cat": 7,
+   "cat": 6,
    "photo": true,
    "uz": "Izalgin",
    "ru": "Изальгин",
@@ -435,17 +355,8 @@
    "ru_info": "Разделительный зуботехнический лак (ВладМиВа), 500 мл."
   },
   {
-   "key": "1289ed18",
-   "cat": 8,
-   "photo": true,
-   "uz": "Breketlar MIM Monoblock Mini",
-   "ru": "Брекеты MIM Monoblock Mini",
-   "uz_info": "Metall breketlar, ilgakli (345 hooks), 10 to'plam. MBT va Roth, 0.018 / 0.022.",
-   "ru_info": "Металлические брекеты с крючками (345 hooks), 10 наборов. MBT и Roth, 0.018 / 0.022."
-  },
-  {
    "key": "364f302e",
-   "cat": 4,
+   "cat": 2,
    "photo": true,
    "uz": "Blossom nitril perchatka (qora)",
    "ru": "Нитриловые перчатки Blossom (чёрные)",
@@ -454,7 +365,7 @@
   },
   {
    "key": "45db6b57",
-   "cat": 4,
+   "cat": 2,
    "photo": true,
    "uz": "Blossom nitril perchatka (ko'k)",
    "ru": "Нитриловые перчатки Blossom (синие)",
@@ -463,7 +374,7 @@
   },
   {
    "key": "dd336661",
-   "cat": 4,
+   "cat": 2,
    "photo": true,
    "uz": "Blossom nitril perchatka (pushti)",
    "ru": "Нитриловые перчатки Blossom (розовые)",
@@ -472,7 +383,7 @@
   },
   {
    "key": "e19a2dab",
-   "cat": 3,
+   "cat": 1,
    "photo": true,
    "uz": "Cresodent suyuqligi",
    "ru": "Крезодент жидкость",
@@ -499,7 +410,7 @@
   },
   {
    "key": "e5b314f5",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "Elevator (donali)",
    "ru": "Элеватор (поштучно)",
@@ -508,7 +419,7 @@
   },
   {
    "key": "42b7a1f2",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "Luksator nabori (8 ta)",
    "ru": "Набор люксаторов (8 шт.)",
@@ -517,7 +428,7 @@
   },
   {
    "key": "d288a968",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "Luksator nabori (7 ta)",
    "ru": "Набор люксаторов (7 шт.)",
@@ -525,8 +436,26 @@
    "ru_info": "Набор люксаторов, 7 штук."
   },
   {
-   "key": "a153d126",
+   "key": "72d47bb8",
    "cat": 4,
+   "photo": true,
+   "uz": "Elevator nabori (7 ta)",
+   "ru": "Elevator nabori (7 ta)",
+   "uz_info": "VDS-ESS elevatorlar to'plami, 7 dona, rangli ergonomik tutqichli. Tish va ildiz qoldiqlarini ko'tarish uchun, turli shakldagi uchlar. Zanglamaydigan po'lat, avtoklavda sterilizatsiya qilinadi. Qutida.",
+   "ru_info": ""
+  },
+  {
+   "key": "cd4f004a",
+   "cat": 4,
+   "photo": true,
+   "uz": "Elevator nabori (13 ta)",
+   "ru": "Elevator nabori (13 ta)",
+   "uz_info": "VDS-ESS to'plami, 13 dona: 7 ta elevator (to'g'ri, egri va boshqa uchlar) + 6 ta luksator. Zanglamaydigan po'lat, avtoklavda sterilizatsiya qilinadi. Maxsus g'ilofda.",
+   "ru_info": ""
+  },
+  {
+   "key": "a153d126",
+   "cat": 2,
    "photo": true,
    "uz": "Baxilla",
    "ru": "Бахилы",
@@ -535,7 +464,7 @@
   },
   {
    "key": "e7f8b34b",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "Sterilizatsiya tovoqi VDS-ESS",
    "ru": "Лоток для стерилизации VDS-ESS",
@@ -544,7 +473,7 @@
   },
   {
    "key": "d2129545",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "TW-1L skeller nasadka klyuchi",
    "ru": "Ключ для насадок скалера TW-1L",
@@ -553,7 +482,7 @@
   },
   {
    "key": "cc16f847",
-   "cat": 4,
+   "cat": 2,
    "photo": true,
    "uz": "Tibbiy maska Qualident",
    "ru": "Медицинская маска Qualident",
@@ -562,7 +491,7 @@
   },
   {
    "key": "2731b4b3",
-   "cat": 4,
+   "cat": 2,
    "photo": true,
    "uz": "Alpha-Pro polirovka pastasi",
    "ru": "Полировочная паста Alpha-Pro",
@@ -571,7 +500,7 @@
   },
   {
    "key": "349b4abc",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS TR-14",
    "ru": "MANI DIA-BURS TR-14",
@@ -580,7 +509,7 @@
   },
   {
    "key": "902dffe8",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS TC-21F",
    "ru": "MANI DIA-BURS TC-21F",
@@ -589,7 +518,7 @@
   },
   {
    "key": "21ce8d73",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS TF-S22",
    "ru": "MANI DIA-BURS TF-S22",
@@ -598,7 +527,7 @@
   },
   {
    "key": "db5e06fc",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS EX-41",
    "ru": "MANI DIA-BURS EX-41",
@@ -607,7 +536,7 @@
   },
   {
    "key": "ebf6ae66",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS TF-42",
    "ru": "MANI DIA-BURS TF-42",
@@ -616,7 +545,7 @@
   },
   {
    "key": "09b5a10e",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS TF-11",
    "ru": "MANI DIA-BURS TF-11",
@@ -625,7 +554,7 @@
   },
   {
    "key": "28125b58",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS FO-21",
    "ru": "MANI DIA-BURS FO-21",
@@ -634,7 +563,7 @@
   },
   {
    "key": "d82dd227",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS FO-25",
    "ru": "MANI DIA-BURS FO-25",
@@ -643,7 +572,7 @@
   },
   {
    "key": "372e676c",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS FO-32",
    "ru": "MANI DIA-BURS FO-32",
@@ -652,7 +581,7 @@
   },
   {
    "key": "59028fbe",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS TR-13",
    "ru": "MANI DIA-BURS TR-13",
@@ -661,7 +590,7 @@
   },
   {
    "key": "1d1edea3",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS SI-48",
    "ru": "MANI DIA-BURS SI-48",
@@ -670,7 +599,7 @@
   },
   {
    "key": "209ee9b9",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS EX-31",
    "ru": "MANI DIA-BURS EX-31",
@@ -679,7 +608,7 @@
   },
   {
    "key": "b47acc6a",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS WR-13",
    "ru": "MANI DIA-BURS WR-13",
@@ -688,7 +617,7 @@
   },
   {
    "key": "a3498746",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS SR-13",
    "ru": "MANI DIA-BURS SR-13",
@@ -697,7 +626,7 @@
   },
   {
    "key": "c71ed71f",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS RS-21",
    "ru": "MANI DIA-BURS RS-21",
@@ -706,7 +635,7 @@
   },
   {
    "key": "4b7c28af",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS SF-12",
    "ru": "MANI DIA-BURS SF-12",
@@ -715,7 +644,7 @@
   },
   {
    "key": "e078dd1f",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS FO-11",
    "ru": "MANI DIA-BURS FO-11",
@@ -724,7 +653,7 @@
   },
   {
    "key": "68d5fb35",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS BC-43",
    "ru": "MANI DIA-BURS BC-43",
@@ -733,7 +662,7 @@
   },
   {
    "key": "efeb84d9",
-   "cat": 3,
+   "cat": 1,
    "photo": true,
    "uz": "Garin Dental H-file #20 25 mm",
    "ru": "Garin Dental H-file #20, 25 мм",
@@ -742,7 +671,7 @@
   },
   {
    "key": "8e9ad159",
-   "cat": 3,
+   "cat": 1,
    "photo": true,
    "uz": "Garin Dental H-file #15 25 mm",
    "ru": "Garin Dental H-file #15, 25 мм",
@@ -751,7 +680,7 @@
   },
   {
    "key": "3779ba41",
-   "cat": 3,
+   "cat": 1,
    "photo": true,
    "uz": "Garin Dental H-file #25 25 mm",
    "ru": "Garin Dental H-file #25, 25 мм",
@@ -760,7 +689,7 @@
   },
   {
    "key": "ea965732",
-   "cat": 3,
+   "cat": 1,
    "photo": true,
    "uz": "Garin Dental K-file #20 25 mm",
    "ru": "Garin Dental K-file #20, 25 мм",
@@ -769,7 +698,7 @@
   },
   {
    "key": "dd04487a",
-   "cat": 3,
+   "cat": 1,
    "photo": true,
    "uz": "MANI K-Files #15 25 mm",
    "ru": "MANI K-Files #15, 25 мм",
@@ -778,7 +707,7 @@
   },
   {
    "key": "930601d4",
-   "cat": 3,
+   "cat": 1,
    "photo": true,
    "uz": "MANI H-Files #15 25 mm",
    "ru": "MANI H-Files #15, 25 мм",
@@ -787,7 +716,7 @@
   },
   {
    "key": "2e692174",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "Tish sug'urish shiptslari (donali)",
    "ru": "Щипцы для удаления зубов (поштучно)",
@@ -796,7 +725,7 @@
   },
   {
    "key": "deacbc8e",
-   "cat": 4,
+   "cat": 2,
    "photo": true,
    "uz": "Jarrohlik aspirator uchliklari 1/4 (25 dona)",
    "ru": "Хирургические аспирационные наконечники 1/4 (25 шт.)",
@@ -805,7 +734,7 @@
   },
   {
    "key": "edaed193",
-   "cat": 4,
+   "cat": 2,
    "photo": true,
    "uz": "Qualident qolip qoshiqlari IFB-000A (10 dona)",
    "ru": "Слепочные ложки Qualident IFB-000A (10 шт.)",
@@ -814,7 +743,7 @@
   },
   {
    "key": "4cef2a92",
-   "cat": 4,
+   "cat": 2,
    "photo": true,
    "uz": "Himoya ekrani Face Shield",
    "ru": "Защитный экран Face Shield",
@@ -823,7 +752,7 @@
   },
   {
    "key": "6de93e25",
-   "cat": 6,
+   "cat": 5,
    "photo": true,
    "uz": "Ultratovush skaler qo'l dastagi HD-1",
    "ru": "Ручка ультразвукового скалера HD-1",
@@ -832,7 +761,7 @@
   },
   {
    "key": "fd4a9353",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS TC-11EF",
    "ru": "MANI DIA-BURS TC-11EF",
@@ -841,7 +770,7 @@
   },
   {
    "key": "6e9b7798",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS CE-16EF",
    "ru": "MANI DIA-BURS CE-16EF",
@@ -850,7 +779,7 @@
   },
   {
    "key": "c149a8fa",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS TR-13EF",
    "ru": "MANI DIA-BURS TR-13EF",
@@ -859,7 +788,7 @@
   },
   {
    "key": "608343b6",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS BR-40EF",
    "ru": "MANI DIA-BURS BR-40EF",
@@ -868,7 +797,7 @@
   },
   {
    "key": "da62a262",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS FO-20EF",
    "ru": "MANI DIA-BURS FO-20EF",
@@ -877,7 +806,7 @@
   },
   {
    "key": "f91109f1",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS TR-26EF",
    "ru": "MANI DIA-BURS TR-26EF",
@@ -886,7 +815,7 @@
   },
   {
    "key": "120cbab7",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS EX-36EF",
    "ru": "MANI DIA-BURS EX-36EF",
@@ -895,7 +824,7 @@
   },
   {
    "key": "c338f119",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS CR-11F",
    "ru": "MANI DIA-BURS CR-11F",
@@ -904,7 +833,7 @@
   },
   {
    "key": "2cf8e82f",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS EX-21F",
    "ru": "MANI DIA-BURS EX-21F",
@@ -913,7 +842,7 @@
   },
   {
    "key": "d0ce1ac7",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS Pro-3F",
    "ru": "MANI DIA-BURS Pro-3F",
@@ -922,7 +851,7 @@
   },
   {
    "key": "2a4f2bc1",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS CE-13F",
    "ru": "MANI DIA-BURS CE-13F",
@@ -931,7 +860,7 @@
   },
   {
    "key": "dc3f3d7e",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS TR-26F",
    "ru": "MANI DIA-BURS TR-26F",
@@ -940,7 +869,7 @@
   },
   {
    "key": "1a88ba74",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS CE-16F",
    "ru": "MANI DIA-BURS CE-16F",
@@ -949,7 +878,7 @@
   },
   {
    "key": "74d8b761",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS CR-22F",
    "ru": "MANI DIA-BURS CR-22F",
@@ -958,7 +887,7 @@
   },
   {
    "key": "65e0d57e",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS BR-40",
    "ru": "MANI DIA-BURS BR-40",
@@ -967,7 +896,7 @@
   },
   {
    "key": "ee2a32de",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS TC-21",
    "ru": "MANI DIA-BURS TC-21",
@@ -976,7 +905,7 @@
   },
   {
    "key": "2593015d",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS BR-41",
    "ru": "MANI DIA-BURS BR-41",
@@ -985,7 +914,7 @@
   },
   {
    "key": "d3523511",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS BC-42",
    "ru": "MANI DIA-BURS BC-42",
@@ -994,7 +923,7 @@
   },
   {
    "key": "45b23c67",
-   "cat": 2,
+   "cat": 4,
    "photo": true,
    "uz": "MANI DIA-BURS TR-25",
    "ru": "MANI DIA-BURS TR-25",
@@ -1002,148 +931,13 @@
    "ru_info": "Алмазный бор MANI (Япония) DIA-BURS для турбины (Friction Grip, FG). В упаковке 3 шт. ISO 199/016. Конусный, с закруглённым кончиком; синее кольцо — средняя (стандартная) зернистость."
   },
   {
-   "key": "bb4c5861",
-   "cat": 0,
-   "photo": true,
-   "uz": "Charisma Smart + GLUMA 2 Bond to'plami (8×4 g)",
-   "ru": "Набор Charisma Smart + GLUMA 2 Bond (8×4 г)",
-   "uz_info": "Kulzer (Germaniya) Charisma Smart — yorug'likda qotadigan, rentgenkontrast submikron-gibrid kompozit. To'plamda 8 ta shprits × 4 g turli rangda va GLUMA 2 Bond adgezivi (4 ml). Tabiiy estetika, yuqori mustahkamlik.",
-   "ru_info": "Kulzer (Германия) Charisma Smart — рентгеноконтрастный субмикронный гибридный композит светового отверждения. В наборе 8 шприцев × 4 г разных оттенков и адгезив GLUMA 2 Bond (4 мл). Естественная эстетика, высокая прочность."
-  },
-  {
-   "key": "253244e2",
-   "cat": 4,
-   "photo": true,
-   "uz": "Mikroapplikatorlar VDS (400 dona) + Ergo dastak",
-   "ru": "Микроаппликаторы VDS (400 шт.) + ручка Ergo",
-   "uz_info": "Bir martalik mikroapplikatorlar, egiluvchan uchli. 400 dona, ergonomik Ergo dastak bilan. O'lchamlar: Cylinder Ø1,2 mm, Ultrafine Ø1,5 mm, Fine Ø2,0 mm, Regular Ø2,5 mm. Adgeziv, lak va boshqa materiallarni aniq surtish uchun.",
-   "ru_info": "Одноразовые микроаппликаторы с гибким кончиком. 400 шт., с эргономичной ручкой Ergo. Размеры: Cylinder Ø1,2 мм, Ultrafine Ø1,5 мм, Fine Ø2,0 мм, Regular Ø2,5 мм. Для точного нанесения адгезива, лака и других материалов."
-  },
-  {
-   "key": "515f912b",
-   "cat": 6,
-   "photo": true,
-   "uz": "Air Prophy Unit (pesokstruy uchligi)",
-   "ru": "Air Prophy Unit (пескоструйный наконечник)",
-   "uz_info": "Air Prophy Unit — tish karashi va pigmentatsiyani tozalash uchun havo-kukunli uchlik (pesokstruy). Turbina shlangiga ulanadi, zanglamaydigan metall korpus. Samarali va bemorga qulay tozalash.",
-   "ru_info": "Air Prophy Unit — воздушно-порошковый (пескоструйный) наконечник для удаления зубного налёта и пигментации. Подключается к турбинному шлангу, корпус из нержавеющего металла. Эффективная и комфортная для пациента чистка."
-  },
-  {
-   "key": "9a0d7ff4",
-   "cat": 1,
-   "photo": true,
-   "uz": "Artikain adrenalin bilan forte (Binergiya)",
-   "ru": "Артикаин с адреналином форте (Бинергия)",
-   "uz_info": "Binergiya (Rossiya) Artikain + epinefrin (40 mg + 0,01 mg)/ml, 1:100 000. Stomatologiyada infiltratsion va o'tkazuvchi anesteziya uchun. Qutida 50 karpula × 1,7 ml. Steril.",
-   "ru_info": "Бинергия (Россия). Артикаин + эпинефрин (40 мг + 0,01 мг)/мл, 1:100 000. Для инфильтрационной и проводниковой анестезии в стоматологии. В упаковке 50 карпул × 1,7 мл. Стерильно."
-  },
-  {
-   "key": "ab3cf70e",
-   "cat": 4,
-   "photo": true,
-   "uz": "Amazing White Premium oqartirish tizimi",
-   "ru": "Система отбеливания Amazing White Premium",
-   "uz_info": "Amazing White Professional Premium — klinikada tishlarni professional oqartirish tizimi. To'plamda oqartiruvchi gel shpritslari, Liquid Dam (milk himoyasi) va applikatorlar bor. Yuqori samara, uzoq muddatli natija.",
-   "ru_info": "Amazing White Professional Premium — система профессионального отбеливания зубов в клинике. В наборе шприцы с отбеливающим гелем, Liquid Dam (защита дёсен) и аппликаторы. Высокая эффективность, долговременный результат."
-  },
-  {
-   "key": "cb3ae1ce",
-   "cat": 0,
-   "photo": true,
-   "uz": "OptiBond Solo Plus adgeziv (Kerr), 5 ml",
-   "ru": "Адгезив OptiBond Solo Plus (Kerr), 5 мл",
-   "uz_info": "Kerr OptiBond Solo Plus — universal bir komponentli adgeziv (bond). Mustahkam yopishish, tez va qulay ishlatiladi. Flakonda 5 ml.",
-   "ru_info": "Kerr OptiBond Solo Plus — универсальный однокомпонентный адгезив (бонд). Прочное сцепление, быстрое и удобное применение. Флакон 5 мл."
-  },
-  {
-   "key": "c9c2cdff",
-   "cat": 4,
-   "photo": true,
-   "uz": "Stimul-OSS stomatologik gubka (Ø11 mm)",
-   "ru": "Стоматологическая губка Стимул-Осс (Ø11 мм)",
-   "uz_info": "Xlorgeksidinli, gidroksiapatit va kollagen asosidagi stomatologik gubka. Tish sug'urilgandan keyin lunkaga qo'yiladi: antiseptik ta'sir, suyak to'qimasi regeneratsiyasi, qon to'xtatish, yallig'lanish profilaktikasi. Ø11 mm, 1 dona.",
-   "ru_info": "Стоматологическая губка с хлоргексидином на основе гидроксиапатита и коллагена. Помещается в лунку после удаления зуба: антисептическое действие, регенерация костной ткани, остановка кровотечения, профилактика воспаления. Ø11 мм, 1 шт."
-  },
-  {
-   "key": "07a57ff7",
-   "cat": 1,
-   "photo": true,
-   "uz": "DiSiLan mahalliy anesteziya pastasi",
-   "ru": "Паста для местной анестезии ДиСиЛан",
-   "uz_info": "DiSiLan — applikatsion (yuza) anesteziya uchun pasta, lidokain asosida. Tez ta'sir qiladi, bemorga qulay. Turli mevali ta'mlar: qora smorodina, apelsin, qulupnay, olcha, mango, klyukva.",
-   "ru_info": "ДиСиЛан — паста для аппликационной (поверхностной) анестезии на основе лидокаина. Быстрое действие, комфорт для пациента. Фруктовые вкусы: чёрная смородина, апельсин, клубника, вишня, манго, клюква."
-  },
-  {
-   "key": "08acc861",
-   "cat": 0,
-   "photo": true,
-   "uz": "Palfique Estelite Paste kompozit (Tokuyama), 3,8 g",
-   "ru": "Композит Palfique Estelite Paste (Tokuyama), 3,8 г",
-   "uz_info": "Tokuyama Dental (Yaponiya) Palfique Estelite Paste — estetik restavratsiyalar uchun kompozit. A'lo estetika, yuqori mustahkamlik, uzoq xizmat. Shprits 3,8 g.",
-   "ru_info": "Tokuyama Dental (Япония) Palfique Estelite Paste — композит для эстетических реставраций. Отличная эстетика, высокая прочность, долгий срок службы. Шприц 3,8 г."
-  },
-  {
-   "key": "be406b7f",
-   "cat": 0,
-   "photo": true,
-   "uz": "Estelite Σ Quick kompozit (Tokuyama), 3,8 g",
-   "ru": "Композит Estelite Σ Quick (Tokuyama), 3,8 г",
-   "uz_info": "Tokuyama Dental (Yaponiya) Estelite Sigma Quick — tez qotadigan (~10 soniya) estetik kompozit. A'lo polirovka, tabiiy ko'rinish, yuqori mustahkamlik, ishlash oson. Shprits 2 ml (3,8 g).",
-   "ru_info": "Tokuyama Dental (Япония) Estelite Sigma Quick — быстроотверждаемый (~10 секунд) эстетический композит. Отличная полировка, естественный вид, высокая прочность, лёгкость в работе. Шприц 2 мл (3,8 г)."
-  },
-  {
-   "key": "4d58ed1d",
-   "cat": 4,
-   "photo": true,
-   "uz": "Stomatologik salfetkalar (nagrudnik)",
-   "ru": "Стоматологические салфетки (нагрудники)",
-   "uz_info": "Bir martalik stomatologik salfetkalar (nagrudnik) — bemorni himoya qilish uchun. Yaxshi shimadi, suv o'tkazmaydi, yumshoq. Ko'p rangda mavjud.",
-   "ru_info": "Одноразовые стоматологические салфетки (нагрудники) для защиты пациента. Хорошо впитывают, не пропускают воду, мягкие. Доступны в разных цветах."
-  },
-  {
-   "key": "173879fb",
-   "cat": 4,
-   "photo": true,
-   "uz": "HUGE Perfit ottisk materiali (Putty + Light Body)",
-   "ru": "Оттискной материал HUGE Perfit (Putty + Light Body)",
-   "uz_info": "HUGE Perfit — elastomer (silikon) ottisk materiali: Putty (qo'lda qoriladigan, 2×800 g) + Light Body (korrigiruyushiy). Detallarni aniq takrorlaydi, elastik tiklanishi va o'lcham barqarorligi yuqori.",
-   "ru_info": "HUGE Perfit — эластомерный (силиконовый) оттискной материал: Putty (ручного замешивания, 2×800 г) + Light Body (корригирующий). Точно воспроизводит детали, высокая эластичность и стабильность размеров."
-  },
-  {
    "key": "a418f050",
-   "cat": 4,
+   "cat": 2,
    "photo": true,
    "uz": "Zhermack Zetaplus ottisk materiali (Intro Kit)",
    "ru": "Оттискной материал Zhermack Zetaplus (Intro Kit)",
    "uz_info": "Zhermack (Italiya) Zetaplus — C-silikon ottisk materiali. Intro kit: Zetaplus putty, Oranwash L (korrigiruyushiy) va Indurent gel katalizatori. Yuqori aniqlik, tez qotish, barcha klinik holatlar uchun.",
    "ru_info": "Zhermack (Италия) Zetaplus — C-силиконовый оттискной материал. Intro kit: Zetaplus putty, Oranwash L (корригирующий) и гель-катализатор Indurent. Высокая точность, быстрое отверждение, для любых клинических случаев."
-  },
-  {
-   "key": "ae8bc064",
-   "cat": 2,
-   "photo": true,
-   "uz": "Skeller uchun nasadkalar Refine (5 dona)",
-   "ru": "Насадки для скалера Refine (5 шт.)",
-   "uz_info": "Ultratovush skeller uchun nasadkalar (uchliklar), Refine. Yuqori sifatli po'lat, aniq va samarali ishlaydi, uzoq xizmat qiladi. To'plamda 5 dona. CE 0123.",
-   "ru_info": "Насадки для ультразвукового скалера Refine. Высококачественная сталь, точная и эффективная работа, долгий срок службы. В наборе 5 шт. CE 0123."
-  },
-  {
-   "key": "44bbad31",
-   "cat": 6,
-   "photo": true,
-   "uz": "Woodpecker UDS-J ultratovush skeller",
-   "ru": "Ультразвуковой скалер Woodpecker UDS-J",
-   "uz_info": "Woodpecker UDS-J — ultratovush skeller: tish toshi va karashni tez va samarali tozalash. Past shovqin va vibratsiya, quvvati sozlanadi (1–9). Klinikalar uchun ishonchli, uzoq xizmat qiladi.",
-   "ru_info": "Woodpecker UDS-J — ультразвуковой скалер: быстрое и эффективное удаление зубного камня и налёта. Низкий уровень шума и вибрации, регулируемая мощность (1–9). Надёжный и долговечный выбор для клиник."
-  },
-  {
-   "key": "8933cf30",
-   "cat": 0,
-   "photo": true,
-   "uz": "EsFlow A2 oquvchan kompozit (Spident)",
-   "ru": "EsFlow A2, текучий композит (Spident)",
-   "uz_info": "Spident (Koreya) EsFlow — yorug'likda qotadigan oquvchan (flow) kompozit, A2 rang. Devorlarga yaxshi moslashadi, chekka germetikligi yuqori, tabiiy estetik natija. Qadoqda 2 ta shprits × 2 g.",
-   "ru_info": "Spident (Корея) EsFlow — текучий (flow) композит светового отверждения, оттенок A2. Хорошая адаптация к стенкам, высокая краевая герметичность, естественный эстетический результат. В упаковке 2 шприца × 2 г."
   },
   {
    "key": "a1651758",
@@ -1174,7 +968,7 @@
   },
   {
    "key": "d5b601c7",
-   "cat": 4,
+   "cat": 2,
    "photo": true,
    "uz": "Blossom nitril perchatka (lila)",
    "ru": "Нитриловые перчатки Blossom (лиловые)",
@@ -1182,107 +976,8 @@
    "ru_info": "Нитриловые смотровые перчатки Blossom, лиловые (фиолетовые). Неопудренные, текстурированные (не скользят), на обе руки, нестерильные, одноразовые. В упаковке 100 шт.\nДоступные размеры: XS"
   },
   {
-   "key": "2137dbc3",
-   "cat": 4,
-   "photo": true,
-   "uz": "Qualident sterilizatsiya rulon SR-001 — 50 mm × 200 m",
-   "ru": "Рулон для стерилизации Qualident SR-001 — 50 мм × 200 м",
-   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 50 mm (2\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
-   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 50 мм (2\"), длина 200 м. С индикаторами стерилизации."
-  },
-  {
-   "key": "d8b6cc17",
-   "cat": 4,
-   "photo": true,
-   "uz": "Qualident sterilizatsiya rulon SR-002 — 55 mm × 200 m",
-   "ru": "Рулон для стерилизации Qualident SR-002 — 55 мм × 200 м",
-   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 55 mm (2,2\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
-   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 55 мм (2,2\"), длина 200 м. С индикаторами стерилизации."
-  },
-  {
-   "key": "d895b045",
-   "cat": 4,
-   "photo": true,
-   "uz": "Qualident sterilizatsiya rulon SR-003 — 75 mm × 200 m",
-   "ru": "Рулон для стерилизации Qualident SR-003 — 75 мм × 200 м",
-   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 75 mm (3\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
-   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 75 мм (3\"), длина 200 м. С индикаторами стерилизации."
-  },
-  {
-   "key": "aef86ab3",
-   "cat": 4,
-   "photo": true,
-   "uz": "Qualident sterilizatsiya rulon SR-004 — 100 mm × 200 m",
-   "ru": "Рулон для стерилизации Qualident SR-004 — 100 мм × 200 м",
-   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 100 mm (4\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
-   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 100 мм (4\"), длина 200 м. С индикаторами стерилизации."
-  },
-  {
-   "key": "b89594ea",
-   "cat": 4,
-   "photo": true,
-   "uz": "Qualident sterilizatsiya rulon SR-005 — 125 mm × 200 m",
-   "ru": "Рулон для стерилизации Qualident SR-005 — 125 мм × 200 м",
-   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 125 mm (5\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
-   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 125 мм (5\"), длина 200 м. С индикаторами стерилизации."
-  },
-  {
-   "key": "d9da2595",
-   "cat": 4,
-   "photo": true,
-   "uz": "Qualident sterilizatsiya rulon SR-006 — 150 mm × 200 m",
-   "ru": "Рулон для стерилизации Qualident SR-006 — 150 мм × 200 м",
-   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 150 mm (6\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
-   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 150 мм (6\"), длина 200 м. С индикаторами стерилизации."
-  },
-  {
-   "key": "14f087ce",
-   "cat": 4,
-   "photo": true,
-   "uz": "Qualident sterilizatsiya rulon SR-007 — 200 mm × 200 m",
-   "ru": "Рулон для стерилизации Qualident SR-007 — 200 мм × 200 м",
-   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 200 mm (8\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
-   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 200 мм (8\"), длина 200 м. С индикаторами стерилизации."
-  },
-  {
-   "key": "bb9399d8",
-   "cat": 4,
-   "photo": true,
-   "uz": "Qualident sterilizatsiya rulon SR-008 — 250 mm × 200 m",
-   "ru": "Рулон для стерилизации Qualident SR-008 — 250 мм × 200 м",
-   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 250 mm (10\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
-   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 250 мм (10\"), длина 200 м. С индикаторами стерилизации."
-  },
-  {
-   "key": "8d3deb92",
-   "cat": 4,
-   "photo": true,
-   "uz": "Qualident sterilizatsiya rulon SR-009 — 300 mm × 200 m",
-   "ru": "Рулон для стерилизации Qualident SR-009 — 300 мм × 200 м",
-   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 300 mm (12\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
-   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 300 мм (12\"), длина 200 м. С индикаторами стерилизации."
-  },
-  {
-   "key": "aa5edc6c",
-   "cat": 4,
-   "photo": true,
-   "uz": "Qualident sterilizatsiya rulon SR-010 — 350 mm × 200 m",
-   "ru": "Рулон для стерилизации Qualident SR-010 — 350 мм × 200 м",
-   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 350 mm (14\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
-   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 350 мм (14\"), длина 200 м. С индикаторами стерилизации."
-  },
-  {
-   "key": "d9eac485",
-   "cat": 4,
-   "photo": true,
-   "uz": "Qualident sterilizatsiya rulon SR-011 — 400 mm × 200 m",
-   "ru": "Рулон для стерилизации Qualident SR-011 — 400 мм × 200 м",
-   "uz_info": "Qualident sterilizatsiya rulonlari (qog'oz-plyonka) — instrumentlarni avtoklavda sterilizatsiya qilib, steril saqlash uchun. Kengligi 400 mm (16\"), uzunligi 200 m. Sterilizatsiya indikatorlari bilan.",
-   "ru_info": "Рулоны для стерилизации Qualident (бумага-плёнка) — для стерилизации инструментов в автоклаве и стерильного хранения. Ширина 400 мм (16\"), длина 200 м. С индикаторами стерилизации."
-  },
-  {
    "key": "8ea91ecc",
-   "cat": 6,
+   "cat": 5,
    "photo": true,
    "uz": "Avtoklav B klass 23 L (sensorli ekran)",
    "ru": "Автоклав класса B, 23 л (сенсорный экран)",
@@ -1291,7 +986,7 @@
   },
   {
    "key": "e27eb8e0",
-   "cat": 4,
+   "cat": 2,
    "photo": false,
    "uz": "Kraft paketlar (250 dona)",
    "ru": "Крафт-пакеты (250 шт.)",
